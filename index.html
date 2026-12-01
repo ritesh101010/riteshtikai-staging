@@ -295,7 +295,7 @@
   .ring2{inset:2%}
   .face{inset:12%}
   /* Hero: kaartwaaier met vastgepinde video */
-  .waaier{--kw:254px;position:relative;height:calc(var(--kw) * 16 / 9);transition:transform .3s ease-out}
+  .waaier{--kw:clamp(286px,calc(166px + 9.4vw),301px);position:relative;height:calc(var(--kw) * 16 / 9);transition:transform .3s ease-out}
   .scene:has(.waaier){position:relative}
   .hero:has(.waaier){padding-bottom:140px}
   .scene:has(.waaier) .hero-knoppen{position:absolute;top:100%;left:38%;transform:translateX(-50%);margin-top:20px;width:max-content}
