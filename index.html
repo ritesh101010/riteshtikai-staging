@@ -398,6 +398,27 @@
 .cta-p:focus-visible,.cta-s:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){.cta-p::after{animation:none;opacity:0}}
 @media (max-width:820px){.cta-p{font-size:17px}}
+
+
+
+
+
+
+
+  /* Taalknop NL / EN */
+  @property --hoek{syntax:"<angle>";inherits:false;initial-value:0deg}
+  .taal{position:relative;display:inline-flex;flex:none;order:1;margin-left:24px;padding:4px;border-radius:999px;background:radial-gradient(circle at 50% 35%,rgba(45,27,85,.92),rgba(14,8,32,.92));box-shadow:0 0 18px rgba(155,92,255,.3);transition:box-shadow .4s}
+  .taal::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--hoek),#5ef2ff,#c49bff,#ffd36e,#5ef2ff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:taalrand 8s linear infinite;pointer-events:none}
+  .taal:hover{box-shadow:0 0 30px rgba(155,92,255,.6)}
+  .taal:hover::before{animation-duration:2s}
+  .taal a{position:relative;min-width:44px;min-height:36px;margin:0;display:grid;place-items:center;padding:0 12px;border-radius:999px;font-family:Cinzel,serif;font-size:13px;font-weight:600;letter-spacing:.1em;color:#b3a9cc;text-decoration:none;transition:color .25s}
+  .taal a[aria-current]{background:linear-gradient(135deg,#fff3c4,#ffd36e 55%,#d9a441);color:#1a1030}
+  .taal a:not([aria-current]):hover{color:#f3eeff}
+  header > nav{margin-left:auto}
+  header .menu-knop{order:2}
+  @keyframes taalrand{to{--hoek:360deg}}
+  @media (prefers-reduced-motion:reduce){.taal::before{animation:none}.taal,.taal a{transition:none}}
+  @media (max-width:820px){.taal{margin-left:auto;margin-right:12px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "name": "Ritesh Tikai", "url": "https://riteshtikai.com/", "sameAs": ["https://www.instagram.com/riteshtikai/", "https://www.linkedin.com/in/ritesh-tikai-97643459/", "https://www.tiktok.com/@tiktoktikai", "https://www.tiktok.com/@tiktoktikai1"], "givenName": "Ritesh", "familyName": "Tikai", "image": "https://riteshtikai.com/media/og.jpg", "description": "Ritesh Tikai maakt video's over AI, goed eten, reizen en het leven, op TikTok (@tiktoktikai en @tiktoktikai1) en Instagram (@riteshtikai).", "knowsAbout": ["Kunstmatige intelligentie", "AI", "Video", "Reizen"], "@id": "https://riteshtikai.com/#persoon", "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Claude Academy: Teaching AI Fluency", "credentialCategory": "certificate", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}, "dateCreated": "2026-11"}, {"@type": "EducationalOccupationalCredential", "name": "Introduction to Claude Cowork", "credentialCategory": "certificate", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}, "dateCreated": "2026-07"}, {"@type": "EducationalOccupationalCredential", "name": "AI Fluency for Small Businesses", "credentialCategory": "certificate", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}, "dateCreated": "2026-07"}, {"@type": "EducationalOccupationalCredential", "name": "AI Fluency: AI Capabilities & Limitations", "credentialCategory": "certificate", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}, "dateCreated": "2026-06"}, {"@type": "EducationalOccupationalCredential", "name": "AI Fluency: Framework & Foundation", "credentialCategory": "certificate", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}, "dateCreated": "2026-06"}, {"@type": "EducationalOccupationalCredential", "name": "Claude 101", "credentialCategory": "certificate", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}, "dateCreated": "2026"}]}, {"@type": "WebSite", "@id": "https://riteshtikai.com/#website", "url": "https://riteshtikai.com/", "name": "Ritesh Tikai", "inLanguage": "nl", "publisher": {"@id": "https://riteshtikai.com/#persoon"}}, {"@type": "ProfilePage", "url": "https://riteshtikai.com/", "name": "Ritesh Tikai", "mainEntity": {"@id": "https://riteshtikai.com/#persoon"}}]}</script>
 <style>
@@ -436,6 +457,9 @@
   @keyframes teken{0%{stroke-dashoffset:50;opacity:.5}45%,80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:.5}}
   @keyframes licht{0%,100%{opacity:.45;transform:scale(.75)}20%,80%{opacity:1;transform:none}}
 }@media (prefers-reduced-motion:reduce){.segw .hint *,.segw .hint svg{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}</style>
+<link rel="alternate" hreflang="nl" href="https://riteshtikai.com/">
+<link rel="alternate" hreflang="en" href="https://riteshtikai.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://riteshtikai.com/">
 </head>
 <body>
 <a class="skip" href="#main">Naar inhoud</a>
@@ -444,6 +468,13 @@
     <a class="logo" href="#" aria-label="Ritesh Tikai, naar boven"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="goudLogo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient></defs><text x="19" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#goudLogo)">R</text><text x="41" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#goudLogo)">T</text><path d="M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z" fill="none" stroke="url(#goudLogo)" stroke-width=".7" stroke-linejoin="round"/><path d="M30 18 L30.6 29.4 L42 30 L30.6 30.6 L30 42 L29.4 30.6 L18 30 L29.4 29.4 Z" fill="none" stroke="url(#goudLogo)" stroke-width=".45" transform="rotate(45 30 30)"/><circle cx="30" cy="30" r=".9" fill="url(#goudLogo)"/></svg></a>
     <button class="menu-knop" id="menuknop" type="button" aria-expanded="false" aria-controls="hoofdmenu" aria-label="Menu openen"><span></span><span></span><span></span></button>
     <nav aria-label="Hoofdmenu" id="hoofdmenu"><a href="#tiktok">TikTok</a><a href="#instagram">Instagram</a><a href="#certificaten">LinkedIn</a><a href="/ai-audit/">AI-audit</a><a href="#vrienden">Vrienden</a><a href="/ai-nieuws/">AI-nieuws</a><a href="#contact">Contact</a></nav>
+  
+  
+  
+  
+  
+  
+  <div class="taal" role="group" aria-label="Taal / Language"><a href="/" lang="nl" hreflang="nl" aria-label="Nederlands" aria-current="true">NL</a><a href="/en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
   </header>
   <main id="main">
     <div class="hero-wrap" id="hero">

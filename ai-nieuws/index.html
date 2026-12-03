@@ -64,7 +64,31 @@
     header.top nav#hoofdmenu.open a:hover,header.top nav#hoofdmenu.open a:focus-visible{color:#ffd36e}
   }
   @media (prefers-reduced-motion:reduce){.menu-knop span{transition:none}}
+
+
+
+
+
+
+
+  /* Taalknop NL / EN */
+  @property --hoek{syntax:"<angle>";inherits:false;initial-value:0deg}
+  .taal{position:relative;display:inline-flex;flex:none;order:1;margin-left:24px;padding:4px;border-radius:999px;background:radial-gradient(circle at 50% 35%,rgba(45,27,85,.92),rgba(14,8,32,.92));box-shadow:0 0 18px rgba(155,92,255,.3);transition:box-shadow .4s}
+  .taal::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--hoek),#5ef2ff,#c49bff,#ffd36e,#5ef2ff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:taalrand 8s linear infinite;pointer-events:none}
+  .taal:hover{box-shadow:0 0 30px rgba(155,92,255,.6)}
+  .taal:hover::before{animation-duration:2s}
+  .taal a{position:relative;min-width:44px;min-height:36px;margin:0;display:grid;place-items:center;padding:0 12px;border-radius:999px;font-family:Cinzel,serif;font-size:13px;font-weight:600;letter-spacing:.1em;color:#b3a9cc;text-decoration:none;transition:color .25s}
+  .taal a[aria-current]{background:linear-gradient(135deg,#fff3c4,#ffd36e 55%,#d9a441);color:#1a1030}
+  .taal a:not([aria-current]):hover{color:#f3eeff}
+  header > nav{margin-left:auto}
+  header .menu-knop{order:2}
+  @keyframes taalrand{to{--hoek:360deg}}
+  @media (prefers-reduced-motion:reduce){.taal::before{animation:none}.taal,.taal a{transition:none}}
+  @media (max-width:900px){.taal{margin-left:auto;margin-right:12px}}
 </style>
+<link rel="alternate" hreflang="nl" href="https://riteshtikai.com/ai-nieuws/">
+<link rel="alternate" hreflang="en" href="https://riteshtikai.com/en/ai-nieuws/">
+<link rel="alternate" hreflang="x-default" href="https://riteshtikai.com/ai-nieuws/">
 </head>
 <body>
 <div class="wrap">
@@ -72,6 +96,13 @@
     <a href="/" aria-label="Ritesh Tikai, naar de homepage"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient></defs><text x="19" y="36" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="17" fill="url(#gl)">R</text><text x="41" y="36" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="17" fill="url(#gl)">T</text><path d="M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z" fill="none" stroke="url(#gl)" stroke-width=".7"/></svg></a>
     <button class="menu-knop" id="menuknop" type="button" aria-expanded="false" aria-controls="hoofdmenu" aria-label="Menu openen"><span></span><span></span><span></span></button>
     <nav aria-label="Hoofdmenu" id="hoofdmenu"><a href="/#tiktok">TikTok</a><a href="/#instagram">Instagram</a><a href="/#contact">Contact</a><a href="/">Home</a></nav>
+  
+  
+  
+  
+  
+  
+  <div class="taal" role="group" aria-label="Taal / Language"><a href="/ai-nieuws/" lang="nl" hreflang="nl" aria-label="Nederlands" aria-current="true">NL</a><a href="/en/ai-nieuws/" lang="en" hreflang="en" aria-label="English">EN</a></div>
   </header>
   <div class="intro">
     <span class="live"><i></i><span id="datum">…</span></span>
