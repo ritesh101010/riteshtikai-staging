@@ -88,6 +88,23 @@
   .punten b{color:var(--ink);font-size:16px}
   @media (max-width:640px){.punten{grid-template-columns:1fr;gap:14px}}
 
+  .badge{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border:1px solid var(--line);border-radius:999px;background:rgba(22,13,42,.8);font-size:13px;color:var(--muted)}
+  .badge img{width:26px;height:26px;border-radius:7px}
+  .badge b{color:var(--ink);font-weight:600}
+  .route{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;position:relative}
+  .stap{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:22px}
+  .stap small{font-family:Cinzel,serif;color:var(--yellow);letter-spacing:.2em;font-size:12px}
+  .stap h3{margin:8px 0 6px;font-size:19px}
+  .stap p{margin:0;color:var(--muted);font-size:14px}
+  .stap .ico{--c1:var(--cyan);--c2:var(--pink);width:52px;height:52px;border-radius:15px;display:grid;place-items:center;margin-bottom:16px;position:relative;background:radial-gradient(circle at 30% 25%,color-mix(in srgb,var(--c1) 30%,transparent),color-mix(in srgb,var(--c2) 14%,transparent) 70%);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c1) 45%,transparent),0 0 22px color-mix(in srgb,var(--c2) 28%,transparent)}
+  .stap .ico svg{width:26px;height:26px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .stap:nth-child(1) .ico{--c1:var(--cyan);--c2:#7b8cff}
+  .stap:nth-child(2) .ico{--c1:var(--pink);--c2:#ff7ac8}
+  .stap:nth-child(3) .ico{--c1:var(--yellow);--c2:#ff9b5e}
+  .stap.do{border-color:rgba(255,211,110,.4);box-shadow:inset 0 0 30px rgba(255,211,110,.06)}
+  .route{margin-top:40px}
+  @media (max-width:820px){.route{grid-template-columns:1fr}}
+
   .hero{grid-template-columns:1fr;max-width:860px;padding-bottom:50px}
 
   .menu-knop{display:none}
@@ -116,10 +133,15 @@
   <main>
   <section class="hero" aria-labelledby="h">
     <div>
-      <p class="kicker">✦ AI-audit</p>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef2ff"/><stop offset="1" stop-color="#9b8cff"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c49bff"/><stop offset="1" stop-color="#ff7ac8"/></linearGradient><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#ff9b5e"/></linearGradient></defs></svg>
+      <p class="badge"><img src="/media/vrienden/dreamone.svg" alt=""><span>In samenwerking met <b>DreamOne</b></span></p>
       <h1 id="h">Wat kan AI <em>voor jou</em> doen?</h1>
-      <p class="lead">Ik kijk mee naar je werk en laat zien waar AI je tijd, geld of hoofdpijn bespaart.</p>
-      <ul class="punten" aria-label="Waarom een scan"><li><b>Vrijblijvend</b>Je zit nergens aan vast</li><li><b>Praktisch</b>Tips die je dezelfde week toepast</li><li><b>Persoonlijk</b>Je praat met mij, niet met een chatbot</li></ul>
+      <p class="lead">Ik laat zien waar AI je tijd en geld bespaart. Wil je het laten bouwen? Dan regelt DreamOne de rest.</p>
+      <div class="route" role="list" aria-label="Zo werkt het">
+    <div class="stap" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g1)"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M10.5 7.8l.7 1.9 1.9.8-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.8z" fill="url(#g1)" stroke="none"/></svg></span><small>STAP 1</small><h3>Snelle scan</h3><p>Vrijblijvend gesprek over je werk.</p></div>
+    <div class="stap" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g2)"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15.5h5M10 19h3"/></svg></span><small>STAP 2</small><h3>Rapport</h3><p>Concreet plan, uitgelegd in persoon.</p></div>
+    <div class="stap do" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g3)"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><small>STAP 3</small><h3>Bouwen</h3><p>Een AI oplossing die past bij jouw onderneming.</p></div>
+  </div>
       <div class="ctas"><a class="knop" href="/#contact">Vraag een vrijblijvende scan aan <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
