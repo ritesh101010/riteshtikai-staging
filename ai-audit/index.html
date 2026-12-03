@@ -120,6 +120,28 @@
   }
   @media (prefers-reduced-motion:reduce){.menu-knop span{transition:none}}
 
+  /* Landingspagina 2026-12-03: hero met video, werkwijze, afsluiting */
+  .hero2{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;padding:40px 0 80px}
+  .ttv{margin:0;justify-self:center;width:min(300px,100%)}
+  .ttv-box{position:relative;width:100%;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,211,110,.25),0 20px 50px rgba(0,0,0,.6),0 0 40px rgba(155,92,255,.3)}
+  .ttv-box video{width:100%;height:100%;object-fit:cover;display:block}
+  .ttv-knop{position:absolute;inset:0;border:0;padding:0;background:none;cursor:pointer}
+  .ttv-box.speelt .ttv-knop{display:none}
+  .ttv figcaption a{color:var(--ink)}
+  .ttv-knop .play{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:rgba(14,8,32,.6);backdrop-filter:blur(6px);box-shadow:0 0 0 1.5px rgba(255,211,110,.7),0 0 30px rgba(255,211,110,.4)}
+  .ttv-knop .play svg{width:30px;height:30px;fill:var(--yellow);margin-left:4px}
+  .ttv-knop:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+  .ttv figcaption{margin-top:12px;font-size:14px;color:var(--muted);text-align:center}
+  .ttv figcaption span{display:block;font-family:Cinzel,serif;color:var(--yellow);letter-spacing:.2em;font-size:12px;margin-bottom:2px}
+  .werkwijze{padding:20px 0 80px}
+  .werkwijze h2,.slot h2{font-size:clamp(28px,4vw,40px);margin:0 0 28px}
+  .slot h2 em{font-style:normal;color:var(--yellow)}
+  .werkwijze .route{margin-top:0}
+  .stap .tag{display:inline-block;margin:0 0 10px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid rgba(255,211,110,.45);color:var(--yellow)}
+  .stap .tag.gratis{border-color:rgba(94,242,255,.45);color:var(--cyan)}
+  .slot{text-align:center;padding:60px 24px 90px;border-top:1px solid var(--line)}
+  .slot .ctas{justify-content:center}
+  @media (max-width:900px){.hero2{grid-template-columns:1fr;gap:40px}}
 </style>
 </head>
 <body>
@@ -131,32 +153,38 @@
   </header>
 
   <main>
-  <section class="hero" aria-labelledby="h">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef2ff"/><stop offset="1" stop-color="#9b8cff"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c49bff"/><stop offset="1" stop-color="#ff7ac8"/></linearGradient><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#ff9b5e"/></linearGradient></defs></svg>
+  <section class="hero2" aria-labelledby="h">
     <div>
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef2ff"/><stop offset="1" stop-color="#9b8cff"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c49bff"/><stop offset="1" stop-color="#ff7ac8"/></linearGradient><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#ff9b5e"/></linearGradient></defs></svg>
+      <p class="kicker">✦ AI-audit</p>
       <h1 id="h">Wat kan AI <em>voor jou</em> doen?</h1>
-      <p class="lead">Ik laat zien waar AI je tijd en geld bespaart. Wil je het laten bouwen?</p>
-      <div class="route" role="list" aria-label="Zo werkt het">
-    <div class="stap" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g1)"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M10.5 7.8l.7 1.9 1.9.8-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.8z" fill="url(#g1)" stroke="none"/></svg></span><small>STAP 1</small><h3>Snelle scan</h3><p>Vrijblijvend gesprek over je werk.</p></div>
-    <div class="stap" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g2)"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15.5h5M10 19h3"/></svg></span><small>STAP 2</small><h3>Rapport</h3><p>Concreet plan, uitgelegd in persoon.</p></div>
-    <div class="stap do" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g3)"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><small>STAP 3</small><h3>Bouwen</h3><p>Een AI oplossing die past bij jouw onderneming.</p></div>
-  </div>
+      <p class="lead">Ik laat zien waar AI je tijd en geld bespaart.</p>
+      <ul class="punten" aria-label="Waarom een scan"><li><b>Vrijblijvend</b>Je zit nergens aan vast</li><li><b>Praktisch</b>Tips die je dezelfde week toepast</li><li><b>Persoonlijk</b>Je praat met mij, niet met een chatbot</li></ul>
       <div class="ctas"><a class="knop" href="/#contact">Vraag een vrijblijvende scan aan <span aria-hidden="true">→</span></a></div>
     </div>
+    <figure class="ttv">
+      <div class="ttv-box">
+        <video id="auditvid" src="/media/hero-kidnap.mp4" poster="/media/hero-kidnap-poster.jpg" playsinline preload="metadata" aria-label="Video van Ritesh Tikai: POV, je kidnapt een AI-expert"></video>
+        <button class="ttv-knop" type="button" aria-label="Speel video af met geluid"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <figcaption><span>✦ TikTok</span></figcaption>
+    </figure>
   </section>
-  <section class="vergelijk" aria-labelledby="v-h">
-    <h2 id="v-h">Twee manieren om verder te gaan</h2>
-    <div class="tabel" role="table" aria-label="Snelle scan en uitgebreid rapport vergeleken">
-      <div class="kop leeg-kop" role="columnheader"></div>
-      <div class="kop" role="columnheader">Snelle scan<span class="label gratis">Vrijblijvend</span></div>
-      <div class="kop goud" role="columnheader">Uitgebreid rapport<span class="label aanvraag">Op aanvraag</span></div>
-      <div class="rij" role="rowheader">Vorm</div><div role="cell">Kort gesprek, online of bij een kop koffie</div><div role="cell">Diepgaande analyse van processen, tools en team</div>
-      <div class="rij" role="rowheader">Je krijgt</div><div role="cell">De drie grootste kansen en direct bruikbare tips</div><div role="cell">Een rapport met kansen, tools en stappenplan</div>
-      <div class="rij" role="rowheader">Uitleg</div><div role="cell">In het gesprek zelf</div><div role="cell">In persoon, met jou en je team</div>
-      <div class="rij laatst" role="rowheader"></div><div class="laatst" role="cell"><a class="knop" href="/#contact">Vraag een scan aan</a></div><div class="laatst" role="cell"><a class="knop licht" href="/#contact">Vraag het rapport aan</a></div>
+
+  <section class="werkwijze" aria-labelledby="w-h">
+    <h2 id="w-h">Zo werkt het</h2>
+    <div class="route" role="list">
+      <div class="stap" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g1)"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M10.5 7.8l.7 1.9 1.9.8-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.8z" fill="url(#g1)" stroke="none"/></svg></span><small>STAP 1</small><h3>Snelle scan</h3><span class="tag gratis">Vrijblijvend</span><p>Kort gesprek, online of bij een kop koffie. Je krijgt de drie grootste kansen.</p></div>
+      <div class="stap" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g2)"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15.5h5M10 19h3"/></svg></span><small>STAP 2</small><h3>Uitgebreid rapport</h3><span class="tag">Op aanvraag</span><p>Diepgaande analyse met stappenplan, uitgelegd in persoon aan jou en je team.</p></div>
+      <div class="stap do" role="listitem"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="url(#g3)"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><small>STAP 3</small><h3>Bouwen</h3><span class="tag">Op maat</span><p>Een AI oplossing die past bij jouw onderneming.</p></div>
     </div>
   </section>
-  </main>
+
+  <section class="slot" aria-labelledby="s-h">
+    <h2 id="s-h">Benieuwd wat AI <em>voor jou</em> kan doen?</h2>
+    <div class="ctas"><a class="knop" href="/#contact">Vraag een vrijblijvende scan aan <span aria-hidden="true">→</span></a><a class="knop licht" href="/#contact">Vraag het rapport aan</a></div>
+  </section>
+</main>
   <footer><span>© 2026 Ritesh Tikai</span><span><a href="https://www.linkedin.com/in/ritesh-tikai-97643459/">LinkedIn</a><a href="https://www.instagram.com/riteshtikai/">Instagram</a><a href="/">Home</a></span></footer>
 </div>
 <script>
@@ -169,6 +197,12 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("open")) { zet(false); knop.focus(); } });
   matchMedia("(min-width: 901px)").addEventListener("change", e => { if (e.matches) zet(false); });
 })();
+</script>
+<script>
+document.querySelectorAll(".ttv-box").forEach(b => {
+  const v = b.querySelector("video");
+  b.querySelector(".ttv-knop").onclick = () => { v.muted = false; v.controls = true; v.play(); b.classList.add("speelt"); };
+});
 </script>
 </body>
 </html>
