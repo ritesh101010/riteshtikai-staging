@@ -106,7 +106,7 @@ HOME = [
     ('"deel het."', '"share it."'),
     ('>deel het.<', '>share it.<'),
     ('"film het."', '"film it."'),
-    ('"proef het."', '"taste it."'),
+    ('"ervaar het."', '"experience it."'),
     ('"reis verder."', '"travel on."'),
     ('Over AI, wellness, reizen en alles wat ik onderweg tegenkom.', 'About AI, wellness, travel and everything I come across along the way.'),
     ('Volg mijn avontuur', 'Follow my adventure'),
