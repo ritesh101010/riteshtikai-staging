@@ -61,6 +61,26 @@
   .blok{border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:18px 20px}
   .blok h2{font-size:15px;margin-bottom:8px}
   .blok ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:4px}
+  .beeld{margin-top:22px;border:1px solid rgba(255,211,110,.35);border-radius:18px;background:radial-gradient(120% 90% at 90% 0%,rgba(155,92,255,.18),transparent 60%),#120a24;padding:22px}
+  .sch{display:flex;align-items:center;gap:12px}
+  .sch-k{flex:1;min-width:0;border:1px solid #3a2c5e;background:var(--surface);border-radius:14px;padding:13px 12px;text-align:center}
+  .sch-k b{display:block;font-size:16px;line-height:1.25}
+  .sch-k small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+  .sch-uit{border-color:rgba(94,242,255,.5);background:rgba(94,242,255,.07)}
+  .sch-niet{border-style:dashed;border-color:#5a4a80}.sch-niet b{text-decoration:line-through;text-decoration-color:var(--rood);color:var(--muted)}
+  .sch-raster{flex:1.6;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .sch-pijl{flex:none;color:var(--yellow);font-size:20px;line-height:1;display:flex;flex-direction:column;align-items:center;gap:4px}
+  .sch-pijl b{font-weight:400;display:block}
+  .sch-pijl em{font-style:normal;font-size:12px;color:var(--muted)}
+  .sch-zin{font-size:20px;font-weight:700}
+  .sch-zin span{display:inline-block;min-width:74px;text-align:center;border-bottom:2px dashed var(--yellow);color:var(--yellow)}
+  .sch-balken{display:grid;gap:8px;margin-top:16px;max-width:520px}
+  .sch-balken div{display:grid;grid-template-columns:86px 1fr;align-items:center;gap:12px;font-size:14px}
+  .sch-balken i{height:10px;border-radius:99px;background:#3a2c5e}
+  .sch-balken div:first-child i{background:linear-gradient(90deg,#ffe9a8,#d9a441)}
+  .sch-balken div:first-child span{font-weight:700}
+  .sch-onder{margin-top:14px;font-size:13px;color:var(--muted)}
+  @media (max-width:700px){.beeld{padding:18px}.sch{flex-direction:column;align-items:stretch;gap:8px}.sch-pijl{align-self:center}.sch-pijl b{transform:rotate(90deg)}}
   .vb{display:grid;grid-template-columns:1fr 1.6fr;gap:14px;margin-top:14px}
   .vb div{border-radius:18px;padding:16px 18px;font-size:15px}
   .vb span{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
@@ -174,12 +194,12 @@
   const LINKEDIN_INLOG = false; // aanzetten zodra LinkedIn in Supabase is ingesteld
   const DREMPEL = 0.6; // 60% goed bij de eerste poging
 
-  const C = await fetch("cursussen.json?v=1").then(r => r.json());
+  const C = await fetch("cursussen.json?v=2").then(r => r.json());
   const OPEN = C.filter(c => c.status === "open");
   const EERSTE = OPEN[0].id;
   const cursus = id => C.find(c => c.id === id);
   const MOD = {};
-  await Promise.all(OPEN.map(async c => { MOD[c.id] = await fetch(c.modules + "?v=1").then(r => r.json()); }));
+  await Promise.all(OPEN.map(async c => { MOD[c.id] = await fetch(c.modules + "?v=3").then(r => r.json()); }));
 
   // oude opslag (één cursus) overzetten naar de eerste cursus
   if (localStorage.getItem("tikai_af") && !localStorage.getItem("tikai_af_" + EERSTE)) {
@@ -342,12 +362,13 @@
     if (!m || !open(id, nr)) { location.hash = "#/c/" + id; return; }
     if (nr === 1 && !localStorage.getItem("tikai_t_start_" + id)) { localStorage.setItem("tikai_t_start_" + id, "1"); A.tel("start", id); }
     const blokken = m.blokken.map(b => `<div class="blok"><h2>${esc(b.kop)}</h2><ul>${b.punten.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`).join("");
+    const beeld = m.beeld ? `<div class="beeld" role="img" aria-label="${esc(m.beeld.alt)}">${m.beeld.html}</div>` : "";
     const vb = m.voorbeeld ? `<div class="vb"><div class="zwak"><span>Zwak</span>${esc(m.voorbeeld.zwak)}</div><div class="sterk"><span>Sterk</span>${esc(m.voorbeeld.sterk)}</div></div>` : "";
     app.innerHTML = `<article class="mod">
       <a class="terug" href="#/c/${id}">← Terug naar ${esc(c.titel)}</a>
       <p class="kick">Module ${m.nr} · ± ${m.minuten} min</p>
       <h1>${esc(m.titel)}</h1>
-      <p class="kern">${esc(m.kern)}</p>
+      <p class="kern">${esc(m.kern)}</p>${beeld}
       <div class="blokken">${blokken}</div>${vb}
       <p class="letop">${esc(m.let_op)}</p>
       <div class="opdr"><p class="kick">Opdracht</p><p>${esc(m.opdracht)}</p></div>
@@ -400,8 +421,8 @@
     app.innerHTML = `<section class="kaart klaar">
       <svg class="grote-ster" aria-hidden="true"><use href="#ster"/></svg>
       <h2>Ster ${m.nr} verdiend!</h2>
-      <p class="muted">${inEen} van ${m.quiz.length} in één keer goed · ${st.af.size} van ${n} ${sterWoord(n)}. ${nu ? "Op naar de volgende." : "Je hebt ze allemaal. Tijd voor je certificaat."}</p>
-      <div class="knoppen">${nu ? `<a class="knop" href="#/c/${id}/m${nu}">Module ${nu}: ${esc(MOD[id][nu - 1].titel)} →</a>` : `<a class="knop" href="#/c/${id}/certificaat">Haal je certificaat ✦</a>`}<a class="knop licht" href="#/c/${id}">Bekijk je route</a></div>
+      <p class="muted">${inEen} van ${m.quiz.length} in één keer goed · ${st.af.size} van ${n} ${sterWoord(n)}. ${nu ? "Op naar de volgende." : certs[id] ? "Je certificaat heb je al." : "Je hebt ze allemaal. Tijd voor je certificaat."}</p>
+      <div class="knoppen">${nu ? `<a class="knop" href="#/c/${id}/m${nu}">Module ${nu}: ${esc(MOD[id][nu - 1].titel)} →</a>` : `<a class="knop" href="#/c/${id}/certificaat">${certs[id] ? "Bekijk je certificaat" : "Haal je certificaat ✦"}</a>`}<a class="knop licht" href="#/c/${id}">Bekijk je route</a></div>
     </section>`;
     app.focus();
   }
