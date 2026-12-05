@@ -50,5 +50,73 @@
       </div>`;
     }
   };
+
+  /* Certificaat als vast liggend A4 tekenen, zodat de PDF op elk apparaat gelijk is (ook op een telefoon). */
+  A.certCanvas = async function (c, titel, schaal) {
+    const W = 2000, H = 1414, k = schaal || 1;
+    try { await Promise.all([document.fonts.load('600 60px Cinzel'), document.fonts.load('400 30px Sora'), document.fonts.load('800 30px Sora')]); } catch (e) {}
+    const cv = document.createElement("canvas"); cv.width = W * k; cv.height = H * k;
+    const x = cv.getContext("2d"); x.scale(k, k);
+    x.fillStyle = "#0e0820"; x.fillRect(0, 0, W, H);
+    x.save(); x.translate(W / 2, 0); x.scale(1, (H * 0.7) / W);
+    const gl = x.createRadialGradient(0, 0, 0, 0, 0, W);
+    gl.addColorStop(0, "rgba(155,92,255,.2)"); gl.addColorStop(0.6, "rgba(155,92,255,0)");
+    x.fillStyle = gl; x.fillRect(-W / 2, 0, W, W); x.restore();
+    x.strokeStyle = "rgba(255,211,110,.45)"; x.lineWidth = 3; x.strokeRect(36, 36, W - 72, H - 72);
+    const goud = (y0, y1) => { const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, "#fff3c4"); g.addColorStop(0.45, "#f0c96a"); g.addColorStop(1, "#b8862f"); return g; };
+    const P = 170, INK = "#f3eeff", MUTED = "#b3a9cc";
+    const gespatieerd = (t, px, y, sp) => { let cx = px; for (const ch of t) { x.fillText(ch, cx, y); cx += x.measureText(ch).width + sp; } };
+    x.textBaseline = "alphabetic";
+    x.font = "600 30px Cinzel, serif"; x.fillStyle = "#ffd36e"; gespatieerd("CERTIFICAAT VAN VOLTOOIING", P, 215, 7);
+    const lijn = x.createLinearGradient(P, 0, W - P, 0); lijn.addColorStop(0, "rgba(255,211,110,.6)"); lijn.addColorStop(1, "rgba(255,211,110,0)");
+    x.fillStyle = lijn; x.fillRect(P, 245, W - 2 * P, 2);
+    x.font = "400 38px Sora, sans-serif"; x.fillStyle = MUTED; x.fillText(A.NAAM, P, 640);
+    let fs = 128; const naam = String(c.naam || "").toUpperCase();
+    do { x.font = "600 " + fs + "px Cinzel, serif"; fs -= 4; } while (x.measureText(naam).width > W - 2 * P && fs > 40);
+    x.fillStyle = goud(680, 790); x.fillText(naam, P, 780);
+    x.font = "400 38px Sora, sans-serif"; x.fillStyle = MUTED;
+    x.fillText(titel ? "heeft de cursus " + titel + " afgerond." : "heeft de cursus afgerond.", P, 860);
+    const vy = H - 190;
+    x.font = "800 34px Sora, sans-serif"; x.fillStyle = INK; x.fillText(A.datumNL(c.uitgegeven), P, vy);
+    x.font = "400 28px Sora, sans-serif"; x.fillStyle = MUTED; x.fillText("Datum", P, vy + 44);
+    x.textAlign = "right";
+    x.font = "800 34px Sora, sans-serif"; x.fillStyle = INK; x.fillText(c.id, W - P, vy);
+    x.font = "400 28px Sora, sans-serif"; x.fillStyle = MUTED; x.fillText("Certificaatnummer", W - P, vy + 44);
+    x.save(); x.translate(W / 2 - 75, vy - 65); x.scale(2.5, 2.5);
+    x.strokeStyle = goud(0, 60); x.fillStyle = goud(0, 60); x.lineJoin = "round";
+    x.lineWidth = 0.7; x.stroke(new Path2D("M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z"));
+    x.save(); x.translate(30, 30); x.rotate(Math.PI / 4); x.translate(-30, -30); x.lineWidth = 0.45;
+    x.stroke(new Path2D("M30 18 L30.6 29.4 L42 30 L30.6 30.6 L30 42 L29.4 30.6 L18 30 L29.4 29.4 Z")); x.restore();
+    x.textAlign = "center"; x.font = "600 17px Cinzel, serif"; x.fillText("R", 19, 36); x.fillText("T", 41, 36);
+    x.restore();
+    return cv;
+  };
+
+  A.certPDF = async function (c, titel, schaal) {
+    const cv = await A.certCanvas(c, titel, schaal);
+    const b64 = cv.toDataURL("image/jpeg", 0.92).split(",")[1], bin = atob(b64);
+    const jpg = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) jpg[i] = bin.charCodeAt(i);
+    const enc = new TextEncoder(), delen = [], off = []; let pos = 0;
+    const zet = d => { const u = typeof d === "string" ? enc.encode(d) : d; delen.push(u); pos += u.length; };
+    const obj = (n, t) => { off[n] = pos; zet(n + " 0 obj\n" + t + "\nendobj\n"); };
+    const inhoud = "q 841.89 0 0 595.28 0 0 cm /Im0 Do Q";
+    zet("%PDF-1.4\n");
+    obj(1, "<< /Type /Catalog /Pages 2 0 R >>");
+    obj(2, "<< /Type /Pages /Kids [3 0 R] /Count 1 >>");
+    obj(3, "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>");
+    off[4] = pos; zet("4 0 obj\n<< /Type /XObject /Subtype /Image /Width " + cv.width + " /Height " + cv.height + " /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length " + jpg.length + " >>\nstream\n"); zet(jpg); zet("\nendstream\nendobj\n");
+    obj(5, "<< /Length " + inhoud.length + " >>\nstream\n" + inhoud + "\nendstream");
+    const xref = pos;
+    zet("xref\n0 6\n0000000000 65535 f \n" + [1, 2, 3, 4, 5].map(n => String(off[n]).padStart(10, "0") + " 00000 n \n").join(""));
+    zet("trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF\n");
+    return new Blob(delen, { type: "application/pdf" });
+  };
+
+  A.downloadCert = async function (c, titel) {
+    const blob = await A.certPDF(c, titel), a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "certificaat-" + c.id + ".pdf";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+  };
   window.Academy = A;
 })();

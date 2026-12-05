@@ -168,7 +168,7 @@
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="config.js?v=1"></script>
-<script src="academy.js?v=3"></script>
+<script src="academy.js?v=4"></script>
 <script src="/meting.js?v=1" defer></script>
 </head>
 <body>
@@ -550,7 +550,7 @@
     document.getElementById("kp").addEventListener("click", async () => { try { await navigator.clipboard.writeText(link); document.getElementById("km").className = "melding ok"; document.getElementById("km").textContent = "Link gekopieerd."; } catch (e) { } });
     document.getElementById("zl").addEventListener("click", () => A.tel("linkedin", id));
     document.getElementById("au").addEventListener("click", () => A.tel("audit", id));
-    document.getElementById("pdf").addEventListener("click", () => { A.tel("pdf", id); window.print(); });
+    document.getElementById("pdf").addEventListener("click", async e => { A.tel("pdf", id); const b = e.currentTarget; b.disabled = true; try { await A.downloadCert(cert, c.titel); } catch (err) { window.print(); } b.disabled = false; });
   }
 
   /* ---------- account ---------- */
