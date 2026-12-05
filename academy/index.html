@@ -106,8 +106,11 @@
   .link code{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:11px 14px;border-radius:12px;border:1px dashed #3a2c5e;font-size:13px}
   .link button{padding:0 16px;border-radius:12px;border:1px solid #3a2c5e;background:var(--surface);color:var(--ink);cursor:pointer;font-size:13px}
   .stack{display:grid;gap:10px}
+  .bovenbalk{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 22px}
+  @media print{.bovenbalk{display:none}}
   .audit{margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:24px 28px;border-radius:20px;border:1px solid rgba(255,211,110,.4);background:linear-gradient(120deg,rgba(255,211,110,.08),rgba(155,92,255,.08))}
   .audit h2{font-size:20px}
+  .deel>*{min-width:0}
   @media (max-width:760px){.deel{grid-template-columns:1fr}}
   /* dashboard */
   .dash h1{font-size:clamp(32px,4.4vw,48px);font-weight:800;letter-spacing:-.03em;margin:6px 0 0}
@@ -504,14 +507,16 @@
     app.innerHTML = `<section>
       <a class="terug" href="#/">← Naar je dashboard</a>
       <p class="kick">✦ Gefeliciteerd</p>
-      <h1 style="font-size:clamp(30px,4vw,44px);font-weight:800;margin:8px 0 22px">Je certificaat</h1>
+      <h1 style="font-size:clamp(30px,4vw,44px);font-weight:800;margin:8px 0 16px">Je certificaat</h1>
+      <div class="bovenbalk">
+        <a class="knop li" id="zl" href="${esc(A.linkedinLink(cert.id, cert.uitgegeven, c.titel))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#li"/></svg>Zet op LinkedIn</a>
+        <button class="knop licht" type="button" id="pdf">Download als PDF</button>
+      </div>
       ${A.certHTML(cert, c.titel)}
       <div class="deel">
         <div class="kaart"><p class="kick">Jouw link</p>
           <div class="link"><code id="lk">${esc(link.replace("https://", ""))}</code><button type="button" id="kp">Kopieer</button></div>
           <div class="stack">
-            <a class="knop li" id="zl" href="${esc(A.linkedinLink(cert.id, cert.uitgegeven, c.titel))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#li"/></svg>Zet op LinkedIn</a>
-            <button class="knop licht" type="button" id="pdf">Download als PDF</button>
             <a class="knop licht" href="${esc(link)}">Bekijk openbare pagina</a>
           </div>
           <p class="melding" id="km" role="status" aria-live="polite"></p>
