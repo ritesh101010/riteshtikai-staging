@@ -46,7 +46,7 @@
       return `<div class="cert" role="img" aria-label="Certificaat ${A.esc(A.NAAM)} voor ${A.esc(c.naam)}, ${A.datumNL(c.uitgegeven)}, ID ${A.esc(c.id)}">
         <div><p class="kick">Certificaat van voltooiing</p><div class="lijn2"></div></div>
         <div><p class="muted">${A.esc(A.NAAM)}</p><p class="naam gold">${A.esc(c.naam)}</p><p class="muted">${titel ? "heeft de cursus " + A.esc(titel) + " afgerond." : "heeft de cursus afgerond."}</p></div>
-        <div class="cvoet"><span><b>${A.datumNL(c.uitgegeven)}</b>ID ${A.esc(c.id)}</span><svg aria-hidden="true"><use href="#logo"/></svg><span style="text-align:right"><b>${A.esc(A.UITGEVER)}</b>riteshtikai.com</span></div>
+        <div class="cvoet"><span><b>${A.datumNL(c.uitgegeven)}</b>Datum</span><svg aria-hidden="true"><use href="#logo"/></svg><span style="text-align:right"><b>${A.esc(c.id)}</b>Certificaatnummer</span></div>
       </div>`;
     }
   };
