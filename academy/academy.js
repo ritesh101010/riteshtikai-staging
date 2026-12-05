@@ -28,7 +28,7 @@
       const p = new URLSearchParams({
         startTask: "CERTIFICATION_NAME",
         name: titel ? A.NAAM + ": " + titel : A.NAAM,
-        organizationName: A.UITGEVER,
+        organizationId: "147078116",
         issueYear: String(d.getFullYear()),
         issueMonth: String(d.getMonth() + 1),
         certUrl: A.certLink(id),
