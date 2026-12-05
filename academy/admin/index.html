@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin | Tik-AI Academy</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../academy.css?v=1">
+<style>
+  main{max-width:1180px;margin:0 auto;padding:10px 24px 0}
+  .kop{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+  .kop h1{font-size:30px;font-weight:800;margin-top:6px}
+  .seg{display:inline-flex;padding:3px;border:1px solid #3a2c5e;border-radius:999px;background:rgba(22,13,42,.9)}
+  .seg button{border:0;background:transparent;color:var(--muted);font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:var(--yellow);color:#1a1030}
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+  .kpi{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:16px;display:flex;flex-direction:column;gap:2px}
+  .kpi span{font-size:12px;color:var(--muted)}
+  .kpi b{font-size:32px;font-weight:800;line-height:1.15}
+  .kpi em{font-style:normal;font-size:12px;color:var(--muted)}
+  .kpi em.op{color:var(--cyan)}.kpi em.neer{color:var(--rood)}
+  .kpi.goud{border-color:rgba(255,211,110,.5);background:linear-gradient(160deg,rgba(255,211,110,.12),var(--surface))}
+  .kpi.goud b{color:var(--yellow)}
+  .grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+  .paneel{border:1px solid var(--line);border-radius:18px;background:rgba(22,13,42,.6);padding:20px}
+  .paneel h2{font-size:16px}
+  .trechter{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+  .trechter li{display:grid;grid-template-columns:190px 1fr 40px;align-items:center;gap:12px;font-size:13px}
+  .trechter li span{color:var(--muted)}
+  .trechter li i{display:block;height:12px;min-width:2px;width:var(--w);border-radius:6px;background:linear-gradient(90deg,var(--pink),var(--cyan))}
+  .trechter li b{text-align:right}
+  .trechter li.let span,.trechter li.let b{color:var(--yellow)}
+  .trechter li.let i{background:linear-gradient(90deg,var(--yellow),#ff9b5e)}
+  .hint{margin-top:14px;font-size:13px;color:var(--yellow)}
+  .staven{display:flex;align-items:flex-end;gap:10px;height:130px;margin-top:26px;border-bottom:1px solid var(--line)}
+  .staven i{flex:1;height:var(--h);min-height:2px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--pink),rgba(155,92,255,.25));position:relative}
+  .staven b{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:12px;font-weight:600}
+  .weken{display:flex;gap:10px;margin-top:6px}.weken span{flex:1;text-align:center;font-size:11px;color:var(--muted)}
+  .acties{display:flex;gap:10px;flex-wrap:wrap}
+  .zoek{width:260px;padding:9px 14px;font-size:14px}
+  .klein{padding:9px 16px;font-size:13px}
+  .tabel-wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:13px;min-width:820px}
+  th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:10px 12px;border-bottom:1px solid var(--line)}
+  td{padding:12px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:middle}
+  tr:hover td{background:rgba(155,92,255,.06)}
+  .vg{display:inline-block;width:60px;height:6px;border-radius:6px;background:var(--line);margin-right:8px;vertical-align:middle;overflow:hidden}
+  .vg i{display:block;height:100%;width:var(--w);background:var(--cyan)}
+  .cid{color:var(--yellow);text-decoration:none;font-weight:600}
+  .weg{color:var(--rood);font-size:12px}
+  details.menu{position:relative}
+  details.menu summary{list-style:none;cursor:pointer;border:1px solid #3a2c5e;border-radius:8px;width:34px;height:30px;display:grid;place-items:center}
+  details.menu summary::-webkit-details-marker{display:none}
+  details.menu div{position:absolute;right:0;top:36px;z-index:5;min-width:200px;padding:6px;border:1px solid #3a2c5e;border-radius:12px;background:#140b27;display:grid;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+  details.menu button,details.menu a{all:unset;cursor:pointer;padding:9px 12px;border-radius:8px;font-size:13px;color:var(--ink)}
+  details.menu button:hover,details.menu a:hover,details.menu button:focus-visible,details.menu a:focus-visible{background:rgba(155,92,255,.15)}
+  details.menu .rood{color:var(--rood)}
+  .leeg{color:var(--muted);font-size:13px;padding:14px 12px}
+  @media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.trechter li{grid-template-columns:120px 1fr 34px}.zoek{width:100%}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="../config.js?v=1"></script>
+<script src="../academy.js?v=1"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
+<symbol id="logo" viewBox="0 0 60 60"><text x="19" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#gl)">R</text><text x="41" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#gl)">T</text><path d="M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z" fill="none" stroke="url(#gl)" stroke-width=".7" stroke-linejoin="round"/></symbol></defs></svg>
+
+<header class="top">
+  <a class="logo" href="/" aria-label="Ritesh Tikai, naar de homepage"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav aria-label="Hoofdmenu"><a href="/academy/">Academy</a></nav>
+  <button class="wie" id="uit" type="button" hidden>Uitloggen</button>
+</header>
+
+<main id="app"><p class="laden">Laden…</p></main>
+
+<script>
+(async function () {
+  const A = window.Academy, sb = A.sb, esc = A.esc, app = document.getElementById("app");
+  let M = [], D = null, periode = 30, zoek = "";
+  M = await fetch("../modules.json?v=1").then(r => r.json());
+
+  const uit = document.getElementById("uit");
+  uit.addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); });
+
+  function inlog() {
+    app.innerHTML = `<section class="kaart" style="max-width:480px;margin:0 auto">
+      <p class="kick">✦ Tik-AI Academy · Admin</p><h1 style="font-size:28px;font-weight:800;margin:8px 0">Inloggen</h1>
+      <form id="f" novalidate><label class="sr" for="mail">E-mailadres</label>
+      <input class="invoer" id="mail" type="email" autocomplete="email" placeholder="jij@bedrijf.nl" style="margin-top:12px">
+      <div style="margin-top:12px"><button class="knop" type="submit">Stuur mijn inlogcode</button></div>
+      <p class="melding" id="ml" role="status" aria-live="polite"></p></form></section>`;
+    document.getElementById("f").addEventListener("submit", async e => {
+      e.preventDefault();
+      const ml = document.getElementById("ml"), mail = document.getElementById("mail").value.trim();
+      const { error } = await sb.auth.signInWithOtp({ email: mail, options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: false } });
+      ml.className = error ? "melding fout" : "melding ok";
+      ml.textContent = error ? (error.status === 429 ? "Even te veel aanvragen. Probeer het later opnieuw." : "Inloggen lukt niet met dit adres.") : "Check je mail en typ de code hieronder.";
+      if (error || document.getElementById("codef")) return;
+      e.target.insertAdjacentHTML("afterend", `<form id="codef" novalidate style="margin-top:14px"><label class="sr" for="code">Code uit de mail</label>
+        <input class="invoer" id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Code uit de mail">
+        <div style="margin-top:10px"><button class="knop" type="submit">Log in</button></div><p class="melding" id="cmld" role="status"></p></form>`);
+      document.getElementById("codef").addEventListener("submit", async ev => {
+        ev.preventDefault();
+        const { error: e2 } = await sb.auth.verifyOtp({ email: mail, token: document.getElementById("code").value.replace(/\D/g, ""), type: "email" });
+        if (e2) { const c = document.getElementById("cmld"); c.className = "melding fout"; c.textContent = "Deze code klopt niet of is verlopen."; }
+      });
+    });
+  }
+
+  async function laad() {
+    const [leden, certs, kliks, antw] = await Promise.all([
+      sb.rpc("leden_overzicht"),
+      sb.from("certificaten").select("id,user_id,naam,uitgegeven,ingetrokken"),
+      sb.from("kliks").select("soort,moment").limit(100000),
+      sb.from("antwoorden").select("module,vraag,goed,moment").limit(100000)
+    ]);
+    const fout = [leden, certs, kliks, antw].find(r => r.error);
+    if (fout) throw fout.error;
+    const cmap = Object.fromEntries((certs.data || []).map(c => [c.user_id, c]));
+    D = { leden: (leden.data || []).map(l => ({ ...l, cert: cmap[l.user_id] || null })), certs: certs.data || [], kliks: kliks.data || [], antw: antw.data || [] };
+  }
+
+  const dag = 864e5;
+  const inPeriode = (t, van, tot) => { const x = new Date(t).getTime(); return x >= van && x < tot; };
+  function bereik(offset) {
+    const nu = Date.now();
+    if (!periode) return [0, nu + 1];
+    return [nu - (offset + 1) * periode * dag, nu - offset * periode * dag + (offset ? 0 : 1)];
+  }
+  const tel = (lijst, veld, van, tot, filter) => lijst.filter(x => (!filter || filter(x)) && inPeriode(x[veld], van, tot)).length;
+
+  function verschil(nu, vorig) {
+    if (!periode) return "";
+    if (!vorig) return nu ? `<em class="op">nieuw deze periode</em>` : `<em>geen verschil</em>`;
+    const p = Math.round((nu - vorig) / vorig * 100);
+    return `<em class="${p >= 0 ? "op" : "neer"}">${p >= 0 ? "+" : ""}${p}% t.o.v. vorige periode</em>`;
+  }
+  const pct = (a, b) => b ? Math.round(a / b * 100) + "%" : "0%";
+
+  function weeknr(d) { const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const dn = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - dn); const j = new Date(Date.UTC(t.getUTCFullYear(), 0, 1)); return Math.ceil(((t - j) / dag + 1) / 7); }
+
+  function render() {
+    const [van, tot] = bereik(0), [pvan, ptot] = bereik(1);
+    const nieuw = tel(D.leden, "lid_sinds", van, tot), nieuwVorig = tel(D.leden, "lid_sinds", pvan, ptot);
+    const k = s => tel(D.kliks, "moment", van, tot, x => x.soort === s);
+    const stappen0 = [1, 2, 3, 4, 5].map(n => k("m" + n));
+    const start = Math.max(k("start"), ...stappen0), certN = tel(D.certs, "uitgegeven", van, tot, c => !c.ingetrokken), li = k("linkedin"), audit = k("audit");
+    const stappen = stappen0;
+    const max = Math.max(start, ...stappen, 1);
+    let grootsteVal = -1, valIdx = -1;
+    let vorige = start;
+    stappen.forEach((v, i) => { const val = vorige - v; if (vorige > 0 && val > grootsteVal) { grootsteVal = val; valIdx = i; } vorige = v; });
+    const trechter = [["Gestart", start, -1], ...stappen.map((v, i) => [`Module ${i + 1} · ${M[i].titel}`, v, i])]
+      .map(([t, v, i]) => `<li class="${i === valIdx && grootsteVal > 0 ? "let" : ""}"><span>${esc(t)}</span><i style="--w:${v / max * 100}%"></i><b>${v}</b></li>`).join("");
+
+    const weken = [];
+    for (let w = 7; w >= 0; w--) {
+      const eind = Date.now() - w * 7 * dag, begin = eind - 7 * dag;
+      weken.push({ nr: weeknr(new Date(eind - dag)), n: D.leden.filter(l => inPeriode(l.lid_sinds, begin, eind + (w ? 0 : 1))).length });
+    }
+    const wmax = Math.max(...weken.map(w => w.n), 1);
+
+    const groepen = {};
+    D.antw.filter(a => inPeriode(a.moment, van, tot)).forEach(a => { const s = a.module + "-" + a.vraag; (groepen[s] = groepen[s] || { m: a.module, v: a.vraag, n: 0, f: 0 }); groepen[s].n++; if (!a.goed) groepen[s].f++; });
+    const lastig = Object.values(groepen).filter(g => g.f > 0).sort((a, b) => b.f / b.n - a.f / a.n || b.n - a.n)[0];
+    const lastigTekst = lastig ? `"${esc(M[lastig.m - 1].quiz[lastig.v - 1].vraag)}" · ${Math.round(lastig.f / lastig.n * 100)}% fout (${lastig.n}× beantwoord)` : "Nog geen foute antwoorden in deze periode.";
+
+    const q = zoek.toLowerCase();
+    const rijen = D.leden.filter(l => !q || (l.email || "").toLowerCase().includes(q) || (l.naam || "").toLowerCase().includes(q) || (l.certificaat || "").toLowerCase().includes(q));
+    const kort = d => d ? new Date(d).toLocaleDateString("nl-NL", { day: "numeric", month: "short" }) : "nooit";
+    const tabel = rijen.map(l => {
+      const c = l.cert;
+      const certCel = c ? `<a class="cid" href="../c/?id=${esc(c.id)}" target="_blank" rel="noopener">${esc(c.id)}</a>${c.ingetrokken ? ' <span class="weg">ingetrokken</span>' : ""}` : '<span class="muted">nog niet</span>';
+      const menu = `<details class="menu"><summary aria-label="Acties voor ${esc(l.email)}">⋯</summary><div>
+        ${c ? `<a href="../c/?id=${esc(c.id)}" target="_blank" rel="noopener">Certificaat bekijken</a>
+        <button type="button" data-a="naam" data-id="${esc(c.id)}" data-naam="${esc(c.naam)}">Naam corrigeren</button>
+        <button type="button" data-a="intrek" data-id="${esc(c.id)}" data-w="${c.ingetrokken ? "0" : "1"}">${c.ingetrokken ? "Certificaat herstellen" : "Certificaat intrekken"}</button>` : ""}
+        <button type="button" class="rood" data-a="weg" data-u="${esc(l.user_id)}" data-mail="${esc(l.email)}">Lid verwijderen</button></div></details>`;
+      return `<tr><td>${esc(c ? c.naam : "")}</td><td>${esc(l.email)}</td><td>${kort(l.lid_sinds)}</td><td><span class="vg"><i style="--w:${l.modules / 5 * 100}%"></i></span>${l.modules}/5</td><td>${certCel}</td><td>${kort(l.laatst_actief)}</td><td>${menu}</td></tr>`;
+    }).join("");
+
+    app.innerHTML = `<div class="kop"><div><p class="kick">✦ Tik-AI Academy · Admin</p><h1>Overzicht</h1></div>
+      <div class="seg" role="group" aria-label="Periode">${[[7, "7 dagen"], [30, "30 dagen"], [0, "Alles"]].map(([p, t]) => `<button type="button" data-p="${p}" aria-pressed="${periode === p}">${t}</button>`).join("")}</div></div>
+      <div class="kpis">
+        <div class="kpi"><span>Nieuwe leden</span><b>${nieuw}</b>${verschil(nieuw, nieuwVorig)}</div>
+        <div class="kpi"><span>Gestart met module 1</span><b>${start}</b><em>ook zonder account</em></div>
+        <div class="kpi"><span>Certificaten</span><b>${certN}</b><em>${start ? pct(Math.min(certN, start), start) + " van de starters" : "nog geen starters"}</em></div>
+        <div class="kpi"><span>Op LinkedIn gezet</span><b>${li}</b><em>kliks op de LinkedIn-knop</em></div>
+        <div class="kpi goud"><span>Naar AI-audit</span><b>${audit}</b><em>kliks op de audit-knop</em></div>
+      </div>
+      <div class="grid2">
+        <div class="paneel"><h2>Waar haken mensen af?</h2><ul class="trechter">${trechter}</ul>
+          <p class="hint">${grootsteVal > 0 ? `✦ Grootste uitval bij module ${valIdx + 1}: ${grootsteVal} ${grootsteVal === 1 ? "persoon" : "mensen"}.` : "✦ Nog te weinig gegevens."}</p></div>
+        <div class="paneel"><h2>Nieuwe leden per week</h2>
+          <div class="staven" role="img" aria-label="Nieuwe leden per week, laatste 8 weken: ${weken.map(w => w.n).join(", ")}">${weken.map(w => `<i style="--h:${w.n / wmax * 100}%"><b>${w.n}</b></i>`).join("")}</div>
+          <div class="weken">${weken.map(w => `<span>wk ${w.nr}</span>`).join("")}</div>
+          <h2 style="margin-top:22px">Lastigste quizvraag</h2><p class="muted" style="font-size:13px;margin-top:4px">${lastigTekst}</p>
+          <p class="muted" style="font-size:11px;margin-top:6px">Alleen antwoorden van ingelogde leden.</p></div>
+      </div>
+      <div class="paneel" style="margin-top:16px">
+        <div class="kop" style="margin-bottom:12px"><h2>Leden (${D.leden.length})</h2>
+          <div class="acties"><input class="invoer zoek" id="zoek" type="search" placeholder="Zoek op naam, e-mail of ID" aria-label="Zoek leden" value="${esc(zoek)}"><button class="knop licht klein" type="button" id="csv">Exporteer CSV</button></div></div>
+        <div class="tabel-wrap"><table><thead><tr><th>Naam</th><th>E-mail</th><th>Lid sinds</th><th>Voortgang</th><th>Certificaat</th><th>Laatst actief</th><th><span class="sr">Acties</span></th></tr></thead>
+        <tbody>${tabel}</tbody></table>${rijen.length ? "" : '<p class="leeg">Geen leden gevonden.</p>'}</div>
+      </div>`;
+
+    app.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => { periode = Number(b.dataset.p); render(); }));
+    const z = document.getElementById("zoek");
+    z.addEventListener("input", () => { zoek = z.value; const pos = z.selectionStart; render(); const n = document.getElementById("zoek"); n.focus(); n.setSelectionRange(pos, pos); });
+    document.getElementById("csv").addEventListener("click", exporteer);
+    app.querySelectorAll("[data-a]").forEach(b => b.addEventListener("click", () => actie(b)));
+  }
+
+  function exporteer() {
+    const kol = ["naam", "email", "lid_sinds", "laatst_actief", "modules", "certificaat", "ingetrokken"];
+    const cel = v => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
+    const regels = [kol.join(";")].concat(D.leden.map(l => [l.cert ? l.cert.naam : "", l.email, l.lid_sinds, l.laatst_actief, l.modules, l.cert ? l.cert.id : "", l.cert ? (l.cert.ingetrokken ? "ja" : "nee") : ""].map(cel).join(";")));
+    const blob = new Blob(["﻿" + regels.join("\n")], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "tik-ai-academy-leden.csv"; a.click(); URL.revokeObjectURL(a.href);
+  }
+
+  async function actie(b) {
+    let res;
+    if (b.dataset.a === "naam") {
+      const n = prompt("Nieuwe naam op het certificaat:", b.dataset.naam);
+      if (!n || n.trim().length < 2) return;
+      res = await sb.from("certificaten").update({ naam: n.trim() }).eq("id", b.dataset.id);
+    } else if (b.dataset.a === "intrek") {
+      const intrekken = b.dataset.w === "1";
+      if (!confirm(intrekken ? `Certificaat ${b.dataset.id} intrekken? De openbare link toont dan "niet gevonden".` : `Certificaat ${b.dataset.id} herstellen?`)) return;
+      res = await sb.from("certificaten").update({ ingetrokken: intrekken }).eq("id", b.dataset.id);
+    } else if (b.dataset.a === "weg") {
+      if (!confirm(`Lid ${b.dataset.mail} definitief verwijderen? Voortgang, antwoorden en certificaat verdwijnen. Dit kan niet ongedaan worden.`)) return;
+      res = await sb.rpc("admin_verwijder_lid", { p_user: b.dataset.u });
+    }
+    if (res && res.error) { alert("Dat lukte niet: " + res.error.message); return; }
+    await laad(); render();
+  }
+
+  async function start() {
+    const user = await A.gebruiker();
+    if (!user) return inlog();
+    uit.hidden = false;
+    const { data: isAdmin } = await sb.rpc("is_admin");
+    if (!isAdmin) {
+      app.innerHTML = `<section class="kaart" style="max-width:520px;margin:0 auto"><p class="kick">Admin</p><h1 style="font-size:26px;font-weight:800;margin:8px 0">Geen toegang</h1><p class="muted">Je bent ingelogd als ${esc(user.email)}, maar dit account is geen admin.</p></section>`;
+      return;
+    }
+    try { await laad(); render(); }
+    catch (e) { app.innerHTML = `<p class="laden">Gegevens laden lukte niet: ${esc(e.message || e)}</p>`; }
+  }
+
+  sb.auth.onAuthStateChange(ev => { if (ev === "SIGNED_IN") setTimeout(start, 0); });
+  if (location.search.includes("code=")) history.replaceState(null, "", location.pathname);
+  start();
+})();
+</script>
+</body>
+</html>

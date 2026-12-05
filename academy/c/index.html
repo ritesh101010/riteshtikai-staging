@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certificaat | Tik-AI Academy</title>
+<meta name="description" content="Certificaat van de Tik-AI Academy van Ritesh Tikai.">
+<meta property="og:title" content="Certificaat Tik-AI Academy">
+<meta property="og:description" content="Behaald na vijf modules over AI slim en veilig gebruiken.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../academy.css?v=1">
+<style>
+  main{max-width:1040px;margin:0 auto;padding:10px 24px 0}
+  .publiek{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center;margin-top:10px}
+  .echt{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(94,242,255,.1);border:1px solid rgba(94,242,255,.45);color:var(--cyan);font-size:13px;font-weight:600}
+  .publiek h1{font-size:28px;font-weight:800;margin:14px 0 8px}
+  .gegevens{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:10px;font-size:14px}
+  .gegevens li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+  .gegevens span{color:var(--muted)}
+  .stack{display:grid;gap:10px}
+  @media (max-width:800px){.publiek{grid-template-columns:1fr}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="../config.js?v=1"></script>
+<script src="../academy.js?v=1"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
+<symbol id="logo" viewBox="0 0 60 60"><text x="19" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#gl)">R</text><text x="41" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#gl)">T</text><path d="M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z" fill="none" stroke="url(#gl)" stroke-width=".7" stroke-linejoin="round"/><path d="M30 18 L30.6 29.4 L42 30 L30.6 30.6 L30 42 L29.4 30.6 L18 30 L29.4 29.4 Z" fill="none" stroke="url(#gl)" stroke-width=".45" transform="rotate(45 30 30)"/><circle cx="30" cy="30" r=".9" fill="url(#gl)"/></symbol></defs></svg>
+
+<header class="top">
+  <a class="logo" href="/" aria-label="Ritesh Tikai, naar de homepage"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav aria-label="Hoofdmenu"><a href="/">Home</a><a href="/ai-audit/">AI-audit</a><a href="/academy/">Academy</a></nav>
+</header>
+
+<main id="app"><p class="laden">Certificaat laden…</p></main>
+
+<footer class="voet"><span>Tik-AI Academy · Ritesh Tikai</span><span><a href="../privacy/">Privacy</a> · <a href="/">riteshtikai.com</a></span></footer>
+
+<script>
+(async function () {
+  const A = window.Academy, esc = A.esc, app = document.getElementById("app");
+  const id = (new URLSearchParams(location.search).get("id") || "").trim().toUpperCase();
+  const nietGevonden = () => {
+    app.innerHTML = `<section class="kaart" style="max-width:560px;margin:0 auto"><p class="kick">Certificaat</p><h1 style="font-size:28px;font-weight:800;margin:8px 0">Niet gevonden</h1><p class="muted">Dit certificaat bestaat niet of is ingetrokken. Controleer de link.</p><div class="knoppen" style="margin-top:18px"><a class="knop" href="/academy/">Naar de Tik-AI Academy</a></div></section>`;
+  };
+  if (!/^TA-[A-Z0-9]{6}$/.test(id)) return nietGevonden();
+  const { data, error } = await A.sb.rpc("toon_certificaat", { p_id: id });
+  if (error || !data || !data.length) return nietGevonden();
+  const c = data[0];
+  document.title = "Certificaat " + c.naam + " | Tik-AI Academy";
+  app.innerHTML = `<div class="publiek">
+    ${A.certHTML(c)}
+    <div>
+      <span class="echt">✓ Echt certificaat</span>
+      <h1>Uitgegeven door de Tik-AI Academy</h1>
+      <p class="muted">Behaald na vijf modules met opdrachten en quizvragen over AI slim en veilig gebruiken.</p>
+      <ul class="gegevens">
+        <li><span>Naam</span>${esc(c.naam)}</li>
+        <li><span>Datum</span>${A.datumNL(c.uitgegeven)}</li>
+        <li><span>ID</span>${esc(c.id)}</li>
+      </ul>
+      <div class="stack">
+        <a class="knop" href="/academy/">Doe de academy zelf →</a>
+        <a class="knop licht" href="/ai-audit/" id="au">Wat kan AI voor jouw bedrijf? AI-audit</a>
+      </div>
+    </div>
+  </div>`;
+  document.getElementById("au").addEventListener("click", () => A.tel("audit"));
+})();
+</script>
+</body>
+</html>

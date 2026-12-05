@@ -1,0 +1,77 @@
+[
+  {
+    "nr": 1, "titel": "Wat AI kan", "minuten": 6,
+    "kern": "Een AI-chatbot voorspelt woord voor woord het best passende antwoord. Daardoor is hij sterk in taal, maar weet hij niet altijd wat waar is.",
+    "blokken": [
+      {"kop": "Goed in", "punten": ["Teksten schrijven en herschrijven", "Samenvatten", "Ideeën bedenken", "Iets simpel uitleggen"]},
+      {"kop": "Minder goed in", "punten": ["Actuele feiten, als hij niet kan zoeken", "Precies rekenen", "Jouw bedrijf kennen, als jij het niet vertelt"]}
+    ],
+    "let_op": "AI klinkt altijd zeker, ook als het antwoord fout is.",
+    "opdracht": "Vraag een AI-tool om je bedrijf in drie zinnen uit te leggen aan een kind van 10. Wat klopt er en wat verzint hij?",
+    "quiz": [
+      {"vraag": "Hoe komt een AI-chatbot aan zijn antwoord?", "opties": ["Hij zoekt het altijd op internet op", "Hij voorspelt welke woorden het best passen", "Een mens typt het snel voor je"], "goed": 1, "uitleg": "Precies. Daarom is AI sterk in taal, maar niet altijd in feiten."},
+      {"vraag": "Waar is AI het sterkst in?", "opties": ["De tekst van je offerte herschrijven", "Het saldo van je bankrekening weten", "De voetbaluitslag van gisteren, zonder internet"], "goed": 0, "uitleg": "Klopt. Taal is waar AI het best in is."},
+      {"vraag": "AI geeft een antwoord en klinkt heel zeker. Wat betekent dat?", "opties": ["Dat het antwoord klopt", "Niets: AI klinkt altijd zeker, ook als het fout is", "Dat er een bron achter zit"], "goed": 1, "uitleg": "Goed. Zekerheid in de toon zegt niets over de waarheid."}
+    ]
+  },
+  {
+    "nr": 2, "titel": "Goed vragen", "minuten": 7,
+    "kern": "Hoe beter je uitlegt, hoe beter het antwoord. Zie AI als een slimme nieuwe collega die je bedrijf nog niet kent.",
+    "blokken": [
+      {"kop": "Het recept", "punten": ["Rol: wie moet AI zijn?", "Doel: wat wil je hebben?", "Context: voor wie, en wat moet AI weten?", "Vorm: lengte, toon en opmaak"]}
+    ],
+    "voorbeeld": {"zwak": "Schrijf een post over onze actie.", "sterk": "Je bent social media-schrijver voor een bakkerij in Utrecht. Schrijf een Instagram-post over 20% korting op taarten dit weekend. Voor jonge gezinnen, warm en luchtig, maximaal 60 woorden, met 3 hashtags."},
+    "let_op": "Niet goed? Zeg wat er anders moet. Het is een gesprek, geen zoekbalk.",
+    "opdracht": "Neem een vraag die je deze week aan AI stelde. Herschrijf hem met het recept en vergelijk de twee antwoorden.",
+    "quiz": [
+      {"vraag": "Welke vraag geeft het beste antwoord?", "opties": ["Schrijf een mail.", "Schrijf een korte, vriendelijke mail aan een klant die te laat betaalde, met de betaallink erin.", "Mail klant betaling."], "goed": 1, "uitleg": "Ja. Doel, ontvanger, toon en inhoud staan erin."},
+      {"vraag": "Het eerste antwoord is net niet goed. Wat doe je?", "opties": ["Opnieuw beginnen in een nieuw gesprek", "Uitleggen wat er anders moet", "Het antwoord toch gebruiken"], "goed": 1, "uitleg": "Klopt. Bijsturen is sneller en geeft betere resultaten."},
+      {"vraag": "Welke informatie helpt AI het meest bij een tekst voor je bedrijf?", "opties": ["Wie je doelgroep is en welke toon je wilt", "Hoe laat het is", "Niets, AI weet dat al"], "goed": 0, "uitleg": "Goed. AI kent je klanten niet, jij wel."}
+    ]
+  },
+  {
+    "nr": 3, "titel": "Controleren", "minuten": 6,
+    "kern": "Jij blijft verantwoordelijk voor wat je deelt. Check altijd eerst.",
+    "blokken": [
+      {"kop": "Check dit", "punten": ["Feiten en cijfers: is er een bron?", "Namen, datums en bedragen", "Klopt het met wat jij zelf weet?", "Past de toon bij jouw bedrijf?"]},
+      {"kop": "Rode vlaggen", "punten": ["Cijfers zonder bron", "Bronnen die je niet kunt vinden", "Te mooi om waar te zijn"]}
+    ],
+    "let_op": "Vraag AI gerust: waar ben je onzeker over? Of: geef je bronnen.",
+    "opdracht": "Laat AI vijf feiten over jouw branche geven. Zoek er twee op bij een echte bron. Kloppen ze?",
+    "quiz": [
+      {"vraag": "AI geeft een cijfer zonder bron. Wat doe je?", "opties": ["Overnemen, AI weet het", "Vragen om de bron en zelf checken", "Dezelfde vraag nog eens stellen"], "goed": 1, "uitleg": "Goed. Vertrouw cijfers pas als je de bron kent."},
+      {"vraag": "AI noemt een onderzoek dat je nergens kunt vinden. Wat nu?", "opties": ["Het bestaat vast, AI weet meer", "Niet gebruiken: AI kan bronnen verzinnen", "Toch noemen, niemand checkt het"], "goed": 1, "uitleg": "Klopt. AI verzint soms bronnen die echt lijken."},
+      {"vraag": "Wie is verantwoordelijk voor een tekst die je met AI maakt?", "opties": ["Het bedrijf achter de AI", "Jij", "Niemand"], "goed": 1, "uitleg": "Ja. Wat jij deelt, staat op jouw naam."}
+    ]
+  },
+  {
+    "nr": 4, "titel": "Veilig en verantwoord", "minuten": 7,
+    "kern": "Wat je in een AI-tool plakt, verlaat je bedrijf. Wees er zuinig op.",
+    "blokken": [
+      {"kop": "Niet in een gratis AI-tool", "punten": ["Klantgegevens zoals namen, adressen en BSN", "Wachtwoorden", "Contracten en bedrijfsgeheimen", "Medische informatie"]},
+      {"kop": "Wel", "punten": ["Tekst zonder namen: schrijf 'Klant A'", "Openbare informatie", "Je eigen teksten zonder gevoelige gegevens"]}
+    ],
+    "let_op": "In de EU geldt de AI Act. Werkgevers moeten zorgen dat hun mensen genoeg weten van AI. Deze academy is een goed begin.",
+    "opdracht": "Maak voor jezelf of je team vijf regels: dit mag wel en dit mag niet in AI.",
+    "quiz": [
+      {"vraag": "Mag je klantgegevens in een gratis AI-tool plakken?", "opties": ["Ja, dat doet iedereen", "Nee, maak ze eerst anoniem", "Alleen als het snel moet"], "goed": 1, "uitleg": "Goed. Haal namen en gegevens weg voor je iets plakt."},
+      {"vraag": "Wat is het veiligst om in AI te gebruiken?", "opties": ["De echte naam van je klant", "'Klant A'", "Het BSN van je klant"], "goed": 1, "uitleg": "Klopt. AI heeft de echte naam niet nodig."},
+      {"vraag": "Wat vraagt de AI Act van werkgevers?", "opties": ["Dat ze AI verbieden", "Dat medewerkers genoeg weten van AI", "Niets"], "goed": 1, "uitleg": "Ja. AI-kennis in je team is verplicht."}
+    ]
+  },
+  {
+    "nr": 5, "titel": "Jouw workflow", "minuten": 8,
+    "kern": "Begin klein. Kies één taak die je elke week doet en laat AI het eerste stuk doen.",
+    "blokken": [
+      {"kop": "Goede eerste taken", "punten": ["Concept-antwoorden op klantmails", "Notulen samenvatten", "Posts voor social media", "Teksten voor offertes"]},
+      {"kop": "Zo doe je het", "punten": ["Kies één taak", "Schrijf je vaste vraag met het recept", "Laat AI het concept maken", "Check en maak het zelf af", "Bewaar je vraag als sjabloon"]}
+    ],
+    "let_op": "AI doet het eerste stuk, jij het laatste.",
+    "opdracht": "Kies je taak, schrijf je vaste vraag en bewaar hem. Gebruik hem deze week drie keer.",
+    "quiz": [
+      {"vraag": "Wat is een goede eerste taak voor AI?", "opties": ["Je hele boekhouding", "Concept-antwoorden op vaste klantvragen", "Beslissen wie je aanneemt"], "goed": 1, "uitleg": "Goed. Klein, vaak terugkerend en jij checkt het."},
+      {"vraag": "Wie maakt de tekst af?", "opties": ["AI", "Jij", "De klant"], "goed": 1, "uitleg": "Klopt. Jij geeft de laatste check en je eigen toon."},
+      {"vraag": "Waarom bewaar je je vraag als sjabloon?", "opties": ["Zodat je hem steeds opnieuw kunt gebruiken", "Omdat het verplicht is", "Anders werkt AI niet"], "goed": 0, "uitleg": "Ja. Zo bespaar je elke week weer tijd."}
+    ]
+  }
+]
