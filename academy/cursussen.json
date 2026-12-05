@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ai-slim-gebruiken",
+    "titel": "AI slim gebruiken",
+    "kort": "Vijf korte modules over AI in je werk. Rond ze af en haal je certificaat.",
+    "status": "open",
+    "modules": "modules.json"
+  },
+  {
+    "id": "nieuwe-cursus",
+    "titel": "Nieuwe cursus",
+    "kort": "Komt eraan.",
+    "status": "binnenkort"
+  }
+]

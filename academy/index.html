@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tik-AI Academy | Ritesh Tikai</title>
-<meta name="description" content="Leer AI slim en veilig gebruiken in je werk. Vijf korte modules, gratis, met certificaat.">
+<meta name="description" content="Leer AI slim en veilig gebruiken in je werk. Korte cursussen, gratis, met certificaat.">
 <link rel="canonical" href="https://riteshtikai.com/academy/">
 <meta property="og:title" content="Tik-AI Academy">
 <meta property="og:description" content="Vijf korte modules over AI slim en veilig gebruiken. Gratis, met certificaat.">
@@ -85,6 +85,9 @@
   .optie:disabled{cursor:default}
   .fb{min-height:24px;margin-top:14px;font-size:15px}
   .fb.goed{color:var(--cyan)}.fb.fout{color:var(--rood)}
+  .opnieuw{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+  .opnieuw li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 16px;border:1px solid var(--line);border-radius:14px;font-size:14px}
+  .opnieuw a{color:var(--yellow);font-weight:600;text-decoration:none;white-space:nowrap}
   .klaar{text-align:center;padding:40px 24px}
   .klaar .grote-ster{width:92px;height:92px;fill:var(--yellow);filter:drop-shadow(0 0 22px rgba(255,211,110,.8));animation:verschijn .9s ease-out both}
   @keyframes verschijn{from{transform:scale(.2) rotate(-90deg);opacity:0}to{transform:none;opacity:1}}
@@ -106,10 +109,43 @@
   .audit{margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:24px 28px;border-radius:20px;border:1px solid rgba(255,211,110,.4);background:linear-gradient(120deg,rgba(255,211,110,.08),rgba(155,92,255,.08))}
   .audit h2{font-size:20px}
   @media (max-width:760px){.deel{grid-template-columns:1fr}}
+  /* dashboard */
+  .dash h1{font-size:clamp(32px,4.4vw,48px);font-weight:800;letter-spacing:-.03em;margin:6px 0 0}
+  .d-kop{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+  .d-kop>p{font-size:14px}
+  .d-boven{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:26px;align-items:stretch}
+  .kaart.goud{border-color:rgba(255,211,110,.45)}
+  .d-verder h2{font-size:24px;font-weight:800;margin:8px 0 4px}
+  .d-sterren{display:flex;gap:8px;margin:16px 0 20px}
+  .d-sterren svg{width:22px;height:22px}
+  .d-sterren .aan{fill:var(--yellow);filter:drop-shadow(0 0 6px rgba(255,211,110,.5))}
+  .d-sterren .uit{fill:none;stroke:#6a5c92;stroke-width:1.2}
+  .d-certs{display:grid;gap:12px;margin-top:12px}
+  .d-cert{display:grid;gap:8px;text-decoration:none;color:var(--ink);font-size:13px}
+  .d-cert .mini{aspect-ratio:1.414;max-width:240px;border:1px solid rgba(255,211,110,.4);border-radius:6px;padding:12px;background:#0e0820;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .2s}
+  .d-cert:hover .mini{border-color:var(--yellow)}
+  .d-cert small{font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .d-cert b{font-family:Cinzel,serif;font-weight:600;font-size:16px;color:var(--yellow)}
+  .d-titel{font-family:Cinzel,serif;font-weight:600;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--yellow);margin:40px 0 14px}
+  .d-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .d-cursus{display:flex;flex-direction:column;gap:8px;padding:22px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+  a.d-cursus:hover{border-color:var(--yellow);transform:translateY(-2px)}
+  .d-cursus h3{font-size:19px;font-weight:800}
+  .d-cursus p{font-size:14px}
+  .d-cursus.dicht{opacity:.6;border-style:dashed}
+  .tag{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid #3a2c5e;border-radius:99px;padding:3px 10px;color:var(--muted)}
+  .tag.ok{color:#8dffc0;border-color:rgba(141,255,192,.45)}
+  .tag.nu{color:var(--yellow);border-color:rgba(255,211,110,.5)}
+  .balkje{height:6px;border-radius:99px;background:#241a3d;overflow:hidden;margin-top:6px}
+  .balkje i{display:block;height:100%;background:linear-gradient(90deg,var(--yellow),#f0c96a)}
+  .d-onder{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font-size:13px}
+  .d-open{color:var(--yellow);font-weight:600}
+  .d-account{margin-top:34px;font-size:13px}
+  @media (max-width:820px){.d-boven,.d-grid{grid-template-columns:1fr}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="config.js?v=1"></script>
-<script src="academy.js?v=1"></script>
+<script src="academy.js?v=2"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
@@ -133,93 +169,194 @@
   const app = document.getElementById("app");
   const wie = document.getElementById("wie");
   const LINKEDIN_INLOG = false; // aanzetten zodra LinkedIn in Supabase is ingesteld
-  let M = [], user = null, cert = null;
-  const af = new Set(JSON.parse(localStorage.getItem("tikai_af") || "[]"));
-  const bewaarLokaal = () => localStorage.setItem("tikai_af", JSON.stringify([...af]));
+  const DREMPEL = 0.6; // 60% goed bij de eerste poging
 
-  M = await fetch("modules.json?v=1").then(r => r.json());
+  const C = await fetch("cursussen.json?v=1").then(r => r.json());
+  const OPEN = C.filter(c => c.status === "open");
+  const EERSTE = OPEN[0].id;
+  const cursus = id => C.find(c => c.id === id);
+  const MOD = {};
+  await Promise.all(OPEN.map(async c => { MOD[c.id] = await fetch(c.modules + "?v=1").then(r => r.json()); }));
+
+  // oude opslag (één cursus) overzetten naar de eerste cursus
+  if (localStorage.getItem("tikai_af") && !localStorage.getItem("tikai_af_" + EERSTE)) {
+    localStorage.setItem("tikai_af_" + EERSTE, localStorage.getItem("tikai_af"));
+    if (localStorage.getItem("tikai_s")) localStorage.setItem("tikai_s_" + EERSTE, localStorage.getItem("tikai_s"));
+  }
+  localStorage.removeItem("tikai_af"); localStorage.removeItem("tikai_s");
+
+  const ST = {};
+  const staat = id => ST[id] || (ST[id] = {
+    af: new Set(JSON.parse(localStorage.getItem("tikai_af_" + id) || "[]")),
+    S: JSON.parse(localStorage.getItem("tikai_s_" + id) || "{}")
+  });
+  const bewaar = id => { localStorage.setItem("tikai_af_" + id, JSON.stringify([...staat(id).af])); localStorage.setItem("tikai_s_" + id, JSON.stringify(staat(id).S)); };
+  const aantal = id => MOD[id].length;
+  const totaal = id => MOD[id].reduce((n, m) => n + m.quiz.length, 0);
+  const nodig = id => Math.ceil(totaal(id) * DREMPEL);
+  const score = id => Object.values(staat(id).S).filter(Boolean).length;
+  const foutModules = id => MOD[id].filter(m => m.quiz.some((_, v) => staat(id).S[m.nr + "-" + (v + 1)] !== true)).map(m => m.nr);
+  const volgende = id => { for (const m of MOD[id]) if (!staat(id).af.has(m.nr)) return m.nr; return null; };
+  const open = (id, nr) => nr === 1 || staat(id).af.has(nr - 1) || staat(id).af.has(nr);
+  const sterWoord = n => n === 1 ? "ster" : "sterren";
+
+  let user = null, certs = {};
 
   async function synchroniseer() {
     user = await A.gebruiker();
-    cert = null;
+    certs = {};
     if (!user) return;
-    const rijen = [...af].map(m => ({ user_id: user.id, module: m }));
-    if (rijen.length) await sb.from("voortgang").upsert(rijen, { onConflict: "user_id,module", ignoreDuplicates: true });
-    const { data: v } = await sb.from("voortgang").select("module");
-    (v || []).forEach(r => af.add(r.module));
-    bewaarLokaal();
-    const { data: c } = await sb.from("certificaten").select("id,naam,uitgegeven,ingetrokken").maybeSingle();
-    cert = c && !c.ingetrokken ? c : null;
+    for (const c of OPEN) {
+      const st = staat(c.id);
+      const rijen = [...st.af].map(m => ({ user_id: user.id, cursus: c.id, module: m }));
+      if (rijen.length) await sb.from("voortgang").upsert(rijen, { onConflict: "user_id,cursus,module", ignoreDuplicates: true });
+    }
+    const [{ data: v }, { data: ant }, { data: cs }] = await Promise.all([
+      sb.from("voortgang").select("cursus,module"),
+      sb.from("antwoorden").select("cursus,module,vraag,goed,moment,id").order("moment").order("id"),
+      sb.from("certificaten").select("id,naam,uitgegeven,ingetrokken,cursus")
+    ]);
+    (v || []).forEach(r => { if (MOD[r.cursus]) staat(r.cursus).af.add(r.module); });
+    for (const c of OPEN) {
+      const st = staat(c.id), db = {};
+      (ant || []).filter(r => r.cursus === c.id).forEach(r => { db[r.module + "-" + r.vraag] = r.goed; });
+      const ontbreekt = Object.keys(st.S).filter(k => !(k in db));
+      if (ontbreekt.length) await sb.from("antwoorden").insert(ontbreekt.map(k => { const [mo, vr] = k.split("-").map(Number); return { user_id: user.id, cursus: c.id, module: mo, vraag: vr, goed: st.S[k] }; }));
+      st.S = { ...db, ...Object.fromEntries(ontbreekt.map(k => [k, st.S[k]])) };
+      bewaar(c.id);
+    }
+    (cs || []).forEach(c => { if (!c.ingetrokken) certs[c.cursus] = c; });
   }
 
   function zetWie() {
-    if (user) { wie.textContent = "Mijn academy"; wie.href = "#/account"; }
+    if (user) { wie.textContent = "Mijn academy"; wie.href = "#/"; }
     else { wie.textContent = "Inloggen"; wie.href = "#/inloggen"; }
   }
 
-  const volgende = () => { for (const m of M) if (!af.has(m.nr)) return m.nr; return null; };
-  const open = nr => nr === 1 || af.has(nr - 1) || af.has(nr);
+  const sterSvg = (aan) => `<svg class="${aan ? "aan" : "uit"}" aria-hidden="true"><use href="#ster"/></svg>`;
 
-  /* ---------- overzicht ---------- */
-  function overzicht() {
-    const pos = [[9, 68], [29, 28], [50, 64], [71, 24], [91, 60]];
-    const nu = volgende();
+  /* ---------- dashboard ---------- */
+  function dashboard() {
+    const lijstCerts = Object.values(certs);
+    const voornaam = lijstCerts.length ? lijstCerts[0].naam.trim().split(/\s+/)[0] : "";
+    const gestart = OPEN.filter(c => staat(c.id).af.size > 0).length;
+
+    // volgende stap: eerst een cursus die bezig is, dan een nieuwe, dan een certificaat dat nog gehaald kan worden
+    let doel = OPEN.find(c => staat(c.id).af.size > 0 && volgende(c.id))
+      || OPEN.find(c => !certs[c.id] && !volgende(c.id))
+      || OPEN.find(c => staat(c.id).af.size === 0);
+    let verder;
+    if (doel) {
+      const st = staat(doel.id), nu = volgende(doel.id), n = aantal(doel.id);
+      const m = nu ? MOD[doel.id][nu - 1] : null;
+      const sterren = MOD[doel.id].map(x => sterSvg(st.af.has(x.nr))).join("");
+      verder = `<div class="kaart goud d-verder">
+        <p class="kick">${st.af.size ? "Ga verder" : "Begin hier"}</p>
+        <h2>${esc(doel.titel)}${m ? " · module " + m.nr : ""}</h2>
+        <p class="muted">${m ? esc(m.titel) + " · ± " + m.minuten + " min" : "Alle " + n + " modules af. Tijd voor je certificaat."}</p>
+        <div class="d-sterren" role="img" aria-label="${st.af.size} van ${n} sterren">${sterren}</div>
+        <a class="knop" href="${m ? `#/c/${doel.id}/m${m.nr}` : `#/c/${doel.id}/certificaat`}">${m ? (st.af.size ? "Verder met module " + m.nr : "Start met module 1") + " →" : "Haal je certificaat ✦"}</a>
+      </div>`;
+    } else {
+      verder = `<div class="kaart goud d-verder"><p class="kick">Alles af</p><h2>Je hebt alle cursussen gehaald ✦</h2><p class="muted">Nieuwe cursussen komen eraan. Je ziet ze hieronder.</p></div>`;
+    }
+
+    let certBlok;
+    if (lijstCerts.length) {
+      certBlok = `<div class="kaart"><p class="kick">Mijn certificaten</p><div class="d-certs">${lijstCerts.map(c => `
+        <a class="d-cert" href="#/c/${esc(c.cursus)}/certificaat"><span class="mini"><small>Certificaat van voltooiing</small><b>${esc(c.naam)}</b><small>${esc((cursus(c.cursus) || {}).titel || "")} · ${esc(c.id)}</small></span><span class="muted">${A.datumNL(c.uitgegeven)} · Bekijk →</span></a>`).join("")}</div></div>`;
+    } else if (user) {
+      certBlok = `<div class="kaart"><p class="kick">Mijn certificaten</p><p class="muted" style="margin-top:10px">Nog geen certificaat. Rond een cursus af met minstens 60% goed en hij verschijnt hier.</p></div>`;
+    } else {
+      certBlok = `<div class="kaart"><p class="kick">Je eigen dashboard</p><p class="muted" style="margin-top:10px">Log in om je voortgang op elk apparaat te bewaren en je certificaten te verzamelen. Geen wachtwoord nodig.</p><a class="knop licht" href="#/inloggen" style="margin-top:16px">Inloggen</a></div>`;
+    }
+
+    const kaarten = C.map(c => {
+      if (c.status !== "open") return `<div class="kaart d-cursus dicht"><span class="tag">Binnenkort</span><h3>${esc(c.titel)}</h3><p class="muted">${esc(c.kort || "")}</p></div>`;
+      const st = staat(c.id), n = aantal(c.id), af = st.af.size;
+      const tag = certs[c.id] ? `<span class="tag ok">Behaald</span>` : af === 0 ? `<span class="tag">Nieuw</span>` : af < n ? `<span class="tag nu">Bezig · ${af}/${n}</span>` : `<span class="tag nu">Klaar voor certificaat</span>`;
+      return `<a class="kaart d-cursus" href="#/c/${c.id}">${tag}<h3>${esc(c.titel)}</h3><p class="muted">${esc(c.kort || "")}</p>
+        <div class="balkje" aria-hidden="true"><i style="width:${af / n * 100}%"></i></div>
+        <span class="d-onder"><span class="muted">${n} modules</span><span class="d-open">Open →</span></span></a>`;
+    }).join("");
+
+    app.innerHTML = `<section class="dash">
+      <div class="d-kop">
+        <div><p class="kick">${user ? "Welkom terug" : "✦ Tik-AI Academy"}</p><h1>${user ? "Hoi" + (voornaam ? " " + esc(voornaam) : "") + "!" : "Leer AI slim gebruiken"}</h1></div>
+        <p class="muted">${user ? `${gestart} ${gestart === 1 ? "cursus" : "cursussen"} gestart · ${lijstCerts.length} ${lijstCerts.length === 1 ? "certificaat" : "certificaten"}` : "Gratis · korte modules · met certificaat"}</p>
+      </div>
+      <div class="d-boven">${verder}${certBlok}</div>
+      <h2 class="d-titel">Cursussen</h2>
+      <div class="d-grid">${kaarten}</div>
+      ${user ? `<p class="muted d-account">Ingelogd als ${esc(user.email || "")} · <a href="#/account">Account</a></p>` : ""}
+    </section>`;
+  }
+
+  /* ---------- cursus: sterrenroute ---------- */
+  function cursusRoute(id) {
+    const c = cursus(id);
+    if (!c || c.status !== "open") { location.hash = "#/"; return; }
+    const M = MOD[id], st = staat(id), n = M.length;
+    const pos = M.map((_, i) => [n === 1 ? 50 : Math.round(9 + i * (82 / (n - 1))), i % 2 ? 26 : 66]);
+    const nu = volgende(id);
     const sterren = M.map((m, i) => {
-      const st = af.has(m.nr) ? "af" : (m.nr === nu ? "nu" : "dicht");
-      const label = st === "af" ? "afgerond" : st === "nu" ? "volgende" : "nog dicht";
-      const inner = `<span class="punt"><svg aria-hidden="true"><use href="#ster"/></svg></span><span><span class="t">${m.nr}. ${esc(m.titel)}</span><br><small>${st === "af" ? "✓ Afgerond" : "± " + m.minuten + " min"}</small></span>`;
+      const s = st.af.has(m.nr) ? "af" : (m.nr === nu ? "nu" : "dicht");
+      const label = s === "af" ? "afgerond" : s === "nu" ? "volgende" : "nog dicht";
+      const inner = `<span class="punt"><svg aria-hidden="true"><use href="#ster"/></svg></span><span><span class="t">${m.nr}. ${esc(m.titel)}</span><br><small>${s === "af" ? "✓ Afgerond" : "± " + m.minuten + " min"}</small></span>`;
       const stijl = `style="left:${pos[i][0]}%;top:${pos[i][1]}%"`;
-      return open(m.nr)
-        ? `<a class="ster ${st}" href="#/m${m.nr}" ${stijl} aria-label="Module ${m.nr}: ${esc(m.titel)}, ${label}">${inner}</a>`
-        : `<span class="ster ${st}" ${stijl} aria-label="Module ${m.nr}: ${esc(m.titel)}, ${label}">${inner}</span>`;
+      return open(id, m.nr)
+        ? `<a class="ster ${s}" href="#/c/${id}/m${m.nr}" ${stijl} aria-label="Module ${m.nr}: ${esc(m.titel)}, ${label}">${inner}</a>`
+        : `<span class="ster ${s}" ${stijl} aria-label="Module ${m.nr}: ${esc(m.titel)}, ${label}">${inner}</span>`;
     }).join("");
     const punten = pos.map(p => `${p[0] * 6},${p[1] * 3}`).join(" ");
     let knop;
-    if (cert) knop = `<a class="knop" href="#/certificaat">Bekijk je certificaat</a>`;
-    else if (!nu) knop = `<a class="knop" href="#/certificaat">Haal je certificaat ✦</a>`;
-    else knop = `<a class="knop" href="#/m${nu}">${nu === 1 ? "Start met module 1" : "Ga verder met module " + nu} →</a>`;
+    if (certs[id]) knop = `<a class="knop" href="#/c/${id}/certificaat">Bekijk je certificaat</a>`;
+    else if (!nu) knop = `<a class="knop" href="#/c/${id}/certificaat">Haal je certificaat ✦</a>`;
+    else knop = `<a class="knop" href="#/c/${id}/m${nu}">${nu === 1 ? "Start met module 1" : "Ga verder met module " + nu} →</a>`;
     app.innerHTML = `<section class="hero">
-      <p class="kick">✦ Tik-AI Academy</p>
-      <h1>AI slim gebruiken in <em>5 sterren</em></h1>
-      <p class="lead">Vijf korte modules over AI in je werk. Rond ze af en haal je certificaat.</p>
+      <a class="terug" href="#/">← Naar je dashboard</a>
+      <p class="kick">✦ Tik-AI Academy · cursus</p>
+      <h1>${esc(c.titel)} in <em>${n} ${sterWoord(n)}</em></h1>
+      <p class="lead">${esc(c.kort || "")}</p>
       <div class="route" role="list" aria-label="Je route door de modules">
         <svg class="lijn" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true"><polyline points="${punten}" fill="none" stroke="rgba(255,211,110,.35)" stroke-width="1" stroke-dasharray="3 6" vector-effect="non-scaling-stroke"/></svg>
         ${sterren}
       </div>
-      <div class="stand">${knop}<p>${af.size} van 5 sterren${user ? "" : " · zonder account bewaard in deze browser"}</p></div>
+      <div class="stand">${knop}<p>${st.af.size} van ${n} ${sterWoord(n)}${user ? "" : " · zonder account bewaard in deze browser"}</p></div>
       <div class="uitleg3">
-        <div><b>Kort</b>Elke module duurt 6 tot 8 minuten.</div>
+        <div><b>Kort</b>Elke module duurt een paar minuten.</div>
         <div><b>Praktisch</b>Een opdracht die je meteen in je werk doet.</div>
-        <div><b>Certificaat</b>Met eigen link, ook voor je LinkedIn.</div>
+        <div><b>Certificaat</b>Vanaf 60% goed, met eigen link voor je LinkedIn.</div>
       </div>
     </section>`;
     app.querySelectorAll(".ster").forEach(s => s.setAttribute("role", "listitem"));
   }
 
   /* ---------- module ---------- */
-  function module(nr) {
-    const m = M.find(x => x.nr === nr);
-    if (!m || !open(nr)) { location.hash = "#/"; return; }
-    if (nr === 1 && !localStorage.getItem("tikai_t_start")) { localStorage.setItem("tikai_t_start", "1"); A.tel("start"); }
+  function module(id, nr) {
+    const c = cursus(id), M = MOD[id];
+    const m = M && M.find(x => x.nr === nr);
+    if (!m || !open(id, nr)) { location.hash = "#/c/" + id; return; }
+    if (nr === 1 && !localStorage.getItem("tikai_t_start_" + id)) { localStorage.setItem("tikai_t_start_" + id, "1"); A.tel("start", id); }
     const blokken = m.blokken.map(b => `<div class="blok"><h2>${esc(b.kop)}</h2><ul>${b.punten.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`).join("");
     const vb = m.voorbeeld ? `<div class="vb"><div class="zwak"><span>Zwak</span>${esc(m.voorbeeld.zwak)}</div><div class="sterk"><span>Sterk</span>${esc(m.voorbeeld.sterk)}</div></div>` : "";
     app.innerHTML = `<article class="mod">
-      <a class="terug" href="#/">← Terug naar de route</a>
+      <a class="terug" href="#/c/${id}">← Terug naar ${esc(c.titel)}</a>
       <p class="kick">Module ${m.nr} · ± ${m.minuten} min</p>
       <h1>${esc(m.titel)}</h1>
       <p class="kern">${esc(m.kern)}</p>
       <div class="blokken">${blokken}</div>${vb}
       <p class="letop">${esc(m.let_op)}</p>
       <div class="opdr"><p class="kick">Opdracht</p><p>${esc(m.opdracht)}</p></div>
-      <section class="quiz kaart" aria-labelledby="qkop"><p class="kick" id="qkop">Quiz · 3 vragen</p><div id="q"></div></section>
+      <section class="quiz kaart" aria-labelledby="qkop"><p class="kick" id="qkop">Quiz · ${m.quiz.length} vragen</p><p class="muted" style="font-size:13px;margin-top:4px">Je eerste antwoord telt voor je score.</p><div id="q"></div></section>
     </article>`;
-    quiz(m);
+    quiz(id, m);
   }
 
   function schud(n) { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-  function quiz(m) {
-    const box = document.getElementById("q");
+  function quiz(id, m) {
+    const box = document.getElementById("q"), st = staat(id);
     let i = 0;
     const toon = () => {
       const q = m.quiz[i], volg = schud(q.opties.length);
@@ -227,11 +364,14 @@
       box.innerHTML = `<div class="stappen" aria-hidden="true">${m.quiz.map((_, k) => `<i class="${k < i ? "af" : ""}"></i>`).join("")}</div>
         <p class="muted" style="font-size:13px">Vraag ${i + 1} van ${m.quiz.length}</p>
         <p class="vraag" id="vr">${esc(q.vraag)}</p>
-        <div class="opties" role="group" aria-labelledby="vr">${volg.map((o, k) => `<button class="optie" type="button" data-o="${o}"><b>${"ABC"[k]}</b>${esc(q.opties[o])}</button>`).join("")}</div>
+        <div class="opties" role="group" aria-labelledby="vr">${volg.map((o, k) => `<button class="optie" type="button" data-o="${o}"><b>${"ABCDEF"[k]}</b>${esc(q.opties[o])}</button>`).join("")}</div>
         <p class="fb" id="fb" role="status" aria-live="polite"></p><div id="verder"></div>`;
       box.querySelectorAll(".optie").forEach(b => b.addEventListener("click", async () => {
         const goed = Number(b.dataset.o) === q.goed, fb = document.getElementById("fb");
-        if (eerste && user) sb.from("antwoorden").insert({ user_id: user.id, module: m.nr, vraag: i + 1, goed }).then(() => {});
+        if (eerste) {
+          st.S[m.nr + "-" + (i + 1)] = goed; bewaar(id);
+          if (user) sb.from("antwoorden").insert({ user_id: user.id, cursus: id, module: m.nr, vraag: i + 1, goed }).then(() => {});
+        }
         eerste = false;
         if (!goed) { b.classList.add("fout"); b.disabled = true; fb.className = "fb fout"; fb.textContent = "Niet helemaal. Probeer het nog eens."; return; }
         b.classList.add("goed");
@@ -240,23 +380,25 @@
         const laatste = i === m.quiz.length - 1;
         document.getElementById("verder").innerHTML = `<div class="knoppen" style="margin-top:16px"><button class="knop" type="button" id="vk">${laatste ? "Rond module af" : "Volgende vraag →"}</button></div>`;
         const vk = document.getElementById("vk"); vk.focus();
-        vk.addEventListener("click", () => { if (laatste) klaar(m); else { i++; toon(); } });
+        vk.addEventListener("click", () => { if (laatste) klaar(id, m); else { i++; toon(); } });
       }));
     };
     toon();
   }
 
-  async function klaar(m) {
-    const nieuw = !af.has(m.nr);
-    af.add(m.nr); bewaarLokaal();
-    if (nieuw && !localStorage.getItem("tikai_t_m" + m.nr)) { localStorage.setItem("tikai_t_m" + m.nr, "1"); A.tel("m" + m.nr); }
-    if (user) await sb.from("voortgang").upsert({ user_id: user.id, module: m.nr }, { onConflict: "user_id,module", ignoreDuplicates: true });
-    const nu = volgende();
+  async function klaar(id, m) {
+    const st = staat(id), n = aantal(id);
+    const nieuw = !st.af.has(m.nr);
+    st.af.add(m.nr); bewaar(id);
+    if (nieuw && !localStorage.getItem("tikai_t_" + id + "_m" + m.nr)) { localStorage.setItem("tikai_t_" + id + "_m" + m.nr, "1"); A.tel("m" + m.nr, id); }
+    if (user) await sb.from("voortgang").upsert({ user_id: user.id, cursus: id, module: m.nr }, { onConflict: "user_id,cursus,module", ignoreDuplicates: true });
+    const nu = volgende(id);
+    const inEen = m.quiz.filter((_, v) => st.S[m.nr + "-" + (v + 1)] === true).length;
     app.innerHTML = `<section class="kaart klaar">
       <svg class="grote-ster" aria-hidden="true"><use href="#ster"/></svg>
       <h2>Ster ${m.nr} verdiend!</h2>
-      <p class="muted">${af.size} van 5 sterren. ${nu ? "Op naar de volgende." : "Je hebt ze allemaal. Tijd voor je certificaat."}</p>
-      <div class="knoppen">${nu ? `<a class="knop" href="#/m${nu}">Module ${nu}: ${esc(M[nu - 1].titel)} →</a>` : `<a class="knop" href="#/certificaat">Haal je certificaat ✦</a>`}<a class="knop licht" href="#/">Bekijk je route</a></div>
+      <p class="muted">${inEen} van ${m.quiz.length} in één keer goed · ${st.af.size} van ${n} ${sterWoord(n)}. ${nu ? "Op naar de volgende." : "Je hebt ze allemaal. Tijd voor je certificaat."}</p>
+      <div class="knoppen">${nu ? `<a class="knop" href="#/c/${id}/m${nu}">Module ${nu}: ${esc(MOD[id][nu - 1].titel)} →</a>` : `<a class="knop" href="#/c/${id}/certificaat">Haal je certificaat ✦</a>`}<a class="knop licht" href="#/c/${id}">Bekijk je route</a></div>
     </section>`;
     app.focus();
   }
@@ -308,22 +450,37 @@
   }
 
   /* ---------- certificaat ---------- */
-  function certificaat() {
-    if (af.size < 5 && !cert) {
-      app.innerHTML = `<section class="kaart smal"><p class="kick">Certificaat</p><h1>Nog ${5 - af.size} ${5 - af.size === 1 ? "ster" : "sterren"} te gaan</h1><p class="muted">Rond alle vijf modules af om je certificaat te halen.</p><div class="knoppen" style="margin-top:18px"><a class="knop" href="#/">Naar je route</a></div></section>`;
+  function certificaat(id) {
+    const c = cursus(id);
+    if (!c || c.status !== "open") { location.hash = "#/"; return; }
+    const st = staat(id), n = aantal(id), cert = certs[id];
+    if (st.af.size < n && !cert) {
+      const rest = n - st.af.size;
+      app.innerHTML = `<section class="kaart smal"><p class="kick">Certificaat · ${esc(c.titel)}</p><h1>Nog ${rest} ${sterWoord(rest)} te gaan</h1><p class="muted">Rond alle ${n} modules af om je certificaat te halen.</p><div class="knoppen" style="margin-top:18px"><a class="knop" href="#/c/${id}">Naar je route</a></div></section>`;
+      return;
+    }
+    if (!cert && score(id) < nodig(id)) {
+      const t = totaal(id), pct = Math.round(score(id) / t * 100);
+      const lijst = foutModules(id).map(nr => `<li><span>Module ${nr} · ${esc(MOD[id][nr - 1].titel)}</span><a href="#/c/${id}/m${nr}">Doe opnieuw →</a></li>`).join("");
+      app.innerHTML = `<section class="kaart smal">
+        <p class="kick">Certificaat · ${esc(c.titel)}</p><h1>Bijna! ${score(id)} van ${t} goed</h1>
+        <p class="muted">Dat is ${pct}%. Voor je certificaat heb je 60% nodig: ${nodig(id)} van ${t} vragen in één keer goed. Doe een module opnieuw; je nieuwe eerste antwoorden tellen dan.</p>
+        <ul class="opnieuw">${lijst}</ul>
+        <div class="knoppen" style="margin-top:18px"><a class="knop licht" href="#/c/${id}">Naar je route</a></div></section>`;
       return;
     }
     if (!user) {
-      localStorage.setItem("tikai_na", "#/certificaat");
-      app.innerHTML = inlogFormulier("Alle 5 sterren! ✦", "Log in om je certificaat te maken en te bewaren. Je krijgt een eigen link die je op LinkedIn kunt zetten.");
+      localStorage.setItem("tikai_na", "#/c/" + id + "/certificaat");
+      app.innerHTML = inlogFormulier("Geslaagd! ✦", `Je had ${score(id)} van ${totaal(id)} goed (${Math.round(score(id) / totaal(id) * 100)}%). Log in om je certificaat te maken en te bewaren. Je krijgt een eigen link die je op LinkedIn kunt zetten.`);
       koppelInlog(); return;
     }
     if (!cert) {
+      const eerder = Object.values(certs)[0];
       app.innerHTML = `<section class="kaart smal">
         <p class="kick">✦ Bijna klaar</p><h1>Welke naam komt op je certificaat?</h1>
         <p class="muted">Zo staat hij straks ook op de openbare pagina en op LinkedIn.</p>
         <form id="cf"><label class="veld" for="nm">Je naam</label>
-        <input class="invoer" id="nm" autocomplete="name" maxlength="80" required placeholder="Voornaam Achternaam">
+        <input class="invoer" id="nm" autocomplete="name" maxlength="80" required placeholder="Voornaam Achternaam" value="${eerder ? esc(eerder.naam) : ""}">
         <div class="stack" style="margin-top:14px"><button class="knop" type="submit">Maak mijn certificaat</button></div>
         <p class="melding" id="cm" role="status" aria-live="polite"></p></form></section>`;
       document.getElementById("cf").addEventListener("submit", async e => {
@@ -331,22 +488,29 @@
         const naam = document.getElementById("nm").value.trim(), cm = document.getElementById("cm");
         if (naam.length < 2) { cm.className = "melding fout"; cm.textContent = "Vul je naam in."; return; }
         e.target.querySelector("button").disabled = true;
-        const { error } = await sb.rpc("vraag_certificaat", { p_naam: naam });
-        if (error) { e.target.querySelector("button").disabled = false; cm.className = "melding fout"; cm.textContent = error.message === "Nog niet alle modules af" ? "Nog niet alle modules zijn opgeslagen. Ververs de pagina en probeer opnieuw." : "Er ging iets mis: " + error.message; return; }
-        await synchroniseer(); certificaat();
+        const { error } = await sb.rpc("vraag_certificaat", { p_naam: naam, p_cursus: id });
+        if (error) {
+          e.target.querySelector("button").disabled = false; cm.className = "melding fout";
+          cm.textContent = error.message === "Nog niet alle modules af" ? "Nog niet alle modules zijn opgeslagen. Ververs de pagina en probeer opnieuw."
+            : error.message === "Score te laag" ? "Je score is nog onder de 60%. Ververs de pagina om te zien welke modules je opnieuw kunt doen."
+            : "Er ging iets mis: " + error.message;
+          return;
+        }
+        await synchroniseer(); certificaat(id);
       });
       return;
     }
     const link = A.certLink(cert.id);
     app.innerHTML = `<section>
+      <a class="terug" href="#/">← Naar je dashboard</a>
       <p class="kick">✦ Gefeliciteerd</p>
       <h1 style="font-size:clamp(30px,4vw,44px);font-weight:800;margin:8px 0 22px">Je certificaat</h1>
-      ${A.certHTML(cert)}
+      ${A.certHTML(cert, c.titel)}
       <div class="deel">
         <div class="kaart"><p class="kick">Jouw link</p>
           <div class="link"><code id="lk">${esc(link.replace("https://", ""))}</code><button type="button" id="kp">Kopieer</button></div>
           <div class="stack">
-            <a class="knop li" id="zl" href="${esc(A.linkedinLink(cert.id, cert.uitgegeven))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#li"/></svg>Zet op LinkedIn</a>
+            <a class="knop li" id="zl" href="${esc(A.linkedinLink(cert.id, cert.uitgegeven, c.titel))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#li"/></svg>Zet op LinkedIn</a>
             <button class="knop licht" type="button" id="pdf">Download als PDF</button>
             <a class="knop licht" href="${esc(link)}">Bekijk openbare pagina</a>
           </div>
@@ -357,35 +521,42 @@
       <div class="audit"><div><p class="kick">Volgende stap</p><h2>Wat kan AI voor jouw bedrijf doen?</h2></div><a class="knop" href="/ai-audit/" id="au">Vraag een vrijblijvende scan aan →</a></div>
     </section>`;
     document.getElementById("kp").addEventListener("click", async () => { try { await navigator.clipboard.writeText(link); document.getElementById("km").className = "melding ok"; document.getElementById("km").textContent = "Link gekopieerd."; } catch (e) { } });
-    document.getElementById("zl").addEventListener("click", () => A.tel("linkedin"));
-    document.getElementById("au").addEventListener("click", () => A.tel("audit"));
-    document.getElementById("pdf").addEventListener("click", () => { A.tel("pdf"); window.print(); });
+    document.getElementById("zl").addEventListener("click", () => A.tel("linkedin", id));
+    document.getElementById("au").addEventListener("click", () => A.tel("audit", id));
+    document.getElementById("pdf").addEventListener("click", () => { A.tel("pdf", id); window.print(); });
   }
 
   /* ---------- account ---------- */
   function account() {
     if (!user) { location.hash = "#/inloggen"; return; }
     app.innerHTML = `<section class="kaart smal">
-      <p class="kick">Mijn academy</p><h1>Hoi!</h1>
+      <a class="terug" href="#/">← Naar je dashboard</a>
+      <p class="kick">Account</p><h1>Mijn account</h1>
       <p class="muted">Ingelogd als ${esc(user.email || "")}</p>
-      <p style="margin-top:16px">${af.size} van 5 sterren${cert ? " · certificaat " + esc(cert.id) : ""}</p>
       <div class="stack" style="margin-top:18px">
-        <a class="knop" href="${cert ? "#/certificaat" : "#/"}">${cert ? "Mijn certificaat" : "Naar mijn route"}</a>
+        <a class="knop" href="#/">Naar mijn dashboard</a>
         <button class="knop licht" type="button" id="uit">Uitloggen</button>
       </div></section>`;
-    document.getElementById("uit").addEventListener("click", async () => { await sb.auth.signOut(); localStorage.removeItem("tikai_af"); af.clear(); user = null; cert = null; zetWie(); location.hash = "#/"; });
+    document.getElementById("uit").addEventListener("click", async () => {
+      await sb.auth.signOut();
+      OPEN.forEach(c => { localStorage.removeItem("tikai_af_" + c.id); localStorage.removeItem("tikai_s_" + c.id); delete ST[c.id]; });
+      user = null; certs = {}; zetWie(); location.hash = "#/";
+    });
   }
 
   /* ---------- router ---------- */
   function route() {
     const h = location.hash.replace(/^#\/?/, "");
     let m;
-    if (h === "" ) overzicht();
-    else if ((m = h.match(/^m([1-5])$/))) module(Number(m[1]));
-    else if (h === "certificaat") certificaat();
-    else if (h === "inloggen") { if (user) { location.hash = "#/account"; return; } app.innerHTML = inlogFormulier("Inloggen", "Bewaar je voortgang en je certificaat. Je krijgt een inlogcode in je mail."); koppelInlog(); }
+    if ((m = h.match(/^m(\d{1,2})$/))) { location.replace("#/c/" + EERSTE + "/m" + m[1]); return; }
+    if (h === "certificaat") { location.replace("#/c/" + EERSTE + "/certificaat"); return; }
+    if (h === "") dashboard();
+    else if ((m = h.match(/^c\/([a-z0-9-]+)$/))) cursusRoute(m[1]);
+    else if ((m = h.match(/^c\/([a-z0-9-]+)\/m(\d{1,2})$/))) module(m[1], Number(m[2]));
+    else if ((m = h.match(/^c\/([a-z0-9-]+)\/certificaat$/))) certificaat(m[1]);
+    else if (h === "inloggen") { if (user) { location.hash = "#/"; return; } app.innerHTML = inlogFormulier("Inloggen", "Bewaar je voortgang en je certificaten. Je krijgt een inlogcode in je mail."); koppelInlog(); }
     else if (h === "account") account();
-    else overzicht();
+    else dashboard();
     window.scrollTo(0, 0);
   }
 
@@ -393,7 +564,9 @@
     if (event === "SIGNED_IN") setTimeout(async () => {
       await synchroniseer(); zetWie();
       const na = localStorage.getItem("tikai_na");
-      if (na) { localStorage.removeItem("tikai_na"); location.hash = na; } else route();
+      if (na) { localStorage.removeItem("tikai_na"); location.hash = na; }
+      else if (location.hash === "#/inloggen") location.hash = "#/";
+      else route();
     }, 0);
   });
 

@@ -63,7 +63,7 @@
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="../config.js?v=1"></script>
-<script src="../academy.js?v=1"></script>
+<script src="../academy.js?v=2"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
@@ -80,6 +80,7 @@
 <script>
 (async function () {
   const A = window.Academy, sb = A.sb, esc = A.esc, app = document.getElementById("app");
+  const CURSUS = "ai-slim-gebruiken"; // admin toont nu de eerste cursus
   let M = [], D = null, periode = 30, zoek = "";
   M = await fetch("../modules.json?v=1").then(r => r.json());
 
@@ -113,10 +114,10 @@
 
   async function laad() {
     const [leden, certs, kliks, antw] = await Promise.all([
-      sb.rpc("leden_overzicht"),
-      sb.from("certificaten").select("id,user_id,naam,uitgegeven,ingetrokken"),
-      sb.from("kliks").select("soort,moment").limit(100000),
-      sb.from("antwoorden").select("module,vraag,goed,moment").limit(100000)
+      sb.rpc("leden_overzicht", { p_cursus: CURSUS }),
+      sb.from("certificaten").select("id,user_id,naam,uitgegeven,ingetrokken").eq("cursus", CURSUS),
+      sb.from("kliks").select("soort,moment").eq("cursus", CURSUS).limit(100000),
+      sb.from("antwoorden").select("module,vraag,goed,moment").eq("cursus", CURSUS).limit(100000)
     ]);
     const fout = [leden, certs, kliks, antw].find(r => r.error);
     if (fout) throw fout.error;

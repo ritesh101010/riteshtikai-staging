@@ -6,7 +6,7 @@
 <title>Certificaat | Tik-AI Academy</title>
 <meta name="description" content="Certificaat van de Tik-AI Academy van Ritesh Tikai.">
 <meta property="og:title" content="Certificaat Tik-AI Academy">
-<meta property="og:description" content="Behaald na vijf modules over AI slim en veilig gebruiken.">
+<meta property="og:description" content="Behaald bij de Tik-AI Academy van Ritesh Tikai.">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,7 @@
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="../config.js?v=1"></script>
-<script src="../academy.js?v=1"></script>
+<script src="../academy.js?v=2"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
@@ -53,13 +53,14 @@
   const c = data[0];
   document.title = "Certificaat " + c.naam + " | Tik-AI Academy";
   app.innerHTML = `<div class="publiek">
-    ${A.certHTML(c)}
+    ${A.certHTML(c, c.cursus_titel)}
     <div>
       <span class="echt">✓ Echt certificaat</span>
       <h1>Uitgegeven door de Tik-AI Academy</h1>
-      <p class="muted">Behaald na vijf modules met opdrachten en quizvragen over AI slim en veilig gebruiken.</p>
+      <p class="muted">Behaald na de cursus ${esc(c.cursus_titel || "")}, met opdrachten en quizvragen. Minstens 60% in één keer goed.</p>
       <ul class="gegevens">
         <li><span>Naam</span>${esc(c.naam)}</li>
+        <li><span>Cursus</span>${esc(c.cursus_titel || "")}</li>
         <li><span>Datum</span>${A.datumNL(c.uitgegeven)}</li>
         <li><span>ID</span>${esc(c.id)}</li>
       </ul>
