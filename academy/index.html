@@ -236,9 +236,9 @@
       if (rijen.length) await sb.from("voortgang").upsert(rijen, { onConflict: "user_id,cursus,module", ignoreDuplicates: true });
     }
     const [{ data: v }, { data: ant }, { data: cs }] = await Promise.all([
-      sb.from("voortgang").select("cursus,module"),
-      sb.from("antwoorden").select("cursus,module,vraag,goed,moment,id").order("moment").order("id"),
-      sb.from("certificaten").select("id,naam,uitgegeven,ingetrokken,cursus")
+      sb.from("voortgang").select("cursus,module").eq("user_id", user.id),
+      sb.from("antwoorden").select("cursus,module,vraag,goed,moment,id").eq("user_id", user.id).order("moment").order("id"),
+      sb.from("certificaten").select("id,naam,uitgegeven,ingetrokken,cursus").eq("user_id", user.id)
     ]);
     (v || []).forEach(r => { if (MOD[r.cursus]) staat(r.cursus).af.add(r.module); });
     for (const c of OPEN) {
