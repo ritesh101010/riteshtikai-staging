@@ -114,7 +114,6 @@ HOME = [
     ('Gratis AI-cursus met certificaat.', 'Free AI course with certificate.'),
     ('Korte modules, je eigen tempo.', 'Short modules, at your own pace. The academy is in Dutch.'),
     ('Leer AI gebruiken <span', 'Learn to use AI <span'),
-    ('<li><b>Gratis</b>Inloggen met een code, geen wachtwoord</li>', '<li><b>Free</b>Log in with a code, no password</li>'),
     ('<li><b>Kort</b>Elke module een opdracht en drie vragen</li>', '<li><b>Short</b>Each module has an assignment and three questions</li>'),
     ('<li><b>Certificaat</b>Vanaf 60% goed, direct op LinkedIn</li>', '<li><b>Certificate</b>From 60% correct, straight to LinkedIn</li>'),
     ('Wat kan AI voor je doen?', 'What can AI do for you?'),
