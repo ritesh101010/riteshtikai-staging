@@ -436,6 +436,7 @@
 
 
 
+
   /* Taalknop NL / EN */
   @property --hoek{syntax:"<angle>";inherits:false;initial-value:0deg}
   .taal{position:relative;display:inline-flex;flex:none;order:1;margin-left:24px;padding:4px;border-radius:999px;background:radial-gradient(circle at 50% 35%,rgba(45,27,85,.92),rgba(14,8,32,.92));box-shadow:0 0 18px rgba(155,92,255,.3);transition:box-shadow .4s}
@@ -522,6 +523,7 @@
   
   
   
+  
   <div class="taal" role="group" aria-label="Taal / Language"><a href="/" lang="nl" hreflang="nl" aria-label="Nederlands" aria-current="true">NL</a><a href="/en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
   </header>
   <main id="main">
@@ -570,6 +572,16 @@
         <button class="nav-btn next" aria-controls="track" aria-label="Volgende video's" data-d="1"><svg class="sterpijl" viewBox="0 0 30 34" aria-hidden="true"><polyline points="5,5 24,17 5,29"/><path d="M5 0.5 Q5 5 9.5 5 Q5 5 5 9.5 Q5 5 0.5 5 Q5 5 5 0.5Z"/><path d="M24 10.5 Q24 17 30.5 17 Q24 17 24 23.5 Q24 17 17.5 17 Q24 17 24 10.5Z"/><path d="M5 24.5 Q5 29 9.5 29 Q5 29 5 33.5 Q5 29 0.5 29 Q5 29 5 24.5Z"/></svg></button>
       </div>
       <p id="status" aria-live="polite" style="position:absolute;left:-999px"></p>
+    </section>
+
+    <section id="academy" class="acad" aria-labelledby="ac-h">
+      <div>
+        <p class="acad-kick">✦ Tik-AI Academy</p>
+        <h2 id="ac-h">AI in het MKB, met certificaat.</h2>
+        <p class="muted">Korte modules, je eigen tempo.</p>
+        <a class="audit-knop" href="/academy/">Leer AI gebruiken <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="audit-punten"><li><b>Praktisch</b>Voorbeelden uit klantcontact, marketing en administratie</li><li><b>Direct toepasbaar</b>Elke module eindigt met een opdracht voor je eigen bedrijf</li><li><b>Op LinkedIn</b>Zet je certificaat met één klik op je profiel</li></ul>
     </section>
 
     <section id="instagram" aria-labelledby="i-h">
@@ -666,16 +678,6 @@
       <p class="ttk-tip">Stuur me daar een bericht via de knop Bericht op mijn profiel.</p>
       <button class="ttk-sluit" type="button" aria-label="Sluiten">✕</button>
     </dialog>
-    <section id="academy" class="acad" aria-labelledby="ac-h">
-      <div>
-        <p class="acad-kick">✦ Tik-AI Academy</p>
-        <h2 id="ac-h">AI in het MKB, met certificaat.</h2>
-        <p class="muted">Korte modules, je eigen tempo.</p>
-        <a class="audit-knop" href="/academy/">Leer AI gebruiken <span aria-hidden="true">→</span></a>
-      </div>
-      <ul class="audit-punten"><li><b>Praktisch</b>Voorbeelden uit klantcontact, marketing en administratie</li><li><b>Direct toepasbaar</b>Elke module eindigt met een opdracht voor je eigen bedrijf</li><li><b>Op LinkedIn</b>Zet je certificaat met één klik op je profiel</li></ul>
-    </section>
-
     <section id="contact" class="contact dm" aria-labelledby="c-h">
       <div class="dm-tekst">
         <h2 id="c-h">Zeg gerust hoi!</h2>
