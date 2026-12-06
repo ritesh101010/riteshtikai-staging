@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio | Ritesh Tikai</title>
+<meta name="description" content="Wat Ritesh Tikai met AI heeft gebouwd: een AI-cursus, een webshop, een merkverhaal, een concept en een 3D-wandeling.">
+<link rel="canonical" href="https://riteshtikai.com/portfolio/">
+<meta property="og:title" content="Portfolio | Ritesh Tikai">
+<meta property="og:description" content="Gebouwd met AI: van idee naar een werkende site, shop of cursus.">
+<meta property="og:url" content="https://riteshtikai.com/portfolio/">
+<meta property="og:image" content="https://riteshtikai.com/media/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/academy/academy.css?v=4">
+<style>
+  main{max-width:1040px;margin:0 auto;padding:10px 24px 0}
+  h1{font-size:clamp(34px,5vw,54px);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:10px 0 8px}
+  .filter{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
+  .filter button{font-size:14px;font-weight:700;padding:8px 16px;border-radius:99px;border:1px solid #3a2c5e;background:transparent;color:var(--muted);cursor:pointer}
+  .filter button:hover{color:var(--ink);border-color:var(--yellow)}
+  .filter button[aria-pressed="true"]{background:var(--yellow);color:#1a1030;border-color:var(--yellow)}
+  .gal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .gal li[hidden]{display:none}
+  .gal a{display:block;height:100%;text-decoration:none;border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:10px 10px 18px;transition:transform .2s,border-color .2s}
+  .gal a:hover{transform:translateY(-3px);border-color:rgba(255,211,110,.55)}
+  .gal img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:11px;background:#1b1032}
+  .gal .in{padding:14px 8px 0}
+  .soort{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink)}
+  .gal h2{font-size:19px;font-weight:700;margin:3px 0 4px}
+  .gal p.kort{font-size:14px;color:var(--muted);margin-bottom:10px}
+  .pijl{color:var(--yellow);font-weight:700;font-size:14px}
+  @media (max-width:900px){.gal{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.gal{grid-template-columns:1fr}}
+  @media (prefers-reduced-motion:reduce){.gal a{transition:none}.gal a:hover{transform:none}}
+</style>
+<script src="/meting.js?v=1" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
+<symbol id="logo" viewBox="0 0 60 60"><text x="19" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#gl)">R</text><text x="41" y="36" text-anchor="middle" font-family="Cinzel, serif" font-weight="600" font-size="17" fill="url(#gl)">T</text><path d="M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z" fill="none" stroke="url(#gl)" stroke-width=".7" stroke-linejoin="round"/></symbol></defs></svg>
+<header class="top">
+  <a class="logo" href="/" aria-label="Ritesh Tikai, naar de homepage"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+  <nav aria-label="Hoofdmenu"><a href="/">Home</a><a href="/ai-audit/">AI-audit</a><a href="/academy/">Academy</a></nav>
+</header>
+<main>
+  <p class="kick">✦ Portfolio</p>
+  <h1>Gebouwd met AI.</h1>
+  <p class="muted">Van idee naar een werkende site, shop of cursus.</p>
+
+  <div class="filter" role="group" aria-label="Filter op soort werk">
+    <button type="button" data-f="" aria-pressed="true">Alles</button>
+    <button type="button" data-f="AI-product" aria-pressed="false">AI-product</button>
+    <button type="button" data-f="Webshop" aria-pressed="false">Webshop</button>
+    <button type="button" data-f="Merkverhaal" aria-pressed="false">Merkverhaal</button>
+    <button type="button" data-f="Concept" aria-pressed="false">Concept</button>
+    <button type="button" data-f="3D" aria-pressed="false">3D</button>
+  </div>
+
+  <ul class="gal" id="gal">
+    <li data-s="AI-product"><a href="/academy/"><img src="/media/portfolio/academy.jpg" alt="Dashboard van de Tik-AI Academy" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">AI-product</p><h2>Tik-AI Academy</h2><p class="kort">Gratis AI-cursus met certificaat.</p><span class="pijl">Bekijk live →</span></div></a></li>
+    <li data-s="Webshop"><a href="https://ritesh101010.github.io/rasoifoods-shop/" target="_blank" rel="noopener"><img src="/media/portfolio/rasoifoods.jpg" alt="Homepage van de Rasoifoods-webshop" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">Webshop</p><h2>Rasoifoods</h2><p class="kort">Shop voor de echte Indiase keuken.</p><span class="pijl">Bekijk live →</span></div></a></li>
+    <li data-s="Merkverhaal"><a href="https://ritesh101010.github.io/rasoi/" target="_blank" rel="noopener"><img src="/media/portfolio/rasoi.jpg" alt="Openingsbeeld van het merkverhaal van Rasoi" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">Merkverhaal</p><h2>Rasoi</h2><p class="kort">De gouden draad van Punjab tot Paramaribo.</p><span class="pijl">Bekijk live →</span></div></a></li>
+    <li data-s="Concept"><a href="https://ritesh101010.github.io/maison-isabella/" target="_blank" rel="noopener"><img src="/media/portfolio/isabella.jpg" alt="Veilingpagina van Maison Isabella" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">Concept</p><h2>Maison Isabella</h2><p class="kort">Een veiling met een knipoog, als cadeau.</p><span class="pijl">Bekijk live →</span></div></a></li>
+    <li data-s="3D"><a href="https://ritesh101010.github.io/mitchel-de-kok-project/" target="_blank" rel="noopener"><img src="/media/portfolio/mitchel.jpg" alt="3D-beeld van de hal in het woningontwerp" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">3D</p><h2>Mitchel de Kok Project</h2><p class="kort">Wandeling in 3D door een woningontwerp.</p><span class="pijl">Bekijk live →</span></div></a></li>
+  </ul>
+  <p class="sr" id="stand" role="status" aria-live="polite"></p>
+</main>
+<footer class="voet"><span>Ritesh Tikai</span><span><a href="/">riteshtikai.com</a> · <a href="/ai-audit/">AI-audit</a></span></footer>
+<script>
+(function () {
+  var knoppen = document.querySelectorAll(".filter button"), items = document.querySelectorAll("#gal li"), stand = document.getElementById("stand");
+  knoppen.forEach(function (k) {
+    k.addEventListener("click", function () {
+      var f = k.dataset.f, n = 0;
+      knoppen.forEach(function (x) { x.setAttribute("aria-pressed", x === k ? "true" : "false"); });
+      items.forEach(function (li) { var toon = !f || li.dataset.s === f; li.hidden = !toon; if (toon) n++; });
+      stand.textContent = n + (n === 1 ? " project" : " projecten") + " getoond";
+    });
+  });
+})();
+</script>
+</body>
+</html>
