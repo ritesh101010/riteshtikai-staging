@@ -130,6 +130,10 @@
   @media print{.bovenbalk{display:none}}
   .audit{margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:24px 28px;border-radius:20px;border:1px solid rgba(255,211,110,.4);background:linear-gradient(120deg,rgba(255,211,110,.08),rgba(155,92,255,.08))}
   .audit h2{font-size:20px}
+  .audit.klein{margin-top:16px;padding:16px 20px;text-align:left}
+  .audit.klein h2{font-size:17px;font-weight:700}
+  .audit.groot{margin-top:22px;padding:28px}
+  .audit.groot h2{font-size:clamp(22px,3vw,28px);font-weight:800}
   .deel>*{min-width:0}
   @media (max-width:760px){.deel{grid-template-columns:1fr}}
   /* dashboard */
@@ -168,7 +172,7 @@
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="config.js?v=1"></script>
-<script src="academy.js?v=7"></script>
+<script src="academy.js?v=8"></script>
 <script src="/meting.js?v=1" defer></script>
 </head>
 <body>
@@ -426,7 +430,9 @@
       <h2>Ster ${m.nr} verdiend!</h2>
       <p class="muted">${inEen} van ${m.quiz.length} in één keer goed · ${st.af.size} van ${n} ${sterWoord(n)}. ${nu ? "Op naar de volgende." : certs[id] ? "Je certificaat heb je al." : "Je hebt ze allemaal. Tijd voor je certificaat."}</p>
       <div class="knoppen">${nu ? `<a class="knop" href="#/c/${id}/m${nu}">Module ${nu}: ${esc(MOD[id][nu - 1].titel)} →</a>` : `<a class="knop" href="#/c/${id}/certificaat">${certs[id] ? "Bekijk je certificaat" : "Haal je certificaat ✦"}</a>`}<a class="knop licht" href="#/c/${id}">Bekijk je route</a></div>
-    </section>`;
+    </section>
+    <div class="audit klein"><div><p class="kick">Volgende stap</p><h2>Wil je advies over AI?</h2></div><a class="knop licht" href="/ai-audit/" id="aus">Naar de AI-audit →</a></div>`;
+    document.getElementById("aus").addEventListener("click", () => A.tel("audit-ster", id, "audit"));
     app.focus();
   }
 
@@ -540,6 +546,7 @@
       </div>
       <p class="melding" id="stm" role="status" aria-live="polite" style="margin:-10px 0 18px"></p>
       ${A.certHTML(cert, c.titel)}
+      <div class="audit groot"><div><p class="kick">Volgende stap</p><h2>Wil je advies over AI?</h2></div><a class="knop" href="/ai-audit/" id="au">Naar de AI-audit →</a></div>
       <div class="deel">
         <div class="kaart"><p class="kick">Jouw link</p>
           <div class="link"><code id="lk">${esc(link.replace("https://", ""))}</code><button type="button" id="kp">Kopieer</button></div>
@@ -550,7 +557,6 @@
         </div>
         <div class="kaart"><p class="kick">Op LinkedIn</p><p class="muted" style="margin-top:8px;font-size:14px">De knop opent LinkedIn met alles al ingevuld: naam, uitgever, datum, ID en link. Klik daar alleen op Opslaan.</p></div>
       </div>
-      <div class="audit"><div><p class="kick">Volgende stap</p><h2>Wat kan AI voor jouw bedrijf doen?</h2></div><a class="knop" href="/ai-audit/" id="au">Vraag een vrijblijvende scan aan →</a></div>
     </section>`;
     document.getElementById("kp").addEventListener("click", async () => { try { await navigator.clipboard.writeText(link); document.getElementById("km").className = "melding ok"; document.getElementById("km").textContent = "Link gekopieerd."; } catch (e) { } });
     document.getElementById("zl").addEventListener("click", () => A.tel("linkedin", id));

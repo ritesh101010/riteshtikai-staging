@@ -36,10 +36,13 @@
       });
       return "https://www.linkedin.com/profile/add?" + p.toString();
     },
-    async tel(soort, cursus) {
+    async tel(soort, cursus, anders) {
       try {
         const u = await A.gebruiker();
-        await sb.from("kliks").insert({ soort, user_id: u ? u.id : null, cursus: cursus || "ai-slim-gebruiken" });
+        const rij = { soort, user_id: u ? u.id : null, cursus: cursus || "ai-slim-gebruiken" };
+        const { error } = await sb.from("kliks").insert(rij);
+        /* soort nog niet toegestaan in de database: tel hem onder de oude naam */
+        if (error && anders) await sb.from("kliks").insert({ ...rij, soort: anders });
       } catch (e) { /* tellen mag nooit iets breken */ }
     },
     certHTML(c, titel) {
