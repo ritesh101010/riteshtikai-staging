@@ -31,6 +31,8 @@ button{font:inherit}
 .knop.licht{background:transparent;color:var(--ink);border:1px solid rgba(255,211,110,.55)}
 .knop.li{background:var(--li);color:#fff}
 .knop.li svg{width:18px;height:18px;fill:#fff}
+.knop.ig{background:var(--pink);color:#1a1030}
+.knop.ig svg{width:18px;height:18px;fill:none;stroke:#1a1030;stroke-width:2}
 .knoppen{display:flex;gap:12px;flex-wrap:wrap}
 .kaart{border:1px solid var(--line);border-radius:22px;background:radial-gradient(120% 80% at 85% 0%,rgba(155,92,255,.14),transparent 60%),rgba(11,6,22,.85);padding:32px}
 .invoer{width:100%;padding:13px 16px;border-radius:14px;border:1px solid #3a2c5e;background:rgba(22,13,42,.9);color:var(--ink);font:inherit;font-size:15px}

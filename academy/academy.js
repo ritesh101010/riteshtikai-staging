@@ -118,6 +118,54 @@
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 60000);
   };
+  /* Certificaat als staand beeld (1080 x 1920) voor een Instagram-story. */
+  A.storyCanvas = async function (c, titel) {
+    const W = 1080, H = 1920, P = 96;
+    const cert = await A.certCanvas(c, titel, 1);
+    const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    const x = cv.getContext("2d");
+    x.fillStyle = "#0e0820"; x.fillRect(0, 0, W, H);
+    x.save(); x.translate(W / 2, 0); x.scale(1, 0.9);
+    const gl = x.createRadialGradient(0, 0, 0, 0, 0, W);
+    gl.addColorStop(0, "rgba(155,92,255,.38)"); gl.addColorStop(0.75, "rgba(155,92,255,0)");
+    x.fillStyle = gl; x.fillRect(-W / 2, 0, W, W); x.restore();
+    [[130, 300, 2, "#fff", .5], [850, 170, 2, "#fff", .45], [670, 520, 3, "#ffd36e", .6], [90, 900, 2, "#fff", .35], [980, 1010, 2, "#fff", .4], [270, 1700, 2, "#fff", .4], [930, 1560, 2, "#fff", .45], [440, 1790, 3, "#c49bff", .6], [760, 1840, 2, "#fff", .3]]
+      .forEach(([sx, sy, r, kl, a]) => { x.globalAlpha = a; x.fillStyle = kl; x.beginPath(); x.arc(sx, sy, r, 0, 7); x.fill(); });
+    x.globalAlpha = 1; x.textBaseline = "alphabetic";
+    x.font = "600 36px Cinzel, serif"; x.fillStyle = "#ffd36e";
+    let cx = P; for (const ch of "✦ " + A.NAAM.toUpperCase()) { x.fillText(ch, cx, 430); cx += x.measureText(ch).width + 8; }
+    x.font = "800 128px Sora, sans-serif"; x.fillStyle = "#f3eeff"; x.fillText("Ik heb mijn", P - 4, 580);
+    const g = x.createLinearGradient(0, 610, 0, 730); g.addColorStop(0, "#fff3c4"); g.addColorStop(0.45, "#f0c96a"); g.addColorStop(1, "#b8862f");
+    x.fillStyle = g; x.fillText("AI-certificaat.", P - 4, 716);
+    const kw = 880, kh = kw * 1414 / 2000;
+    x.save(); x.translate(W / 2, 1130); x.rotate(-4 * Math.PI / 180);
+    x.shadowColor = "rgba(255,211,110,.35)"; x.shadowBlur = 110;
+    x.fillStyle = "#0e0820"; x.fillRect(-kw / 2, -kh / 2, kw, kh);
+    x.shadowColor = "transparent"; x.drawImage(cert, -kw / 2, -kh / 2, kw, kh);
+    x.strokeStyle = "rgba(255,211,110,.6)"; x.lineWidth = 2; x.strokeRect(-kw / 2, -kh / 2, kw, kh);
+    x.restore();
+    x.font = "400 36px Sora, sans-serif"; x.fillStyle = "#b3a9cc";
+    x.fillText("Haal die van jou op " + A.SITE.replace("https://", "") + "/academy", P, 1600);
+    return cv;
+  };
+  A.storyBestand = async function (c, titel) {
+    const cv = await A.storyCanvas(c, titel);
+    const blob = await new Promise(r => cv.toBlob(r, "image/png"));
+    return new File([blob], "certificaat-story-" + c.id + ".png", { type: "image/png" });
+  };
+  // Telefoon: deelmenu (kies Instagram, dan Story). Anders: beeld downloaden. Geeft "gedeeld", "gestopt" of "gedownload".
+  A.deelStory = async function (bestand) {
+    const mobiel = window.matchMedia && matchMedia("(pointer:coarse)").matches;
+    if (mobiel && navigator.canShare && navigator.canShare({ files: [bestand] })) {
+      try { await navigator.share({ files: [bestand] }); return "gedeeld"; }
+      catch (e) { if (e && e.name === "AbortError") return "gestopt"; }
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(bestand); a.download = bestand.name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    return "gedownload";
+  };
   // Na het versturen van een code: knop even op slot, zodat dubbel klikken geen tweede mail geeft
   A.wacht = (knop, sec) => {
     const tekst = knop.textContent; knop.disabled = true;
