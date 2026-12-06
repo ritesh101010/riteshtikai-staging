@@ -105,6 +105,7 @@
       <form id="f" novalidate><label class="sr" for="mail">E-mailadres</label>
       <input class="invoer" id="mail" type="email" autocomplete="email" placeholder="jij@bedrijf.nl" style="margin-top:12px">
       <div style="margin-top:12px"><button class="knop" type="submit">Stuur mijn inlogcode</button></div>
+        <p class="muted" style="font-size:12px;margin-top:8px">Maximaal 1 inlogcode per 30 seconden.</p>
       <p class="melding" id="ml" role="status" aria-live="polite"></p></form></section>`;
     document.getElementById("f").addEventListener("submit", async e => {
       e.preventDefault();
