@@ -118,5 +118,11 @@
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 60000);
   };
+  // Na het versturen van een code: knop even op slot, zodat dubbel klikken geen tweede mail geeft
+  A.wacht = (knop, sec) => {
+    const tekst = knop.textContent; knop.disabled = true;
+    const tik = () => { if (sec <= 0) { knop.disabled = false; knop.textContent = tekst; return; } knop.textContent = "Opnieuw sturen over " + sec + " s"; sec--; setTimeout(tik, 1000); };
+    tik();
+  };
   window.Academy = A;
 })();

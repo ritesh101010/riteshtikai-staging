@@ -168,7 +168,7 @@
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="config.js?v=1"></script>
-<script src="academy.js?v=5"></script>
+<script src="academy.js?v=6"></script>
 <script src="/meting.js?v=1" defer></script>
 </head>
 <body>
@@ -452,9 +452,8 @@
       if (!/^\S+@\S+\.\S+$/.test(mail)) { ml.className = "melding fout"; ml.textContent = "Vul een geldig e-mailadres in."; return; }
       const knop = f.querySelector("button[type=submit]"); knop.disabled = true;
       const { error } = await sb.auth.signInWithOtp({ email: mail, options: { emailRedirectTo: location.origin + location.pathname } });
-      knop.disabled = false;
-      if (error) { ml.className = "melding fout"; ml.textContent = error.status === 429 ? "Even te veel aanvragen. Probeer het over een paar minuten opnieuw." : "Er ging iets mis: " + error.message; return; }
-      ml.className = "melding ok"; ml.textContent = "Check je mail en typ de code hieronder.";
+      if (error) { knop.disabled = false; ml.className = "melding fout"; ml.textContent = error.status === 429 ? "Even te veel aanvragen. Probeer het over een paar minuten opnieuw." : "Er ging iets mis: " + error.message; return; }
+      ml.className = "melding ok"; ml.textContent = "Check je mail en typ de code hieronder."; A.wacht(knop, 30);
       if (!document.getElementById("codef")) {
         f.insertAdjacentHTML("afterend", `<form id="codef" novalidate style="margin-top:18px">
           <label class="veld" for="code">Code uit de mail</label>

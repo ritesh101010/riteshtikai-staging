@@ -75,7 +75,7 @@
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="/academy/config.js?v=1"></script>
-<script src="/academy/academy.js?v=5"></script>
+<script src="/academy/academy.js?v=6"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
@@ -109,7 +109,9 @@
     document.getElementById("f").addEventListener("submit", async e => {
       e.preventDefault();
       const ml = document.getElementById("ml"), mail = document.getElementById("mail").value.trim();
+      const knop = e.target.querySelector("button[type=submit]"); if (knop.disabled) return; knop.disabled = true;
       const { error } = await sb.auth.signInWithOtp({ email: mail, options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: false } });
+      if (error) knop.disabled = false; else A.wacht(knop, 30);
       ml.className = error ? "melding fout" : "melding ok";
       ml.textContent = error ? (error.status === 429 ? "Even te veel aanvragen. Probeer het later opnieuw." : "Inloggen lukt niet met dit adres.") : "Check je mail en typ de code hieronder.";
       if (error || document.getElementById("codef")) return;
