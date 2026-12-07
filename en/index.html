@@ -215,12 +215,14 @@
   .hero-knoppen .hk:hover{box-shadow:0 0 30px rgba(155,92,255,.6)}
   .hero-knoppen .hk:hover::before{animation-duration:2s}
   .hero-knoppen .hk:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+  .hero-knoppen .hk::after{content:attr(data-tip);position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);white-space:nowrap;font:600 13px Sora,sans-serif;color:#f3eeff;background:rgba(22,13,42,.97);border:1px solid #4a3a78;border-radius:10px;padding:6px 12px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:6}
+  .hero-knoppen .hk:hover::after,.hero-knoppen .hk:focus-visible::after{opacity:1;transform:translate(-50%,0)}
   .hero-knoppen .hk>span{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;transition:background .25s}
   .hero-knoppen .hk svg{width:22px;height:22px}
   .hero-knoppen .hk[aria-pressed=true]>span{background:linear-gradient(135deg,#fff3c4,#ffd36e 55%,#d9a441)}
   .hero-knoppen .hk[aria-pressed=true] svg path{stroke:#1a1030}
   .pause .sp{display:none}.pause[aria-pressed=true] .sp{display:inline}.pause[aria-pressed=true] .pz{display:none}
-  @media (prefers-reduced-motion:reduce){.hero-knoppen .hk,.hero-knoppen .hk>span{transition:none}}
+  @media (prefers-reduced-motion:reduce){.hero-knoppen .hk,.hero-knoppen .hk>span,.hero-knoppen .hk::after{transition:none}}
   .kaarten{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:6px 6px 18px}
   .kaarten::-webkit-scrollbar{display:none}
   .kaarten .kaart{flex:0 0 300px;scroll-snap-align:start}
@@ -493,6 +495,7 @@
 
 
 
+
   /* Taalknop NL / EN */
   @property --hoek{syntax:"<angle>";inherits:false;initial-value:0deg}
   .taal{position:relative;display:inline-flex;flex:none;order:1;margin-left:24px;padding:4px;border-radius:999px;background:radial-gradient(circle at 50% 35%,rgba(45,27,85,.92),rgba(14,8,32,.92));box-shadow:0 0 18px rgba(155,92,255,.3);transition:box-shadow .4s}
@@ -601,6 +604,7 @@
   
   
   
+  
   <div class="taal" role="group" aria-label="Taal / Language"><a href="/" lang="nl" hreflang="nl" aria-label="Nederlands">NL</a><a href="/en/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></div>
   </header>
   <main id="main">
@@ -615,7 +619,7 @@
       </div>
       <div class="scene fade" style="--d:.3s">
         <div class="waaier" id="portal"><div class="wv tt vast"><video id="facevid" src="/media/hero-creeer.mp4" poster="/media/hero-creeer-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Video by Ritesh Tikai: AI gives you the chance to create"></video><span class="wv-bron">✦ TikTok</span><span class="wv-balk" aria-hidden="true"></span></div><div class="wv ig" aria-hidden="true"><img src="/media/ig/north-sea-jazz.jpg" alt="" loading="lazy"><span class="wv-bron">Instagram</span><div class="wv-onder">North Sea Jazz Solo Tour</div></div><div class="wv tt" aria-hidden="true"><img src="/media/tt/jamu.jpg" alt="" loading="lazy"><span class="wv-bron">TikTok</span><div class="wv-onder">What is jamu?</div></div><div class="wv ig" aria-hidden="true"><img src="/media/ig/canggu.jpg" alt="" loading="lazy"><span class="wv-bron">Instagram</span><div class="wv-onder">Mornings in Canggu</div></div><div class="wv ig" aria-hidden="true"><img src="/media/ig/do-what-you-want.jpg" alt="" loading="lazy"><span class="wv-bron">Instagram</span><div class="wv-onder">Do what you really want to do!</div></div><div class="wv tt" aria-hidden="true"><img src="/media/tt/roadtrip.jpg" alt="" loading="lazy"><span class="wv-bron">TikTok</span><div class="wv-onder">Reshape your life: roadtrip</div></div><div class="wv ig" aria-hidden="true"><img src="/media/ig/espresso-martini.jpg" alt="" loading="lazy"><span class="wv-bron">Instagram</span><div class="wv-onder">One Espresso Martini at a time</div></div><div class="wv tt" aria-hidden="true"><img src="/media/tt/faculty-of-impact.jpg" alt="" loading="lazy"><span class="wv-bron">TikTok</span><div class="wv-onder">AI workshop at the Faculty of Impact</div></div><div class="wv ig" aria-hidden="true"><img src="/media/ig/manzanillo.jpg" alt="" loading="lazy"><span class="wv-bron">Instagram</span><div class="wv-onder">Hiking in Manzanillo</div></div><div class="wv tt" aria-hidden="true"><img src="/media/tt/elke-keuze.jpg" alt="" loading="lazy"><span class="wv-bron">TikTok</span><div class="wv-onder">Every choice shapes who you become</div></div><div class="wv ig" aria-hidden="true"><img src="/media/ig/wintersun.jpg" alt="" loading="lazy"><span class="wv-bron">Instagram</span><div class="wv-onder">Wintersun</div></div></div>
-        <div class="hero-knoppen"><button class="geluid hk" id="geluid" type="button" aria-pressed="false" aria-label="Sound on" title="Sound on"><span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 16 H14 L22 9 V31 L14 24 H8 Z" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g class="aan"><path d="M27 15 a7 7 0 0 1 0 10 M30.5 11.5 a12 12 0 0 1 0 17" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="uit"><path d="M27 16 L35 24 M35 16 L27 24" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span></button><button class="pause hk" id="pause" type="button" aria-pressed="false" aria-label="Pause animation" title="Pause animation"><span><svg viewBox="0 0 40 40" aria-hidden="true"><g class="pz"><path d="M14 10 V30 M26 10 V30" fill="none" stroke="url(#goudIco)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g class="sp"><path d="M14 9 L30 20 L14 31 Z" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span></button></div>
+        <div class="hero-knoppen"><button class="geluid hk" id="geluid" type="button" aria-pressed="false" aria-label="Sound on" data-tip="Sound on"><span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 16 H14 L22 9 V31 L14 24 H8 Z" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g class="aan"><path d="M27 15 a7 7 0 0 1 0 10 M30.5 11.5 a12 12 0 0 1 0 17" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="uit"><path d="M27 16 L35 24 M35 16 L27 24" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span></button><button class="pause hk" id="pause" type="button" aria-pressed="false" aria-label="Pause animation" data-tip="Pause animation"><span><svg viewBox="0 0 40 40" aria-hidden="true"><g class="pz"><path d="M14 10 V30 M26 10 V30" fill="none" stroke="url(#goudIco)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g class="sp"><path d="M14 9 L30 20 L14 31 Z" fill="none" stroke="url(#goudIco)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span></button></div>
       </div>
     </div>
     </div>
@@ -833,7 +837,7 @@ pauseBtn.onclick = () => {
   gepauzeerd = !gepauzeerd;
   hero.classList.toggle("paused", gepauzeerd);
   pauseBtn.setAttribute("aria-pressed", gepauzeerd);
-  const pt = gepauzeerd ? "Play animation" : "Pause animation"; pauseBtn.setAttribute("aria-label", pt); pauseBtn.title = pt;
+  const pt = gepauzeerd ? "Play animation" : "Pause animation"; pauseBtn.setAttribute("aria-label", pt); pauseBtn.dataset.tip = pt;
 };
 function maat() {
   const d = Math.min(devicePixelRatio || 1, 2);
@@ -914,7 +918,7 @@ requestAnimationFrame(lus);
     const aan = v.muted;
     v.muted = !aan;
     b.setAttribute("aria-pressed", aan);
-    const gt = aan ? "Sound off" : "Sound on"; b.setAttribute("aria-label", gt); b.title = gt;
+    const gt = aan ? "Sound off" : "Sound on"; b.setAttribute("aria-label", gt); b.dataset.tip = gt;
   };
 })();
 /* Hamburgermenu op mobiel */
