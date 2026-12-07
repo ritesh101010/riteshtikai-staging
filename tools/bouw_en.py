@@ -197,7 +197,7 @@ HOME = [
     ('Naar welk account?', 'Which account?'),
     ('Stuur me daar een bericht via de knop Bericht op mijn profiel.', 'Send me a message there with the Message button on my profile.'),
     ('aria-label="Sluiten"', 'aria-label="Close"'),
-    ('Zeg gerust <span style="white-space:nowrap">h-AI!</span>', 'Feel free to say <span style="white-space:nowrap">h-AI!</span>'),
+    ('Zeg gerust <span style="white-space:nowrap">h-ai!</span>', 'Feel free to say <span style="white-space:nowrap">h-ai!</span>'),
     ('Kies wat bij je past. Ik reageer meestal binnen een dag.', 'Pick what suits you. I usually reply within a day.'),
     ('Stuur me een DM', 'Send me a DM'),
     ('om gezellig te kletsen', 'for a friendly chat'),
