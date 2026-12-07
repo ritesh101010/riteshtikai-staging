@@ -35,6 +35,33 @@
   @media (max-width:900px){.gal{grid-template-columns:1fr 1fr}}
   @media (max-width:600px){.gal{grid-template-columns:1fr}}
   @media (prefers-reduced-motion:reduce){.gal .k{transition:none}.gal a.k:hover{transform:none}}
+  .bediening,.tegels{display:none}
+  .tegels li[hidden]{display:none}
+  @media (min-width:821px){
+    .podium{position:relative;height:520px;perspective:1300px;perspective-origin:50% 45%;touch-action:pan-y;cursor:grab;user-select:none}
+    .podium.sleep{cursor:grabbing}
+    .podium .gal{display:block;position:absolute;inset:0;transform-style:preserve-3d}
+    .podium .gal li{position:absolute;left:50%;top:50%;width:340px;margin:-200px 0 0 -170px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .5s;will-change:transform}
+    .podium.sleep .gal li{transition:none}
+    .podium .gal .k{height:auto;box-shadow:0 20px 50px #0009}
+    .podium .gal a.k:hover{transform:none}
+    .podium .gal li.voor .k{border-color:rgba(255,211,110,.7);box-shadow:0 24px 70px #000c,0 0 40px rgba(255,211,110,.14)}
+    .podium .gal li:not(.voor) .k{cursor:pointer}
+    .podium .gal .k:focus-visible,.bediening button:focus-visible,.tegels button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+    .bediening{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:6px}
+    .bediening button{width:48px;height:48px;border-radius:50%;border:1px solid #3a2c5e;background:var(--surface);color:var(--yellow);font-size:20px;cursor:pointer}
+    .bediening button:hover{border-color:var(--yellow)}
+    .teller{font-family:Cinzel,serif;color:var(--yellow);letter-spacing:.1em;min-width:70px;text-align:center}
+    .tegels{display:block}
+    .tegels ul{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .tegels button{display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:7px 7px 12px;transition:border-color .2s,transform .2s}
+    .tegels button:hover{border-color:rgba(255,211,110,.55);transform:translateY(-2px)}
+    .tegels button[aria-current=true]{border-color:var(--yellow);box-shadow:0 0 26px rgba(255,211,110,.16)}
+    .tegels img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;background:#1b1032}
+    .tegels .ts{display:block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin:9px 5px 1px}
+    .tegels .tn{display:block;font-size:15px;font-weight:700;margin:0 5px}
+  }
+  @media (prefers-reduced-motion:reduce){.podium .gal li,.tegels button{transition:none}.tegels button:hover{transform:none}}
 </style>
 <script src="/meting.js?v=1" defer></script>
 </head>
@@ -60,6 +87,7 @@
     <button type="button" data-f="3D" aria-pressed="false">3D</button>
   </div>
 
+  <div class="podium" id="podium">
   <ul class="gal" id="gal">
     <li data-s="AI-product"><a class="k" href="/academy/"><img src="/media/portfolio/academy.jpg" alt="Dashboard van de Tik-AI Academy" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">AI-product</p><h2>Tik-AI Academy</h2><p class="kort">Gratis AI-cursus met certificaat.</p><span class="pijl">Bekijk live →</span></div></a></li>
     <li data-s="AI-product"><div class="k"><img src="/media/portfolio/bestemmingskompas.jpg" alt="Overzicht van het Bestemmingskompas met adviezen per bestemming" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">AI-product · fictieve casus</p><h2>Bestemmingskompas</h2><p class="kort">AI-agent die per bestemming het campagnebudget adviseert.</p><span class="pijl uit">Demo op aanvraag</span></div></div></li>
@@ -70,20 +98,111 @@
     <li data-s="Concept"><a class="k" href="https://ritesh101010.github.io/maison-isabella/" target="_blank" rel="noopener"><img src="/media/portfolio/isabella.jpg" alt="Veilingpagina van Maison Isabella" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">Concept</p><h2>Maison Isabella</h2><p class="kort">Een veiling met een knipoog, als cadeau.</p><span class="pijl">Bekijk live →</span></div></a></li>
     <li data-s="3D"><a class="k" href="https://ritesh101010.github.io/mitchel-de-kok-project/" target="_blank" rel="noopener"><img src="/media/portfolio/3d-home.jpg" alt="3D-beeld van de hal in het woningontwerp" width="1200" height="750" loading="lazy"><div class="in"><p class="soort">3D</p><h2>3D Home Project</h2><p class="kort">Wandeling in 3D door een woningontwerp.</p><span class="pijl">Bekijk live →</span></div></a></li>
   </ul>
+  </div>
+  <div class="bediening">
+    <button type="button" id="vorige" aria-label="Vorig project">←</button>
+    <span class="teller" id="teller" aria-hidden="true"></span>
+    <button type="button" id="volgende" aria-label="Volgend project">→</button>
+  </div>
+  <nav class="tegels" aria-label="Alle projecten"><ul id="tegels"></ul></nav>
   <p class="sr" id="stand" role="status" aria-live="polite"></p>
 </main>
 <footer class="voet"><span>Ritesh Tikai</span><span><a href="/">riteshtikai.com</a> · <a href="/ai-audit/">AI-audit</a></span></footer>
 <script>
 (function () {
-  var knoppen = document.querySelectorAll(".filter button"), items = document.querySelectorAll("#gal li"), stand = document.getElementById("stand");
+  var podium = document.getElementById("podium"), stand = document.getElementById("stand");
+  var alle = [].slice.call(document.querySelectorAll("#gal li"));
+  var tegels = document.getElementById("tegels"), knoppen = document.querySelectorAll(".filter button");
+  var breed = matchMedia("(min-width:821px)"), rustig = matchMedia("(prefers-reduced-motion:reduce)");
+  // Wenteltrap begint met Maison Isabella; de tegels en de lijst op telefoon houden de gewone volgorde.
+  var trap = alle.slice().sort(function (a, b) {
+    return (/Isabella/.test(b.textContent) ? 1 : 0) - (/Isabella/.test(a.textContent) ? 1 : 0);
+  });
+  var zicht = trap, pos = 0, sleepPos = null, gesleept = false, startX = 0;
+
+  alle.forEach(function (li) {
+    var img = li.querySelector("img"), t = document.createElement("li");
+    t.innerHTML = '<button type="button"><img src="' + img.getAttribute("src") + '" alt="" width="1200" height="750" loading="lazy"><span class="ts"></span><span class="tn"></span></button>';
+    t.querySelector(".ts").textContent = li.dataset.s;
+    t.querySelector(".tn").textContent = li.querySelector("h2").textContent;
+    t.querySelector("button").addEventListener("click", function () {
+      naar(zicht.indexOf(li), true);
+      podium.scrollIntoView({ block: "center", behavior: rustig.matches ? "auto" : "smooth" });
+    });
+    tegels.appendChild(t); li.tegel = t;
+  });
+
+  function teken() {
+    var actief = Math.round(pos);
+    alle.forEach(function (li) {
+      var k = li.querySelector(".k");
+      if (k.tagName === "DIV") { if (breed.matches) k.tabIndex = 0; else k.removeAttribute("tabindex"); }
+    });
+    zicht.forEach(function (li, i) {
+      li.tegel.querySelector("button").setAttribute("aria-current", i === actief ? "true" : "false");
+      if (!breed.matches) { li.style.cssText = ""; li.classList.remove("voor"); return; }
+      var t = i - pos, a = Math.abs(t), R = 470, op = a > 2.2 ? 0 : 1 - Math.min(a, 2) * 0.22;
+      li.style.transform = "translateZ(" + (-R) + "px) translateY(" + (t * 62) + "px) rotateY(" + (t * 40) + "deg) translateZ(" + R + "px)";
+      li.style.opacity = op; li.style.zIndex = 100 - Math.round(a * 10);
+      li.style.visibility = op === 0 ? "hidden" : "";
+      li.classList.toggle("voor", i === actief);
+    });
+    document.getElementById("teller").textContent = zicht.length ? (actief + 1) + " / " + zicht.length : "";
+  }
+  function naar(i, meld) {
+    pos = Math.max(0, Math.min(zicht.length - 1, i));
+    teken();
+    if (meld && zicht[pos]) stand.textContent = "Project " + (pos + 1) + " van " + zicht.length + ": " + zicht[pos].querySelector("h2").textContent;
+  }
+
   knoppen.forEach(function (k) {
     k.addEventListener("click", function () {
-      var f = k.dataset.f, n = 0;
+      var f = k.dataset.f;
       knoppen.forEach(function (x) { x.setAttribute("aria-pressed", x === k ? "true" : "false"); });
-      items.forEach(function (li) { var toon = !f || li.dataset.s === f; li.hidden = !toon; if (toon) n++; });
-      stand.textContent = n + (n === 1 ? " project" : " projecten") + " getoond";
+      alle.forEach(function (li) { var toon = !f || li.dataset.s === f; li.hidden = !toon; li.tegel.hidden = !toon; });
+      zicht = trap.filter(function (li) { return !li.hidden; });
+      pos = 0; teken();
+      stand.textContent = zicht.length + (zicht.length === 1 ? " project" : " projecten") + " getoond";
     });
   });
+  document.getElementById("vorige").addEventListener("click", function () { naar(Math.round(pos) - 1, true); });
+  document.getElementById("volgende").addEventListener("click", function () { naar(Math.round(pos) + 1, true); });
+
+  alle.forEach(function (li) {
+    var k = li.querySelector(".k");
+    k.addEventListener("focus", function () { var i = zicht.indexOf(li); if (breed.matches && Math.round(pos) !== i) naar(i, false); });
+    k.addEventListener("click", function (e) {
+      if (!breed.matches) return;
+      var i = zicht.indexOf(li);
+      if (gesleept || Math.round(pos) !== i) { e.preventDefault(); if (!gesleept) naar(i, true); }
+    });
+  });
+  podium.addEventListener("keydown", function (e) {
+    if (!breed.matches) return;
+    var d = (e.key === "ArrowRight" || e.key === "ArrowDown") ? 1 : (e.key === "ArrowLeft" || e.key === "ArrowUp") ? -1 : 0;
+    if (!d) return;
+    e.preventDefault();
+    naar(Math.round(pos) + d, true);
+    zicht[pos].querySelector(".k").focus({ preventScroll: true });
+  });
+  podium.addEventListener("pointerdown", function (e) {
+    if (!breed.matches || e.button) return;
+    startX = e.clientX; sleepPos = pos; gesleept = false;
+  });
+  addEventListener("pointermove", function (e) {
+    if (sleepPos === null) return;
+    var dx = e.clientX - startX;
+    if (Math.abs(dx) > 6) { gesleept = true; podium.classList.add("sleep"); }
+    if (gesleept) { pos = Math.max(-0.3, Math.min(zicht.length - 0.7, sleepPos - dx / 190)); teken(); }
+  });
+  addEventListener("pointerup", function () {
+    if (sleepPos === null) return;
+    sleepPos = null; podium.classList.remove("sleep");
+    if (gesleept) { naar(Math.round(pos), true); setTimeout(function () { gesleept = false; }, 0); }
+  });
+  podium.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  breed.addEventListener("change", teken);
+  teken();
 })();
 </script>
 </body>
