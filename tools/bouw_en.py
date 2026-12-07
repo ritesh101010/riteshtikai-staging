@@ -78,13 +78,11 @@ GEDEELD = [
 
 HOME = [
     ('<meta property="og:locale" content="nl_NL">', '<meta property="og:locale" content="en_GB">'),
-    ('Ritesh Tikai maakt video\'s over AI, goed eten, reizen en het leven. Bekijk zijn TikToks @tiktoktikai en @tiktoktikai1, volg hem op Instagram en LinkedIn, of stuur een DM.',
-     'Ritesh Tikai makes videos about AI, good food, travel and life. Watch his TikToks @tiktoktikai and @tiktoktikai1, follow him on Instagram and LinkedIn, or send a DM.'),
-    ('Ritesh Tikai maakt video\'s over AI, goed eten, reizen en het leven. Bekijk zijn TikToks, Instagram en LinkedIn.',
-     'Ritesh Tikai makes videos about AI, good food, travel and life. Watch his TikToks, Instagram and LinkedIn.'),
-    ('Ritesh Tikai maakt video\'s over AI, goed eten, reizen en het leven, op TikTok (@tiktoktikai en @tiktoktikai1) en Instagram (@riteshtikai).',
-     'Ritesh Tikai makes videos about AI, good food, travel and life, on TikTok (@tiktoktikai and @tiktoktikai1) and Instagram (@riteshtikai).'),
-    ('AI, goed eten, reizen en het leven', 'AI, good food, travel and life'),
+    ('Ritesh Tikai | Ik leef, ik leer en ik deel het.', 'Ritesh Tikai | I live, I learn and I share it.'),
+    (' Bekijk mijn TikToks @tiktoktikai en @tiktoktikai1, volg me op Instagram en LinkedIn, of stuur een DM.',
+     ' Watch my TikToks @tiktoktikai and @tiktoktikai1, follow me on Instagram and LinkedIn, or send a DM.'),
+    ('Ritesh Tikai maakt video\'s over AI, wellness, reizen en alles wat hij onderweg tegenkomt, op TikTok (@tiktoktikai en @tiktoktikai1) en Instagram (@riteshtikai).',
+     'Ritesh Tikai makes videos about AI, wellness, travel and everything he comes across along the way, on TikTok (@tiktoktikai and @tiktoktikai1) and Instagram (@riteshtikai).'),
     ('"Kunstmatige intelligentie"', '"Artificial intelligence"'),
     ('"Reizen"]', '"Travel"]'),
     (f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/en/">'),
