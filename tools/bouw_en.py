@@ -94,6 +94,8 @@ HOME = [
     ('>Vrienden</a>', '>Friends</a>'),
     ('>AI-audit</a>', '>AI audit</a>'),
     ('href="/ai-audit/"', 'href="/en/ai-audit/"'),
+    ('>AI-nieuws</a>', '>AI news</a>'),
+    ('href="/ai-nieuws/"', 'href="/en/ai-nieuws/"'),
     ('✦ Hoi, ik ben Ritesh Tikai', '✦ Hi, I\'m Ritesh Tikai'),
     ('Ritesh Tikai: ik leef, ik leer en ik deel het.', 'Ritesh Tikai: I live, I learn and I share it.'),
     ('<span class="shine">Ik</span>', '<span class="shine">I</span>'),
