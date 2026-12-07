@@ -126,6 +126,7 @@ HOME = [
     ('Blijven genieten, ook na verlies', 'Keep enjoying life, even after loss'),
     ('"Tijd voor <span style=\\"white-space:nowrap\\">Relat-AI</span> therapie!"', '"Time for <span style=\\"white-space:nowrap\\">Relat-AI</span> therapy!"'),
     ('Jarig op dezelfde dag als Naruto', 'Same birthday as Naruto'),
+    ('Jouw Pilatesles afgepakt door een AI-assistent', 'Your Pilates class taken by an AI assistant'),
     ('Geluid aan', 'Sound on'),
     ('Geluid uit', 'Sound off'),
     ('Pauzeer animatie', 'Pause animation'),
