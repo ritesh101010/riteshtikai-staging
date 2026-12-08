@@ -156,15 +156,17 @@
   });
 
   function teken() {
-    var actief = Math.round(pos);
+    var n = zicht.length, actief = n ? Math.round(pos) % n : 0, grens = Math.min(2.2, n / 2 - 0.3);
     alle.forEach(function (li) {
       var k = li.querySelector(".k");
+      if (li.hidden) li.classList.remove("voor");
       if (k.tagName === "DIV") { if (breed.matches) k.tabIndex = 0; else k.removeAttribute("tabindex"); }
     });
     zicht.forEach(function (li, i) {
       li.tegel.querySelector("button").setAttribute("aria-current", i === actief ? "true" : "false");
       if (!breed.matches) { li.style.cssText = ""; li.style.order = i; li.classList.remove("voor"); return; }
-      var t = i - pos, a = Math.abs(t), R = 470, op = a > 2.2 ? 0 : 1 - Math.min(a, 2) * 0.22;
+      // Cirkel: na het laatste project komt het eerste weer; de sprong gebeurt achterlangs, uit beeld.
+      var t = ((i - pos + n / 2) % n + n) % n - n / 2, a = Math.abs(t), R = 470, op = a > grens ? 0 : 1 - Math.min(a, 2) * 0.22;
       li.style.transform = "translateZ(" + (-R) + "px) translateY(" + (t * 62) + "px) rotateY(" + (t * 40) + "deg) translateZ(" + R + "px)";
       li.style.opacity = op; li.style.zIndex = 100 - Math.round(a * 10);
       li.style.visibility = op === 0 ? "hidden" : "";
@@ -173,7 +175,8 @@
     document.getElementById("teller").textContent = zicht.length ? (actief + 1) + " / " + zicht.length : "";
   }
   function naar(i, meld) {
-    pos = Math.max(0, Math.min(zicht.length - 1, i));
+    var n = zicht.length;
+    pos = n ? ((Math.round(i) % n) + n) % n : 0;
     teken();
     if (!breed.matches && zicht[pos]) {
       var li = zicht[pos];
@@ -223,7 +226,7 @@
     if (sleepPos === null) return;
     var dx = e.clientX - startX;
     if (Math.abs(dx) > 6) { if (!gesleept) zetAuto(false); gesleept = true; podium.classList.add("sleep"); }
-    if (gesleept) { pos = Math.max(-0.3, Math.min(zicht.length - 0.7, sleepPos - dx / 190)); teken(); }
+    if (gesleept) { var n = zicht.length; pos = (((sleepPos - dx / 190) % n) + n) % n; teken(); }
   });
   addEventListener("pointerup", function () {
     if (sleepPos === null) return;
@@ -233,7 +236,7 @@
   podium.addEventListener("dragstart", function (e) { e.preventDefault(); });
   // Laptop: de wenteltrap draait uit zichzelf, stap voor stap, tot iemand hem zelf bedient of pauzeert.
   var autoKnop = document.getElementById("auto"), auto = !rustig.matches, opTrap = false, inTrap = false, inBeeld = true;
-  var SNELHEID = 0.42, snelheid = 0, laatste = 0, raf = 0, wachtTot = performance.now() + 1800, terugTimer = 0;
+  var SNELHEID = 0.42, snelheid = 0, laatste = 0, raf = 0, wachtTot = performance.now() + 1800;
   function magLopen() {
     return auto && breed.matches && !opTrap && !inTrap && inBeeld && !document.hidden && zicht.length > 1 && sleepPos === null;
   }
@@ -253,16 +256,7 @@
     } else {
       podium.classList.add("loop");
       pos += snelheid * dt;
-      if (pos >= zicht.length - 1) {
-        // Laatste project bereikt: even stilstaan, dan in één beweging terug naar het begin.
-        pos = zicht.length - 1; snelheid = 0; podium.classList.remove("loop"); teken();
-        clearTimeout(terugTimer);
-        terugTimer = setTimeout(function () {
-          if (magLopen()) naar(0, false);
-          wachtTot = performance.now() + 1600; plan();
-        }, 1400);
-        return;
-      }
+      if (pos >= zicht.length) pos -= zicht.length;
       teken();
     }
     raf = requestAnimationFrame(tik);
@@ -277,7 +271,7 @@
     var t = aan ? "Pauzeer draaien" : "Laat draaien";
     autoKnop.classList.toggle("uit", !aan);
     autoKnop.setAttribute("aria-label", t); autoKnop.title = t;
-    if (!aan) { snelheid = 0; clearTimeout(terugTimer); podium.classList.remove("loop"); }
+    if (!aan) { snelheid = 0; podium.classList.remove("loop"); }
     plan();
   }
   autoKnop.addEventListener("click", function () {
