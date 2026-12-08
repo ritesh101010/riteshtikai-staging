@@ -91,6 +91,7 @@ HOME = [
     ('Ritesh Tikai, naar boven', 'Ritesh Tikai, back to top'),
     ('>Vrienden</a>', '>Friends</a>'),
     ('>AI-audit</a>', '>AI audit</a>'),
+    ('"Deel deze site"', '"Share this site"'),
     ('>Meer</button>', '>More</button>'),
     ('href="/ai-audit/"', 'href="/en/ai-audit/"'),
     ('>AI-nieuws</a>', '>AI news</a>'),
