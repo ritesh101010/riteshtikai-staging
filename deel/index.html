@@ -49,6 +49,13 @@
   .a .maan>svg:nth-of-type(4){right:-24px;top:calc(50% - 10px)}
   .a .scan{color:var(--muted);font-size:11px;margin:0 0 22px}
 
+  @keyframes twinkel{0%,100%{transform:scale(.55) rotate(0deg);opacity:.45}50%{transform:scale(1.25) rotate(45deg);opacity:1;filter:drop-shadow(0 0 8px rgba(255,243,196,.9))}}
+  .a .maan>svg,.a .lijn svg{animation:twinkel 2.6s ease-in-out infinite}
+  .a .maan>svg:nth-of-type(2){animation-delay:-1.3s}
+  .a .maan>svg:nth-of-type(3){animation-delay:-.65s;animation-duration:3.1s}
+  .a .maan>svg:nth-of-type(4){animation-delay:-1.95s;animation-duration:3.4s}
+  .a .lijn svg{animation-duration:4s}
+  @media (prefers-reduced-motion:reduce){.a .maan>svg,.a .lijn svg{animation:none}}
   @media (prefers-reduced-motion:reduce){.deel::before,.a .maan::before{animation:none}}
 </style>
 <script src="/meting.js?v=1" defer></script>
