@@ -514,7 +514,15 @@
   .deel-knop + .taal{margin-left:6px}
   @media (max-width:820px){.deel-knop{margin-left:auto}.deel-knop + .taal{margin-left:2px;margin-right:10px}}
   @media (prefers-reduced-motion:reduce){.deel-knop{transition:none}}
+  /* Telefoon: volgknoppen uit de blokken, als iconen in de kop naast de QR */
+  .kop-soc{display:none;order:1;flex:none}
+  .kop-soc .deel-knop{margin:0;border:0;background:none;padding:0;cursor:pointer}
+  @media (max-width:820px){.kop-soc{display:flex;margin-left:auto}.kop-soc + .deel-knop{margin-left:0}.channels{position:absolute;width:0;height:0;margin:0!important;overflow:hidden;visibility:hidden}}
+  @media (max-width:400px){header .deel-knop{width:40px}}
+  .ttvolg .ttk-optie b{font-size:20px}
   @media (min-width:821px) and (max-width:920px){header nav#hoofdmenu > a,.meer{margin-left:16px}.deel-knop{margin-left:6px}.deel-knop + .taal{margin-left:2px}}
+
+
 
 
 
@@ -671,7 +679,13 @@
   
   
   
+  <div class="kop-soc">
+    <button class="deel-knop" id="ttvolgknop" type="button" aria-haspopup="dialog" aria-label="Volg op TikTok" title="Volg op TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3c.3 2.1 1.6 3.6 3.7 3.9v3c-1.4 0-2.6-.4-3.7-1.1v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 1 0 1.7 2.4V3z"/></svg></button>
+    <a class="deel-knop" href="https://www.instagram.com/riteshtikai/" aria-label="Volg op Instagram" title="Volg op Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".9" fill="currentColor" stroke="none"/></svg></a>
+  </div>
   <a class="deel-knop" href="/deel/" aria-label="Deel deze site" title="Deel deze site"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1"/><path d="M14 14h2.6v2.6M20.5 14v.01M14 20.5v.01M17.4 20.5h3.1v-3.1"/></svg></a>
+  
+  
   
   
   
@@ -828,6 +842,15 @@
         <a class="ttk-optie" href="https://www.tiktok.com/@tiktoktikai1"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5.5 V10" stroke="url(#goudIco)" stroke-width="1.2"/><circle cx="20" cy="4.5" r="1.5" fill="url(#goudIco)"/><rect x="8.5" y="10.5" width="23" height="20" rx="6" fill="none" stroke="url(#goudIco)" stroke-width="1.2"/><circle cx="15" cy="19" r="2.2" fill="none" stroke="url(#goudIco)" stroke-width="1.1"/><circle cx="25" cy="19" r="2.2" fill="none" stroke="url(#goudIco)" stroke-width="1.1"/><path d="M16 25.5 H24" stroke="url(#goudIco)" stroke-width="1.1" stroke-linecap="round"/><path d="M6 18 V23 M34 18 V23" stroke="url(#goudIco)" stroke-width="1.1" stroke-linecap="round"/></svg><span><b>Werk</b><span>Tik-AI · @tiktoktikai1</span></span></a>
       </div>
       <p class="ttk-tip">Stuur me daar een bericht via de knop Bericht op mijn profiel.</p>
+      <button class="ttk-sluit" type="button" aria-label="Sluiten">✕</button>
+    </dialog>
+    <dialog class="ttkeuze ttvolg" id="ttvolg" aria-labelledby="ttv-h">
+      <p class="ttk-kick">✦ TikTok</p>
+      <h3 id="ttv-h">Volg me op TikTok</h3>
+      <div class="ttk-opties">
+        <a class="ttk-optie" href="https://www.tiktok.com/@tiktoktikai"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="url(#goudIco)" stroke-width="1.2"/><circle cx="15" cy="17" r="1.4" fill="url(#goudIco)"/><circle cx="25" cy="17" r="1.4" fill="url(#goudIco)"/><path d="M13.5 23 Q20 29 26.5 23" fill="none" stroke="url(#goudIco)" stroke-width="1.2" stroke-linecap="round"/></svg><b>@tiktoktikai</b></a>
+        <a class="ttk-optie" href="https://www.tiktok.com/@tiktoktikai1"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5.5 V10" stroke="url(#goudIco)" stroke-width="1.2"/><circle cx="20" cy="4.5" r="1.5" fill="url(#goudIco)"/><rect x="8.5" y="10.5" width="23" height="20" rx="6" fill="none" stroke="url(#goudIco)" stroke-width="1.2"/><circle cx="15" cy="19" r="2.2" fill="none" stroke="url(#goudIco)" stroke-width="1.1"/><circle cx="25" cy="19" r="2.2" fill="none" stroke="url(#goudIco)" stroke-width="1.1"/><path d="M16 25.5 H24" stroke="url(#goudIco)" stroke-width="1.1" stroke-linecap="round"/><path d="M6 18 V23 M34 18 V23" stroke="url(#goudIco)" stroke-width="1.1" stroke-linecap="round"/></svg><b>@Tik-AI</b></a>
+      </div>
       <button class="ttk-sluit" type="button" aria-label="Sluiten">✕</button>
     </dialog>
     <section id="contact" class="contact dm" aria-labelledby="c-h">
@@ -1053,6 +1076,17 @@ requestAnimationFrame(lus);
 /* TikTok-keuzevenster */
 (() => {
   const d = document.getElementById("ttkeuze"), knop = document.querySelector(".dm-btn.tt");
+  if (!d || !knop) return;
+  knop.onclick = () => d.showModal();
+  d.querySelector(".ttk-sluit").onclick = () => d.close();
+  d.addEventListener("click", e => { const r = d.getBoundingClientRect(); if (e.target === d && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) d.close(); });
+  d.addEventListener("close", () => knop.focus());
+})();
+</script>
+<script>
+/* Volgvenster TikTok vanuit de kop (telefoon) */
+(() => {
+  const d = document.getElementById("ttvolg"), knop = document.getElementById("ttvolgknop");
   if (!d || !knop) return;
   knop.onclick = () => d.showModal();
   d.querySelector(".ttk-sluit").onclick = () => d.close();
