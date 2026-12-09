@@ -518,6 +518,7 @@
 
 
 
+
   /* Taalknop NL / EN */
   @property --hoek{syntax:"<angle>";inherits:false;initial-value:0deg}
   .taal{position:relative;display:inline-flex;flex:none;order:1;margin-left:24px;padding:4px;border-radius:999px;background:radial-gradient(circle at 50% 35%,rgba(45,27,85,.92),rgba(14,8,32,.92));box-shadow:0 0 18px rgba(155,92,255,.3);transition:box-shadow .4s}
@@ -571,6 +572,40 @@
   @keyframes licht{0%,100%{opacity:.45;transform:scale(.75)}20%,80%{opacity:1;transform:none}}
 }@media (prefers-reduced-motion:reduce){.segw .hint *,.segw .hint svg{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}</style>
 <script src="/meting.js?v=1" defer></script>
+<style id="stijl-een">
+  /* Eén beeldtaal: zacht en kosmisch. Harde randen en blokschaduwen eruit, goud alleen als accent. */
+  :root{color-scheme:dark}
+  ::selection{background:#ffd36e;color:#0b0616}
+  h2{line-height:1.05!important;text-wrap:balance}
+  #tiktok h2,#instagram h2,#certificaten h2,#vrienden h2{font-size:clamp(30px,3.6vw,44px)!important}
+  .acad h2,.audit h2{font-size:clamp(34px,4.4vw,56px)!important}
+  /* Knoppen: primair = gouden pil, secundair = donkere pil met dunne gouden lijn */
+  .audit-knop{border:0!important;border-radius:999px!important;padding:15px 28px!important;background:linear-gradient(100deg,#fff3c4,#ffd36e 45%,#e9b44c)!important;box-shadow:0 10px 30px rgba(255,211,110,.22)!important}
+  .audit-knop:hover{transform:translateY(-2px)!important;box-shadow:0 14px 36px rgba(255,211,110,.34)!important}
+  .channels a{border:1px solid rgba(255,211,110,.4)!important;border-radius:999px!important;box-shadow:none!important;background:#140c26!important;padding:7px 20px 7px 7px!important;transition:border-color .2s,background .2s}
+  .channels a:hover{border-color:#ffd36e!important;background:#1b1032!important}
+  .seg{border:1px solid var(--line)!important}
+  .seg button[aria-pressed=true]{background:#ffd36e!important;color:#0b0616!important}
+  /* Kaarten: dunne lijn en zachte diepte in plaats van witte rand met gekleurde blokschaduw */
+  .phone{border:1px solid var(--line)!important;box-shadow:0 18px 40px rgba(0,0,0,.45)!important}
+  .card:hover .phone{border-color:rgba(255,211,110,.55)!important}
+  .phone .play{border:0!important;background:rgba(11,6,22,.55)!important;color:#fff!important;backdrop-filter:blur(6px)}
+  /* Certificaten: geen volle gouden tegel, geen verlooptekst */
+  .bn-li{background:linear-gradient(160deg,#1b1032,#120a24)!important;color:var(--ink)!important;border-color:rgba(255,211,110,.55)!important}
+  .bn-li .bn-kick{color:#ffd36e!important}.bn-li .bn-pijl{color:#ffd36e!important}
+  .bn-stat b{background:none!important;-webkit-text-fill-color:currentColor;color:var(--ink)!important}
+  .audit-labels span{font-size:13px!important}
+  .wv-bron,.bn-kick,.vcat{font-size:13px!important}
+  /* Contact: dezelfde donkere kaart als Academy en AI-audit, zodat de pagina in één stijl eindigt */
+  .contact{background:radial-gradient(circle at 0% 100%,rgba(255,211,110,.14),transparent 55%),linear-gradient(160deg,#1b1032,#120a24)!important;color:var(--ink)!important;border:1px solid rgba(255,211,110,.45)!important;box-shadow:0 0 60px rgba(255,211,110,.08)!important;margin-top:72px!important}
+  .contact h2{color:var(--ink)!important}
+  .contact .dm-tekst>p{color:var(--muted)!important}
+  .dm-keuzes .dm-btn,.dm-keuzes .dm-btn.tt{background:#0b0616!important;color:var(--ink)!important;border:1px solid rgba(255,211,110,.4)!important;border-radius:18px!important;box-shadow:none!important;transition:border-color .2s,background .2s}
+  .dm-keuzes .dm-btn:hover{border-color:#ffd36e!important;background:#140c26!important}
+  .chat{border:1px solid var(--line)!important;box-shadow:0 18px 40px rgba(0,0,0,.45)!important}
+  .contact :focus-visible{outline-color:#ffd36e!important}
+  @media (max-width:820px){section{padding:60px 0}}
+</style>
 <link rel="alternate" hreflang="nl" href="https://riteshtikai.com/">
 <link rel="alternate" hreflang="en" href="https://riteshtikai.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://riteshtikai.com/">
@@ -630,6 +665,7 @@
   
   
   <a class="deel-knop" href="/deel/" aria-label="Share this site" title="Share this site"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1"/><path d="M14 14h2.6v2.6M20.5 14v.01M14 20.5v.01M17.4 20.5h3.1v-3.1"/></svg></a>
+  
   
   
   
