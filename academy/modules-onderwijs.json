@@ -1,0 +1,337 @@
+[
+ {
+  "nr": 1,
+  "titel": "AI in de klas: wat verandert er?",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: leerlingen gebruiken AI al, dus duidelijke afspraken en goede lessen zijn nodig.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Leerlingen gebruiken AI</b><small>thuis en op school</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Kansen</b><small>uitleg op maat</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Risico's</b><small>kopiëren, fouten</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Jouw rol</b><small>begeleiden, niet verbieden</small></div></div>"
+  },
+  "kern": "Leerlingen gebruiken AI al, of het nu mag of niet. Jouw rol verschuift: van alles controleren naar leren hoe je het goed gebruikt.",
+  "blokken": [
+   {
+    "kop": "Kansen",
+    "punten": [
+     "Uitleg op het niveau van de leerling",
+     "Oefenmateriaal in een paar minuten",
+     "Feedback op een eerste versie",
+     "Minder tijd kwijt aan administratie"
+    ]
+   },
+   {
+    "kop": "Risico's",
+    "punten": [
+     "Werk dat niet van de leerling zelf is",
+     "Antwoorden die overtuigend fout zijn",
+     "Persoonsgegevens van leerlingen in een tool"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "AI is verboden, dus we hoeven er niets mee.",
+   "sterk": "In mijn les mag AI bij het brainstormen, niet bij het eindproduct. Leerlingen laten zien welke vragen ze stelden en wat ze zelf veranderden."
+  },
+  "let_op": "Een verbod zonder uitleg werkt zelden. Leerlingen gebruiken het dan alsnog, alleen zonder begeleiding.",
+  "opdracht": "Vraag je leerlingen anoniem hoe en waarvoor ze AI nu gebruiken. Gebruik de antwoorden als startpunt voor je afspraken.",
+  "quiz": [
+   {
+    "vraag": "Wat is het grootste risico van een verbod zonder uitleg?",
+    "opties": [
+     "Leerlingen gebruiken AI dan stiekem, zonder begeleiding",
+     "Leerlingen leren dan sneller",
+     "Er verandert niets"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Begeleid gebruik is veiliger dan stiekem gebruik."
+   },
+   {
+    "vraag": "Welke kans biedt AI in de les?",
+    "opties": [
+     "Uitleg op het niveau van de leerling",
+     "Geen controle meer nodig",
+     "Cijfers zonder nakijken"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. AI kan uitleg aanpassen; jij blijft beoordelen."
+   },
+   {
+    "vraag": "Wat zet je nooit in een AI-tool?",
+    "opties": [
+     "Een algemene vraag over fotosynthese",
+     "Namen en cijfers van leerlingen",
+     "Een oefenvraag die je zelf bedacht"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Persoonsgegevens van leerlingen horen er niet in."
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "titel": "Lessen voorbereiden met AI",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: leerdoel, niveau en lesvorm in een prompt geven een bruikbare lesopzet die jij aanpast.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Leerdoel</b><small>wat moeten ze kunnen?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Niveau</b><small>klas en voorkennis</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Lesvorm</b><small>uitleg, opdracht, spel</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Lesopzet</b><small>jij past aan</small></div></div>"
+  },
+  "kern": "AI maakt in een paar minuten een eerste opzet voor een les, oefenvragen of een opdracht. Jij bepaalt het doel en past het aan je klas aan.",
+  "blokken": [
+   {
+    "kop": "Waar AI helpt",
+    "punten": [
+     "Oefenvragen op drie niveaus",
+     "Een lesopzet met tijdsindeling",
+     "Voorbeelden uit de leefwereld van leerlingen",
+     "Een samenvatting in eenvoudige taal"
+    ]
+   },
+   {
+    "kop": "Wat jij blijft doen",
+    "punten": [
+     "Controleren of de inhoud klopt",
+     "Aansluiten bij je methode",
+     "Kiezen wat past bij je klas"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Maak een les over de Tweede Wereldoorlog.",
+   "sterk": "Maak een lesopzet van 50 minuten voor havo 3 over de Hongerwinter. Leerdoel: leerlingen kunnen drie oorzaken noemen. Begin met een korte bron, dan een opdracht in tweetallen, en eindig met drie controlevragen."
+  },
+  "let_op": "Controleer feiten, jaartallen en bronnen altijd zelf. AI verzint soms een citaat of een bron die niet bestaat.",
+  "opdracht": "Laat AI een lesopzet maken voor een les die je volgende week geeft. Noteer wat je aanpaste en waarom.",
+  "quiz": [
+   {
+    "vraag": "Wat maakt een lesprompt sterk?",
+    "opties": [
+     "Leerdoel, niveau en lesvorm",
+     "Alleen het onderwerp",
+     "Zo kort mogelijk"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Hoe meer je vertelt over doel en klas, hoe bruikbaarder het is."
+   },
+   {
+    "vraag": "AI noemt een citaat van een historisch figuur. Wat doe je?",
+    "opties": [
+     "Direct in de les gebruiken",
+     "Eerst nagaan of het citaat echt bestaat",
+     "AI vragen of het klopt"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Verzonnen citaten komen voor; check de bron."
+   },
+   {
+    "vraag": "Je wilt oefenvragen voor een gemengde klas. Wat vraag je?",
+    "opties": [
+     "Vragen op drie niveaus",
+     "Zo veel mogelijk vragen",
+     "De moeilijkste vragen"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Zo bedien je verschillende leerlingen met één opdracht."
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "titel": "Leerlingen leren AI gebruiken",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: leerlingen leren vragen stellen, antwoorden checken, en laten zien wat ze zelf deden.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Goede vragen</b><small>niet: maak mijn huiswerk</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Kritisch checken</b><small>klopt dit?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Eigen werk</b><small>wat deed jij?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Verantwoord gebruik</b><small>vaardigheid voor later</small></div></div>"
+  },
+  "kern": "Leerlingen hebben later AI nodig in hun werk. Leer ze goede vragen stellen, antwoorden controleren en eerlijk zijn over wat ze zelf deden.",
+  "blokken": [
+   {
+    "kop": "Wat leerlingen leren",
+    "punten": [
+     "AI om uitleg vragen in plaats van het antwoord",
+     "Een antwoord vergelijken met een betrouwbare bron",
+     "Aangeven waar ze AI gebruikten"
+    ]
+   },
+   {
+    "kop": "Opdrachten die werken",
+    "punten": [
+     "Verbeter een fout AI-antwoord",
+     "Vergelijk AI met een schoolboek",
+     "Laat AI vragen stellen in plaats van antwoorden"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Gebruik AI maar voor je werkstuk.",
+   "sterk": "Vraag AI om je drie vragen te stellen over je onderwerp. Beantwoord ze zelf. Laat AI daarna feedback geven en schrijf op wat je hebt aangepast."
+  },
+  "let_op": "Laat leerlingen zien dat AI fouten maakt. Een fout antwoord samen ontleden leert meer dan een waarschuwing.",
+  "opdracht": "Ontwerp een opdracht waarbij leerlingen een AI-antwoord moeten controleren en verbeteren.",
+  "quiz": [
+   {
+    "vraag": "Welke vraag van een leerling getuigt van goed AI-gebruik?",
+    "opties": [
+     "Schrijf mijn werkstuk over klimaat",
+     "Leg uit wat het broeikaseffect is, alsof ik veertien ben",
+     "Geef het antwoord op vraag 3"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. De leerling vraagt uitleg, geen kant-en-klaar antwoord."
+   },
+   {
+    "vraag": "Waarom laat je leerlingen een fout AI-antwoord verbeteren?",
+    "opties": [
+     "Zo leren ze kritisch te kijken",
+     "Omdat AI altijd fout zit",
+     "Om AI belachelijk te maken"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Kritisch controleren is de belangrijkste vaardigheid."
+   },
+   {
+    "vraag": "Wat vraag je van leerlingen die AI gebruikten?",
+    "opties": [
+     "Niets, het maakt niet uit",
+     "Dat ze laten zien waar en hoe",
+     "Dat ze het werk opnieuw maken"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Transparantie maakt eerlijk beoordelen mogelijk."
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "titel": "Toetsen en beoordelen",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: toetsen die het denkproces laten zien zijn minder gevoelig voor AI dan toetsen die alleen het eindproduct vragen.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Alleen eindproduct</b><small>makkelijk met AI</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Proces zichtbaar</b><small>tussenstappen</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Mondeling</b><small>uitleggen wat je deed</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Eerlijke beoordeling</b><small>van het eigen denken</small></div></div>"
+  },
+  "kern": "Een opdracht die alleen het eindproduct vraagt, kan AI maken. Laat het denkproces zien: tussenstappen, keuzes en een kort gesprek.",
+  "blokken": [
+   {
+    "kop": "Toetsvormen die werken",
+    "punten": [
+     "Werken in de klas met tussenstappen",
+     "Een kort mondeling over het eigen werk",
+     "Reflectie: wat heb je veranderd en waarom?",
+     "Opdrachten met eigen ervaringen"
+    ]
+   },
+   {
+    "kop": "Liever niet",
+    "punten": [
+     "Alleen vertrouwen op AI-detectors",
+     "Een leerling beschuldigen zonder gesprek",
+     "Thuisopdrachten zonder enige controle"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Ik haal het werkstuk door een AI-detector en geef een onvoldoende als hij aanslaat.",
+   "sterk": "Leerlingen leveren hun werkstuk in met twee tussenversies. In een gesprek van vijf minuten leggen ze een keuze uit. Zo beoordeel ik hun eigen denken."
+  },
+  "let_op": "AI-detectors zijn onbetrouwbaar en wijzen soms ten onrechte eigen werk aan. Gebruik ze nooit als enig bewijs.",
+  "opdracht": "Pas één bestaande opdracht aan zodat het denkproces zichtbaar wordt, bijvoorbeeld met een tussenversie of een kort gesprek.",
+  "quiz": [
+   {
+    "vraag": "Een AI-detector zegt dat een werkstuk door AI is geschreven. Wat doe je?",
+    "opties": [
+     "Direct een onvoldoende geven",
+     "Een gesprek voeren over het werk",
+     "Het werkstuk negeren"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Detectors maken fouten; een gesprek geeft duidelijkheid."
+   },
+   {
+    "vraag": "Welke opdracht is het minst gevoelig voor AI?",
+    "opties": [
+     "Een werkstuk dat thuis wordt gemaakt",
+     "Een opdracht met tussenstappen en een kort mondeling",
+     "Een lijst met feiten opzoeken"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Het denkproces is lastig uit te besteden."
+   },
+   {
+    "vraag": "Wat beoordeel je bij een opdracht waarin AI mocht?",
+    "opties": [
+     "Alleen hoe mooi de tekst is",
+     "De keuzes en verbeteringen van de leerling",
+     "Of AI goed werkte"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Je beoordeelt het eigen denken, niet de tool."
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "titel": "Privacy en schoolafspraken",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: alleen goedgekeurde tools, geen leerlinggegevens, afspraken met het team, en ouders informeren.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Goedgekeurde tools</b><small>check met school</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Geen leerlinggegevens</b><small>namen, cijfers, dossiers</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Teamafspraken</b><small>één lijn</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Ouders informeren</b><small>open over gebruik</small></div></div>"
+  },
+  "kern": "Leerlinggegevens vallen onder strenge regels. Gebruik alleen tools die de school heeft goedgekeurd, en maak met je team dezelfde afspraken.",
+  "blokken": [
+   {
+    "kop": "Nooit in een AI-tool",
+    "punten": [
+     "Namen van leerlingen",
+     "Cijfers en beoordelingen",
+     "Zorg- of dossierinformatie",
+     "Foto's van leerlingen"
+    ]
+   },
+   {
+    "kop": "Goede schoolafspraken",
+    "punten": [
+     "Welke tools zijn goedgekeurd",
+     "Vanaf welke leeftijd leerlingen mogen",
+     "Hoe je AI-gebruik vermeldt",
+     "Bij wie je terechtkunt met vragen"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Ik plak de verslagen van mijn mentorleerlingen in een chatbot voor een samenvatting.",
+   "sterk": "Ik gebruik alleen de tool die school heeft goedgekeurd. Voor verslagen haal ik eerst namen en details weg, of ik schrijf ze zelf."
+  },
+  "let_op": "Veel gratis AI-tools hebben een minimumleeftijd. Kijk dat na voordat je leerlingen er zelf mee laat werken.",
+  "opdracht": "Vraag na welke AI-tools je school heeft goedgekeurd. Bespreek met je sectie drie afspraken die jullie allemaal volgen.",
+  "quiz": [
+   {
+    "vraag": "Wat mag je in een AI-tool zetten?",
+    "opties": [
+     "Een algemene vraag over een onderwerp",
+     "Het cijferoverzicht van je klas",
+     "Een zorgverslag van een leerling"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Algemene vragen zijn prima; leerlinggegevens niet."
+   },
+   {
+    "vraag": "Waarom is één lijn binnen het team belangrijk?",
+    "opties": [
+     "Leerlingen krijgen dan dezelfde regels bij elk vak",
+     "Dan hoeft niemand na te denken",
+     "Het is verplicht van de inspectie"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Verschillende regels per docent zorgen voor verwarring."
+   },
+   {
+    "vraag": "Je wilt leerlingen zelf met een AI-tool laten werken. Wat check je eerst?",
+    "opties": [
+     "Of de tool een mooi logo heeft",
+     "De minimumleeftijd en of school de tool heeft goedgekeurd",
+     "Of de tool gratis is"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Leeftijd en goedkeuring gaan voor gemak."
+   }
+  ]
+ }
+]

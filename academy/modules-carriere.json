@@ -1,0 +1,335 @@
+[
+ {
+  "nr": 1,
+  "titel": "Je cv sterker maken",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: je cv en de vacature samen aan AI geven levert concrete verbeterpunten op die jij doorvoert.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Je cv</b><small>zonder adres en telefoon</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>De vacature</b><small>wat vragen ze?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Verbeterpunten</b><small>wat mist, wat is vaag?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Sterker cv</b><small>jij beslist</small></div></div>"
+  },
+  "kern": "AI kan je cv vergelijken met een vacature en laten zien wat ontbreekt of te vaag is. Jij beslist wat je aanpast, en alles blijft waar.",
+  "blokken": [
+   {
+    "kop": "Waar AI helpt",
+    "punten": [
+     "Taken omzetten naar resultaten",
+     "Vaktaal uit de vacature terugzien",
+     "Te lange zinnen inkorten",
+     "Gaten in je verhaal opsporen"
+    ]
+   },
+   {
+    "kop": "Blijft van jou",
+    "punten": [
+     "De feiten: functies, data, diploma's",
+     "Wat je wel en niet hebt gedaan",
+     "De keuze wat je benadrukt"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Maak mijn cv beter.",
+   "sterk": "Hier is mijn cv en de vacature voor projectcoördinator. Welke drie eisen uit de vacature zie je niet terug in mijn cv? Hoe kan ik mijn ervaring als teamleider beter omschrijven? Verzin niets."
+  },
+  "let_op": "Haal je adres, telefoonnummer en geboortedatum uit je cv voordat je het in een AI-tool plakt.",
+  "opdracht": "Kies een vacature die je aanspreekt. Laat AI je cv ermee vergelijken en pas drie punten aan.",
+  "quiz": [
+   {
+    "vraag": "Wat haal je uit je cv voordat je het in AI plakt?",
+    "opties": [
+     "Je werkervaring",
+     "Je adres en telefoonnummer",
+     "Je opleidingen"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Persoonsgegevens heeft AI niet nodig voor goed advies."
+   },
+   {
+    "vraag": "AI voegt een cursus toe die je nooit hebt gevolgd. Wat doe je?",
+    "opties": [
+     "Laten staan, het staat goed",
+     "Weghalen; alles in je cv moet waar zijn",
+     "Snel die cursus gaan doen"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Een cv met onwaarheden kost je later de baan."
+   },
+   {
+    "vraag": "Hoe maak je een taak sterker op je cv?",
+    "opties": [
+     "Door er een resultaat bij te zetten",
+     "Door langere zinnen te gebruiken",
+     "Door moeilijke woorden te kiezen"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Resultaten laten zien wat je echt deed."
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "titel": "Een motivatiebrief die bij jou past",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: de vacature, je eigen reden en een concreet voorbeeld geven samen een brief die echt van jou is.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>De vacature</b><small>wat zoeken ze?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Jouw reden</b><small>waarom deze baan?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Een voorbeeld</b><small>wat deed je al?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Eigen brief</b><small>geen standaardtekst</small></div></div>"
+  },
+  "kern": "Een standaardbrief van AI herkennen recruiters direct. Geef je eigen reden en een echt voorbeeld, en laat AI helpen met opbouw en woorden.",
+  "blokken": [
+   {
+    "kop": "Wat jij aanlevert",
+    "punten": [
+     "Waarom juist dit bedrijf",
+     "Een situatie waarin je liet zien wat je kunt",
+     "Wat je wilt leren"
+    ]
+   },
+   {
+    "kop": "Waar AI helpt",
+    "punten": [
+     "Een heldere opbouw",
+     "Je verhaal korter en krachtiger",
+     "Een opening die niet begint met hierbij solliciteer ik"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Schrijf een motivatiebrief voor deze vacature.",
+   "sterk": "Ik solliciteer bij een duurzaam bouwbedrijf omdat ik zag hoe zij een school renoveerden in mijn wijk. Bij mijn vorige baan verkortte ik de planning van projecten met twee weken. Help me hier een brief van maximaal 250 woorden van te maken."
+  },
+  "let_op": "Lees je brief hardop. Klinkt het niet als jij, pas het dan aan. In het gesprek moet je achter elke zin staan.",
+  "opdracht": "Schrijf drie zinnen over waarom je bij een bepaald bedrijf wilt werken. Laat AI er een brief van maken en herschrijf wat niet als jou klinkt.",
+  "quiz": [
+   {
+    "vraag": "Waarom vallen standaardbrieven van AI op?",
+    "opties": [
+     "Ze zijn te kort",
+     "Ze missen een eigen reden en echte voorbeelden",
+     "Ze bevatten spelfouten"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Recruiters lezen elke dag dezelfde algemene zinnen."
+   },
+   {
+    "vraag": "Wat geef je AI mee voor een goede brief?",
+    "opties": [
+     "Alleen de vacaturetekst",
+     "Je eigen reden en een concreet voorbeeld",
+     "Een brief van iemand anders"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Jouw verhaal maakt de brief persoonlijk."
+   },
+   {
+    "vraag": "Hoe test je of de brief bij je past?",
+    "opties": [
+     "Hem hardop voorlezen",
+     "Hem langer maken",
+     "AI vragen of hij goed is"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Wat niet klinkt als jij, valt op in het gesprek."
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "titel": "Je LinkedIn-profiel",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: een kop, een samenvatting en je ervaring met resultaten maken een profiel dat recruiters vinden.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Kop</b><small>wat je doet en voor wie</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Over</b><small>je verhaal in het kort</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Ervaring</b><small>met resultaten</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Gevonden worden</b><small>de juiste woorden</small></div></div>"
+  },
+  "kern": "Recruiters zoeken op LinkedIn met trefwoorden. AI helpt je een duidelijke kop, een korte samenvatting en de woorden die in jouw vak gebruikt worden.",
+  "blokken": [
+   {
+    "kop": "Waar AI helpt",
+    "punten": [
+     "Een kop die meer zegt dan je functietitel",
+     "Een samenvatting van vijf zinnen",
+     "Trefwoorden uit vacatures in je vak",
+     "Ervaring omschrijven als resultaten"
+    ]
+   },
+   {
+    "kop": "Let hierop",
+    "punten": [
+     "Schrijf in de ik-vorm, persoonlijk",
+     "Geen woorden die je zelf niet zou gebruiken",
+     "Zet je certificaten erbij"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Marketing medewerker bij bedrijf X.",
+   "sterk": "Marketeer voor duurzame merken | Ik maak campagnes die echt verkopen | Content, social en data. Gemaakt met AI op basis van drie vacatures die ik interessant vond."
+  },
+  "let_op": "Zet niet alles wat AI voorstelt in je profiel. Mensen die je kennen moeten je erin herkennen.",
+  "opdracht": "Laat AI drie varianten maken voor je LinkedIn-kop. Kies er één en pas hem aan zodat hij als jou klinkt.",
+  "quiz": [
+   {
+    "vraag": "Waarom is je LinkedIn-kop belangrijk?",
+    "opties": [
+     "Recruiters zien hem als eerste in zoekresultaten",
+     "LinkedIn verplicht het",
+     "Hij bepaalt je salaris"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Je kop is je eerste indruk."
+   },
+   {
+    "vraag": "Hoe vind je de juiste trefwoorden voor je vak?",
+    "opties": [
+     "Door ze uit vacatures te halen",
+     "Door zo veel mogelijk woorden te gebruiken",
+     "Door ze zelf te verzinnen"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Vacatures laten zien op welke woorden recruiters zoeken."
+   },
+   {
+    "vraag": "In welke vorm schrijf je je samenvatting?",
+    "opties": [
+     "In de ik-vorm, persoonlijk",
+     "In de derde persoon, formeel",
+     "Als opsomming van functies"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. De ik-vorm maakt het persoonlijk en leesbaar."
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "titel": "Oefenen voor het gesprek",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: AI speelt de interviewer, stelt vragen over de vacature, jij antwoordt, en je krijgt feedback.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>AI als interviewer</b><small>op basis van de vacature</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Jij antwoordt</b><small>hardop of getypt</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Feedback</b><small>wat kan sterker?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Zelfverzekerd</b><small>geen verrassingen</small></div></div>"
+  },
+  "kern": "Laat AI de interviewer spelen. Je oefent de vragen die bij de vacature horen en krijgt feedback op je antwoorden.",
+  "blokken": [
+   {
+    "kop": "Zo oefen je",
+    "punten": [
+     "Geef de vacature en vraag om tien gespreksvragen",
+     "Laat AI één vraag per keer stellen",
+     "Vraag na elk antwoord om feedback",
+     "Oefen ook lastige vragen"
+    ]
+   },
+   {
+    "kop": "Goede antwoorden",
+    "punten": [
+     "Een situatie, je aanpak en het resultaat",
+     "Kort en concreet",
+     "Eerlijk over wat je nog wilt leren"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Wat zijn veelgestelde sollicitatievragen?",
+   "sterk": "Je bent recruiter bij een zorginstelling. Stel mij één voor één vragen voor deze vacature als teamleider. Geef na elk antwoord kort feedback: wat was goed en wat kan concreter?"
+  },
+  "let_op": "Leer antwoorden niet uit je hoofd. Oefen de verhalen, dan klink je natuurlijk in het echte gesprek.",
+  "opdracht": "Doe een oefengesprek van tien minuten met AI voor een vacature die je interesseert. Schrijf daarna op welk antwoord je wilt verbeteren.",
+  "quiz": [
+   {
+    "vraag": "Hoe oefen je het best met AI?",
+    "opties": [
+     "Een lijst met vragen lezen",
+     "AI één vraag per keer laten stellen en feedback vragen",
+     "AI je antwoorden laten schrijven"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Zo lijkt het op een echt gesprek."
+   },
+   {
+    "vraag": "Wat maakt een antwoord sterk?",
+    "opties": [
+     "Een situatie, je aanpak en het resultaat",
+     "Een zo lang mogelijk antwoord",
+     "Vaktermen die indruk maken"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Een concreet voorbeeld blijft hangen."
+   },
+   {
+    "vraag": "Waarom leer je antwoorden niet uit je hoofd?",
+    "opties": [
+     "Dan klink je in het echte gesprek niet natuurlijk",
+     "Omdat dat niet mag",
+     "Omdat AI dat afraadt"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Oefen het verhaal, niet de precieze woorden."
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "titel": "Eerlijk en slim solliciteren",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: AI als hulp gebruiken, alles waar houden, zelf controleren, en jezelf blijven.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>AI als hulp</b><small>niet als vervanger</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Alles waar</b><small>geen verzonnen ervaring</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Zelf checken</b><small>voor je verstuurt</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Jezelf blijven</b><small>ook in het gesprek</small></div></div>"
+  },
+  "kern": "AI helpt je sneller en sterker solliciteren. Maar alles wat je verstuurt moet waar zijn en bij je passen, want in het gesprek moet je het waarmaken.",
+  "blokken": [
+   {
+    "kop": "Wel doen",
+    "punten": [
+     "AI gebruiken voor opbouw en woorden",
+     "Per vacature je cv en brief aanpassen",
+     "Alles nalezen voor je verstuurt"
+    ]
+   },
+   {
+    "kop": "Niet doen",
+    "punten": [
+     "Ervaring of diploma's verzinnen",
+     "Honderd keer dezelfde AI-brief versturen",
+     "AI laten antwoorden tijdens een online test of gesprek"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Ik stuur dezelfde AI-brief naar vijftig bedrijven.",
+   "sterk": "Ik solliciteer op vijf vacatures die echt bij me passen. Per vacature pas ik mijn cv en brief aan, met hulp van AI, en ik lees alles zelf na."
+  },
+  "let_op": "Sommige werkgevers vragen of je AI hebt gebruikt. Wees daar eerlijk over: verstandig gebruik is een vaardigheid.",
+  "opdracht": "Maak een lijst van vijf vacatures die echt bij je passen. Kies er één en maak met AI een sollicitatie die je zelf helemaal kunt verdedigen.",
+  "quiz": [
+   {
+    "vraag": "Wat is een slimme manier om AI te gebruiken bij solliciteren?",
+    "opties": [
+     "Voor opbouw en woorden, terwijl de inhoud van jou is",
+     "Om ervaring toe te voegen die je mist",
+     "Om automatisch op honderd vacatures te reageren"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. AI helpt met de vorm; de inhoud komt van jou."
+   },
+   {
+    "vraag": "Een werkgever vraagt of je AI hebt gebruikt. Wat doe je?",
+    "opties": [
+     "Het ontkennen",
+     "Eerlijk vertellen hoe je het gebruikte",
+     "Het onderwerp vermijden"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Verstandig gebruik laat juist zien dat je bij de tijd bent."
+   },
+   {
+    "vraag": "Waarom solliciteer je liever op vijf passende vacatures dan op vijftig?",
+    "opties": [
+     "Dan kun je elke sollicitatie persoonlijk maken",
+     "Omdat meer niet mag",
+     "Omdat AI maar vijf brieven kan maken"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Kwaliteit valt meer op dan aantal."
+   }
+  ]
+ }
+]

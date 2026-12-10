@@ -202,7 +202,7 @@
   const LINKEDIN_INLOG = false; // aanzetten zodra LinkedIn in Supabase is ingesteld
   const DREMPEL = 0.6; // 60% goed bij de eerste poging
 
-  const C = await fetch("cursussen.json?v=3").then(r => r.json());
+  const C = await fetch("cursussen.json?v=4").then(r => r.json());
   const OPEN = C.filter(c => c.status === "open");
   const EERSTE = OPEN[0].id;
   const cursus = id => C.find(c => c.id === id);

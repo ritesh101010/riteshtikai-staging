@@ -1,0 +1,340 @@
+[
+ {
+  "nr": 1,
+  "titel": "Waarom een strategie?",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: losse experimenten worden met een doel, een eigenaar en een plan een strategie.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Losse proeven</b><small>iedereen doet wat</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Een doel</b><small>wat moet beter?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Een eigenaar</b><small>wie trekt het?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Strategie</b><small>keuzes, geen hype</small></div></div>"
+  },
+  "kern": "Zonder plan probeert iedereen iets en blijft er weinig hangen. Een AI-strategie is niet groot of duur: het zijn een paar heldere keuzes.",
+  "blokken": [
+   {
+    "kop": "Een strategie beantwoordt",
+    "punten": [
+     "Welk probleem lossen we op?",
+     "Waar beginnen we, en waar niet?",
+     "Wie is verantwoordelijk?",
+     "Hoe weten we of het werkt?"
+    ]
+   },
+   {
+    "kop": "Signalen dat je er een nodig hebt",
+    "punten": [
+     "Medewerkers gebruiken al eigen AI-tools",
+     "Niemand weet wat wel en niet mag",
+     "Proeven stoppen na een paar weken"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "We moeten iets met AI, laten we een abonnement nemen.",
+   "sterk": "Ons doel: offertes binnen één dag in plaats van drie. We testen AI daarvoor twee maanden, Sanne is eigenaar, en we meten de doorlooptijd."
+  },
+  "let_op": "Begin bij een probleem in je bedrijf, niet bij een tool. De tool kies je pas als je weet wat hij moet oplossen.",
+  "opdracht": "Schrijf in drie zinnen op wat AI over een jaar in jouw bedrijf moet hebben opgeleverd.",
+  "quiz": [
+   {
+    "vraag": "Waar begint een goede AI-strategie?",
+    "opties": [
+     "Bij de nieuwste tool op de markt",
+     "Bij een probleem dat je wilt oplossen",
+     "Bij het budget van volgend jaar"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Het probleem bepaalt welke tool past, niet andersom."
+   },
+   {
+    "vraag": "Je team gebruikt al allerlei AI-tools op eigen houtje. Wat zegt dat?",
+    "opties": [
+     "Dat er geen strategie nodig is",
+     "Dat duidelijke afspraken nodig zijn",
+     "Dat je AI moet verbieden"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Gebruik is er al; nu zijn keuzes en afspraken nodig."
+   },
+   {
+    "vraag": "Wat hoort zeker in een strategie?",
+    "opties": [
+     "Wie verantwoordelijk is",
+     "Een lijst van alle AI-tools",
+     "Een technische uitleg van taalmodellen"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Zonder eigenaar loopt elk plan vast."
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "titel": "Kansen vinden en kiezen",
+  "minuten": 7,
+  "beeld": {
+   "alt": "Schema: kansen verzamelen, scoren op waarde en moeite, en beginnen met hoge waarde en lage moeite.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Verzamel kansen</b><small>vraag het team</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Waarde</b><small>wat levert het op?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Moeite</b><small>wat kost het?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Begin hier</b><small>veel waarde, weinig moeite</small></div></div>"
+  },
+  "kern": "De beste eerste stap levert veel op en kost weinig. Verzamel kansen bij de mensen die het werk doen, en kies er één of twee.",
+  "blokken": [
+   {
+    "kop": "Waar je kansen vindt",
+    "punten": [
+     "Werk dat elke week terugkomt",
+     "Taken waar mensen over klagen",
+     "Plekken waar klanten lang wachten",
+     "Veel schrijf-, zoek- of overtypwerk"
+    ]
+   },
+   {
+    "kop": "Zo kies je",
+    "punten": [
+     "Geef elke kans een cijfer voor waarde",
+     "Geef elke kans een cijfer voor moeite",
+     "Kies hoge waarde met lage moeite",
+     "Bewaar de rest voor later"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "We gaan AI overal tegelijk invoeren.",
+   "sterk": "We kozen twee kansen uit veertien: klantvragen beantwoorden en notulen maken. Beide komen dagelijks voor en zijn makkelijk te testen."
+  },
+  "let_op": "De meest spannende kans is zelden de beste eerste stap. Een snel succes geeft vertrouwen voor de rest.",
+  "opdracht": "Vraag drie collega's naar hun meest saaie terugkerende taak. Zet ze in een lijst en geef elke taak een cijfer voor waarde en moeite.",
+  "quiz": [
+   {
+    "vraag": "Welke kans kies je als eerste?",
+    "opties": [
+     "Veel waarde, weinig moeite",
+     "Veel waarde, veel moeite",
+     "Weinig waarde, weinig moeite"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Zo heb je snel resultaat om op voort te bouwen."
+   },
+   {
+    "vraag": "Wie weet het best waar de kansen zitten?",
+    "opties": [
+     "Een externe leverancier",
+     "De mensen die het werk elke dag doen",
+     "Alleen de directie"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Zij weten waar de tijd echt naartoe gaat."
+   },
+   {
+    "vraag": "Je hebt veertien kansen gevonden. Wat doe je ermee?",
+    "opties": [
+     "Alle veertien tegelijk starten",
+     "Er één of twee kiezen en de rest bewaren",
+     "Wachten tot de tools beter zijn"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Focus maakt het verschil tussen proberen en resultaat."
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "titel": "Kosten, baten en meten",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: meet de huidige situatie, test met AI, vergelijk, en besluit op basis van cijfers.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Nulmeting</b><small>hoe lang duurt het nu?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Proef</b><small>twee tot acht weken</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Vergelijk</b><small>tijd, fouten, kosten</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Besluit</b><small>doorgaan of stoppen</small></div></div>"
+  },
+  "kern": "Zonder meting is elk succes een gevoel. Meet vooraf hoe het nu gaat, test een vaste periode, en besluit op basis van cijfers.",
+  "blokken": [
+   {
+    "kop": "Wat je meet",
+    "punten": [
+     "Tijd per taak",
+     "Aantal fouten of correcties",
+     "Doorlooptijd voor de klant",
+     "Tevredenheid van het team"
+    ]
+   },
+   {
+    "kop": "Wat het kost",
+    "punten": [
+     "Abonnementen per gebruiker",
+     "Tijd om het in te richten",
+     "Tijd om mensen te leren werken ermee",
+     "Controle die blijft nodig"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Het voelt alsof het sneller gaat, dus we breiden uit.",
+   "sterk": "Een offerte kostte gemiddeld 45 minuten. Met AI is dat 20 minuten, bij 30 offertes per maand. Dat is ruim 12 uur per maand, tegen 60 euro aan abonnementen."
+  },
+  "let_op": "Reken ook de tijd mee die controleren kost. Die verdwijnt niet als je met AI werkt.",
+  "opdracht": "Kies één taak, meet een week lang hoeveel tijd hij kost en schrijf op hoe je de proef gaat vergelijken.",
+  "quiz": [
+   {
+    "vraag": "Waarom doe je een nulmeting?",
+    "opties": [
+     "Om later een eerlijke vergelijking te kunnen maken",
+     "Omdat leveranciers erom vragen",
+     "Om het team te controleren"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Zonder startpunt kun je geen verschil laten zien."
+   },
+   {
+    "vraag": "Welke kostenpost wordt vaak vergeten?",
+    "opties": [
+     "De prijs van het abonnement",
+     "De tijd om het resultaat te controleren",
+     "De prijs van een laptop"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Controle blijft nodig en kost tijd."
+   },
+   {
+    "vraag": "De proef levert niets op. Wat is dan een goed besluit?",
+    "opties": [
+     "Stoppen en een andere kans proberen",
+     "Toch doorgaan, het moet werken",
+     "Meer abonnementen kopen"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Stoppen is ook een uitkomst; je hebt iets geleerd."
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "titel": "Je team meenemen",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: uitleggen waarom, mensen laten oefenen, ambassadeurs aanwijzen, en ervaringen delen.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Leg uit waarom</b><small>wat wint het team?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Laat oefenen</b><small>op echt werk</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Ambassadeurs</b><small>collega's helpen collega's</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Deel ervaringen</b><small>wat werkt, wat niet</small></div></div>"
+  },
+  "kern": "AI werkt alleen als mensen het gebruiken. Neem zorgen serieus, laat mensen oefenen met hun eigen werk, en laat collega's elkaar helpen.",
+  "blokken": [
+   {
+    "kop": "Veelgehoorde zorgen",
+    "punten": [
+     "Neemt AI mijn werk over?",
+     "Mag ik dit wel gebruiken?",
+     "Wat als ik een fout maak?"
+    ]
+   },
+   {
+    "kop": "Wat helpt",
+    "punten": [
+     "Eerlijk zijn over wat verandert",
+     "Duidelijke afspraken over wat mag",
+     "Tijd om te oefenen in werktijd",
+     "Successen en fouten openlijk delen"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Vanaf maandag gebruikt iedereen AI. Succes.",
+   "sterk": "We starten met een uur oefenen op eigen werk. Twee collega's zijn aanspreekpunt, en elke maand delen we in tien minuten wat werkte en wat niet."
+  },
+  "let_op": "Ga er niet van uit dat iedereen even enthousiast is. Wie twijfelt, heeft vaak een goede vraag die je beleid beter maakt.",
+  "opdracht": "Schrijf op welke twee collega's ambassadeur kunnen worden, en plan een uur waarin het team met eigen werk oefent.",
+  "quiz": [
+   {
+    "vraag": "Een collega is bang dat AI haar werk overneemt. Wat doe je?",
+    "opties": [
+     "Het negeren, dat gaat vanzelf over",
+     "Eerlijk bespreken wat verandert en wat niet",
+     "Zeggen dat het verplicht is"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Eerlijkheid bouwt vertrouwen, ontkenning niet."
+   },
+   {
+    "vraag": "Wat werkt het best om te leren?",
+    "opties": [
+     "Een lange presentatie over AI",
+     "Oefenen met het eigen werk",
+     "Een handleiding mailen"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Mensen leren het snelst met taken die ze kennen."
+   },
+   {
+    "vraag": "Wat doet een ambassadeur?",
+    "opties": [
+     "Collega's helpen en ervaringen ophalen",
+     "Controleren wie AI gebruikt",
+     "Alle AI-taken zelf uitvoeren"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Een collega die helpt, is laagdrempeliger dan een handleiding."
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "titel": "Afspraken en een routekaart",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: spelregels vastleggen, een routekaart voor een jaar maken, elk kwartaal bijsturen.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Spelregels</b><small>wat mag wel, wat niet</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Routekaart</b><small>stappen voor een jaar</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Kwartaalcheck</b><small>meten en bijsturen</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Blijvend resultaat</b><small>geen losse proef meer</small></div></div>"
+  },
+  "kern": "Leg in een paar regels vast wat mag, en maak een eenvoudige routekaart voor het komende jaar. Kijk elk kwartaal of je op koers ligt.",
+  "blokken": [
+   {
+    "kop": "In de spelregels",
+    "punten": [
+     "Welke tools zijn toegestaan",
+     "Welke gegevens er nooit in mogen",
+     "Dat een mens het resultaat controleert",
+     "Bij wie je terechtkunt met vragen"
+    ]
+   },
+   {
+    "kop": "In de routekaart",
+    "punten": [
+     "Kwartaal 1: één proef met meting",
+     "Kwartaal 2: uitbreiden wat werkt",
+     "Kwartaal 3 en 4: volgende kansen",
+     "Elk kwartaal: evalueren en bijsturen"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "We kijken wel hoe het loopt.",
+   "sterk": "Onze spelregels passen op één A4. De routekaart heeft vier kwartalen met elk één doel. Elk kwartaal bespreken we in een uur de cijfers."
+  },
+  "let_op": "Houd de spelregels kort. Een document van twintig pagina's leest niemand, één pagina wel.",
+  "opdracht": "Schrijf vijf spelregels voor AI in je bedrijf en zet voor elk kwartaal van het komende jaar één doel op papier.",
+  "quiz": [
+   {
+    "vraag": "Hoe lang moeten de spelregels zijn?",
+    "opties": [
+     "Kort genoeg dat iedereen ze leest",
+     "Zo uitgebreid mogelijk",
+     "Dat maakt niet uit"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Regels die niemand leest, werken niet."
+   },
+   {
+    "vraag": "Welke regel hoort er zeker in?",
+    "opties": [
+     "Welke gegevens er nooit in AI mogen",
+     "Welke kleur de presentaties hebben",
+     "Hoe vaak je mag pauzeren"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Gegevensbescherming is de basis."
+   },
+   {
+    "vraag": "Waarom kijk je elk kwartaal terug?",
+    "opties": [
+     "Om bij te sturen op basis van resultaten",
+     "Omdat het moet van de wet",
+     "Om nieuwe tools te kopen"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Een routekaart is een plan, geen belofte; je stuurt bij."
+   }
+  ]
+ }
+]

@@ -94,7 +94,7 @@
 <script>
 (async function () {
   const A = window.Academy, sb = A.sb, esc = A.esc, app = document.getElementById("app");
-  const CURSUSSEN = (await fetch("/academy/cursussen.json?v=3").then(r => r.json())).filter(c => c.status === "open" && c.modules);
+  const CURSUSSEN = (await fetch("/academy/cursussen.json?v=4").then(r => r.json())).filter(c => c.status === "open" && c.modules);
   let CURSUS = CURSUSSEN[0].id;
   let M = [], D = null, S = null, Sfout = "", periode = 7, zoek = "";
   const laadModules = async () => { M = await fetch("/academy/" + CURSUSSEN.find(c => c.id === CURSUS).modules + "?v=3").then(r => r.json()); };

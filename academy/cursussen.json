@@ -19,5 +19,26 @@
     "kort": "Vijf korte modules om een assistent te maken die jouw werk al kent.",
     "status": "open",
     "modules": "modules-assistent.json"
+  },
+  {
+    "id": "ai-strategie",
+    "titel": "Een AI-strategie voor je bedrijf",
+    "kort": "Vijf korte modules om van losse proeven naar een plan te gaan, met je team erbij.",
+    "status": "open",
+    "modules": "modules-strategie.json"
+  },
+  {
+    "id": "ai-in-het-onderwijs",
+    "titel": "AI in het onderwijs",
+    "kort": "Vijf korte modules voor docenten: lessen voorbereiden, toetsen en goede afspraken.",
+    "status": "open",
+    "modules": "modules-onderwijs.json"
+  },
+  {
+    "id": "ai-en-je-carriere",
+    "titel": "AI en je carrière",
+    "kort": "Vijf korte modules om met AI je cv, brief, LinkedIn en gesprek sterker te maken.",
+    "status": "open",
+    "modules": "modules-carriere.json"
   }
 ]
