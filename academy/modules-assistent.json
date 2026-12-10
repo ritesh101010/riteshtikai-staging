@@ -1,0 +1,336 @@
+[
+ {
+  "nr": 1,
+  "titel": "Wat is een eigen assistent?",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: vaste instructies plus eigen kennis maken van een gewone chat jouw eigen assistent.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Gewone chat</b><small>elke keer opnieuw uitleggen</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Vaste instructie</b><small>wie hij is, wat hij doet</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Eigen kennis</b><small>jouw documenten</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Jouw assistent</b><small>kent je werk al</small></div></div>"
+  },
+  "kern": "Een eigen assistent is een chat die jouw uitleg al kent. Je schrijft één keer op wat hij moet doen en geeft hem je documenten.",
+  "blokken": [
+   {
+    "kop": "Waar je hem maakt",
+    "punten": [
+     "ChatGPT: een eigen GPT",
+     "Claude: een Project",
+     "Gemini: een Gem",
+     "De opzet is overal hetzelfde"
+    ]
+   },
+   {
+    "kop": "Wanneer het loont",
+    "punten": [
+     "Je legt steeds hetzelfde uit",
+     "Je gebruikt vaste documenten",
+     "Meer mensen doen dezelfde taak"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Elke maandag opnieuw typen wie je bent, hoe je schrijft en wat je wilt.",
+   "sterk": "Eén assistent 'Offertes' die je huisstijl, je tarieven en je standaardopbouw al kent. Jij geeft alleen de klant en de klus."
+  },
+  "let_op": "Voor een eigen assistent heb je bij de meeste aanbieders een betaald abonnement nodig. Kijk eerst wat jouw abonnement kan.",
+  "opdracht": "Schrijf op welke uitleg je AI het vaakst geeft. Dat is de basis voor je eerste assistent.",
+  "quiz": [
+   {
+    "vraag": "Wat is het verschil met een gewone chat?",
+    "opties": [
+     "Een assistent is een ander, slimmer model",
+     "Hij kent je vaste instructies en documenten al",
+     "Hij maakt geen fouten"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Het model is hetzelfde, de voorkennis is anders."
+   },
+   {
+    "vraag": "Wanneer loont een eigen assistent het meest?",
+    "opties": [
+     "Bij een vraag die je één keer stelt",
+     "Bij een taak die elke week terugkomt",
+     "Bij een heel moeilijke vraag"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Herhaling is waar je de tijd terugwint."
+   },
+   {
+    "vraag": "Wat blijft hetzelfde, welke aanbieder je ook kiest?",
+    "opties": [
+     "De prijs",
+     "De naam van de functie",
+     "De opzet: instructie plus kennis"
+    ],
+    "goed": 2,
+    "uitleg": "Ja. Wie het principe snapt, kan het overal bouwen."
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "titel": "Eén taak, één instructie",
+  "minuten": 7,
+  "beeld": {
+   "alt": "Schema: kies één taak, beschrijf de rol, de werkwijze en de grenzen, en je hebt een instructie.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Eén taak</b><small>niet alles tegelijk</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Rol</b><small>wie is hij?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Werkwijze</b><small>stap voor stap</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Grenzen</b><small>wat doet hij niet?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Instructie</b><small>klaar om te testen</small></div></div>"
+  },
+  "kern": "Een assistent die alles moet kunnen, doet niets goed. Kies één taak en schrijf op hoe jij die zelf aanpakt.",
+  "blokken": [
+   {
+    "kop": "Wat in de instructie staat",
+    "punten": [
+     "Voor wie hij werkt en waarvoor",
+     "De stappen die hij volgt",
+     "De toon en de vaste opbouw",
+     "Wat hij moet vragen als iets ontbreekt"
+    ]
+   },
+   {
+    "kop": "Stel grenzen",
+    "punten": [
+     "Wat hij niet doet",
+     "Wanneer hij moet doorverwijzen",
+     "Dat hij zegt als hij iets niet weet"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Je bent mijn assistent en helpt me met alles voor mijn bedrijf.",
+   "sterk": "Je helpt mij met offertes voor mijn hoveniersbedrijf. Vraag eerst naar klant, klus en oppervlakte. Schrijf dan een offerte in drie delen: wat we doen, planning, prijs. Kort en vriendelijk. Noem nooit zelf een prijs: vraag die aan mij."
+  },
+  "let_op": "Schrijf de instructie zoals je een nieuwe collega zou inwerken. Wat je een mens zou uitleggen, heeft AI ook nodig.",
+  "opdracht": "Kies één taak en schrijf de instructie in vier delen: voor wie, de stappen, de toon en de grenzen.",
+  "quiz": [
+   {
+    "vraag": "Je eerste assistent. Welke opzet werkt het best?",
+    "opties": [
+     "Eén assistent voor alle taken in je bedrijf",
+     "Eén assistent voor één duidelijke taak",
+     "Vijf assistenten tegelijk bouwen"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Begin smal. Uitbreiden kan altijd nog."
+   },
+   {
+    "vraag": "Waarom zet je erin wat hij moet vragen als iets ontbreekt?",
+    "opties": [
+     "Anders verzint hij de ontbrekende gegevens",
+     "Dan duurt het gesprek langer",
+     "Dat is verplicht"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Zonder die regel vult AI de gaten zelf in."
+   },
+   {
+    "vraag": "Welke regel is een grens?",
+    "opties": [
+     "Schrijf in een vriendelijke toon",
+     "Noem nooit zelf een prijs",
+     "Begin met een korte samenvatting"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Een grens zegt wat hij juist niet mag doen."
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "titel": "Geef hem kennis",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: kies je documenten, haal gevoelige gegevens eruit, voeg ze toe, en de assistent antwoordt uit jouw bronnen.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Kies documenten</b><small>wat gebruik je zelf?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Maak ze schoon</b><small>geen klantgegevens</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Voeg toe</b><small>als kennis</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Antwoord uit jouw bron</b><small>niet uit het hoofd</small></div></div>"
+  },
+  "kern": "Met je eigen documenten antwoordt de assistent uit jouw werkelijkheid. Kies weinig, maar goed, en haal gevoelige gegevens eruit.",
+  "blokken": [
+   {
+    "kop": "Goede kennis",
+    "punten": [
+     "Je tarieven en voorwaarden",
+     "Veelgestelde vragen met jouw antwoord",
+     "Voorbeelden van goede teksten",
+     "Je huisstijl of schrijfwijzer"
+    ]
+   },
+   {
+    "kop": "Blijf hier vanaf",
+    "punten": [
+     "Klantgegevens en wachtwoorden",
+     "Medische of financiële gegevens van anderen",
+     "Verouderde documenten"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "De hele bedrijfsmap uploaden, inclusief oude versies en klantdossiers.",
+   "sterk": "Drie bestanden: de actuele prijslijst, de tien meest gestelde vragen met antwoord, en twee offertes waar de namen uit zijn gehaald."
+  },
+  "let_op": "Twee documenten die elkaar tegenspreken geven een onbetrouwbaar antwoord. Gooi de oude versie weg voordat je uploadt.",
+  "opdracht": "Verzamel maximaal vijf documenten voor je assistent. Haal namen en gegevens van klanten eruit en voeg ze toe.",
+  "quiz": [
+   {
+    "vraag": "Welke set documenten werkt het best?",
+    "opties": [
+     "Alles wat je kunt vinden",
+     "Een kleine, actuele en schone selectie",
+     "Alleen de oudste, die zijn compleet"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Minder en beter geeft betrouwbaardere antwoorden."
+   },
+   {
+    "vraag": "Wat doe je met een offerte die je als voorbeeld wilt gebruiken?",
+    "opties": [
+     "Je haalt de naam en gegevens van de klant eruit",
+     "Je uploadt hem zoals hij is",
+     "Je gebruikt hem niet"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Het voorbeeld blijft bruikbaar, de klant blijft buiten beeld."
+   },
+   {
+    "vraag": "De prijslijst verandert. Wat betekent dat voor je assistent?",
+    "opties": [
+     "Niets, hij leert het vanzelf",
+     "Je vervangt het document",
+     "Je bouwt een nieuwe assistent"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Hij weet alleen wat jij hem geeft."
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "titel": "Test en scherp aan",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: echte vragen stellen, kijken waar het misgaat, de instructie aanpassen en opnieuw testen.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Stel echte vragen</b><small>uit je werk van deze week</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Zoek de fout</b><small>waar gaat het mis?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Pas de instructie aan</b><small>één regel erbij</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Test opnieuw</b><small>tot je hem vertrouwt</small></div></div>"
+  },
+  "kern": "Een assistent is pas klaar als je hem getest hebt met echte vragen, ook de lastige. Elke fout wordt een regel in je instructie.",
+  "blokken": [
+   {
+    "kop": "Zo test je",
+    "punten": [
+     "Vijf vragen uit je echte werk",
+     "Eén vraag die buiten zijn taak valt",
+     "Eén vraag waar gegevens ontbreken",
+     "Eén vraag die hij niet kan weten"
+    ]
+   },
+   {
+    "kop": "Zo scherp je aan",
+    "punten": [
+     "Voeg een regel toe aan de instructie",
+     "Geef een voorbeeld van het goede antwoord",
+     "Test daarna dezelfde vraag opnieuw"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Eén keer 'hallo' typen en zien dat hij antwoordt.",
+   "sterk": "Vraag om een offerte zonder de oppervlakte te noemen. Vraagt hij ernaar, dan werkt de regel. Verzint hij een getal, dan scherp je de instructie aan."
+  },
+  "let_op": "Test ook wat hij niet moet doen. Een assistent die overal ja op zegt, is niet af.",
+  "opdracht": "Schrijf acht testvragen op, waarvan twee lastige. Stel ze, noteer wat misgaat en pas je instructie aan.",
+  "quiz": [
+   {
+    "vraag": "Wat is de beste test?",
+    "opties": [
+     "Kijken of hij snel antwoordt",
+     "Echte vragen uit je werk, ook lastige",
+     "Vragen of hij zichzelf goed vindt"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Alleen echte vragen laten zien of hij bruikbaar is."
+   },
+   {
+    "vraag": "Hij verzint een levertijd die nergens staat. Wat pas je aan?",
+    "opties": [
+     "De instructie: zeg het als je iets niet weet",
+     "Niets, dat gebeurt nu eenmaal",
+     "Je stelt de vraag nog een keer"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Een duidelijke regel voorkomt dat hij gaat raden."
+   },
+   {
+    "vraag": "Waarom test je ook een vraag buiten zijn taak?",
+    "opties": [
+     "Om te zien of hij zijn grenzen kent",
+     "Om hem meer te leren",
+     "Dat hoeft niet"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Hij moet weten wanneer hij nee zegt of doorverwijst."
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "titel": "Delen en bijhouden",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: bepaal wie hem gebruikt, spreek af wat erin mag, plan een vast moment om bij te werken, en hij blijft betrouwbaar.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Wie gebruikt hem?</b><small>alleen jij of het team</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Afspraken</b><small>wat mag erin?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Vast moment</b><small>elk kwartaal nalopen</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Blijft betrouwbaar</b><small>ook over een jaar</small></div></div>"
+  },
+  "kern": "Een assistent is geen eenmalig project. Spreek af wie hem gebruikt en wat erin mag, en loop hem op een vast moment na.",
+  "blokken": [
+   {
+    "kop": "Als je hem deelt",
+    "punten": [
+     "Kies wie hem mag gebruiken",
+     "Leg uit waarvoor hij is en waarvoor niet",
+     "Spreek af dat een mens het resultaat checkt"
+    ]
+   },
+   {
+    "kop": "Onderhoud",
+    "punten": [
+     "Vervang verouderde documenten",
+     "Voeg nieuwe veelgestelde vragen toe",
+     "Noteer wat fout ging en waarom"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "De assistent bouwen, de link rondsturen en er nooit meer naar kijken.",
+   "sterk": "Het team krijgt de assistent met drie regels: waarvoor hij is, geen klantgegevens erin, en altijd nalezen voor verzending. Elk kwartaal loopt één collega de documenten na."
+  },
+  "let_op": "Zet een assistent niet openbaar als er interne informatie in zit. Wat je uploadt, kan via slimme vragen naar buiten komen.",
+  "opdracht": "Schrijf drie gebruiksregels voor je assistent en zet een terugkerende afspraak in je agenda om hem na te lopen.",
+  "quiz": [
+   {
+    "vraag": "Je deelt je assistent met het team. Wat spreek je af?",
+    "opties": [
+     "Dat een mens het resultaat altijd checkt",
+     "Dat niemand hem mag aanpassen of gebruiken",
+     "Niets, hij wijst zichzelf"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. De assistent maakt het concept, een mens blijft verantwoordelijk."
+   },
+   {
+    "vraag": "Wanneer is een assistent verouderd?",
+    "opties": [
+     "Als er een nieuwe versie van het model is",
+     "Als zijn documenten niet meer kloppen",
+     "Na precies één jaar"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Hij is zo actueel als wat jij hem hebt gegeven."
+   },
+   {
+    "vraag": "Je wilt hem openbaar delen. Waar let je op?",
+    "opties": [
+     "Dat de naam leuk klinkt",
+     "Dat er geen interne informatie in zit",
+     "Dat hij zo veel mogelijk documenten heeft"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Ga ervan uit dat alles wat erin zit gevonden kan worden."
+   }
+  ]
+ }
+]

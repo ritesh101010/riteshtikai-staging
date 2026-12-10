@@ -71,7 +71,7 @@
   .lijst.geel li i::after{background:var(--yellow)}
   .lijst li b{text-align:right}
   .staven.dag{gap:4px}.staven.dag i:last-child{background:linear-gradient(180deg,#ffe9a8,rgba(217,164,65,.35))}
-  .tussenkop{margin:34px 0 14px;display:flex;align-items:baseline;gap:12px}.tussenkop h2{font-size:22px;font-weight:800}
+  .tussenkop{margin:34px 0 14px;display:flex;align-items:center;flex-wrap:wrap;gap:12px}.cursuskeuze{width:auto;max-width:100%;min-height:44px;padding:8px 14px;margin:0}.tussenkop h2{font-size:22px;font-weight:800}
   .leeg{color:var(--muted);font-size:13px;padding:14px 12px}
   @media (max-width:900px){.kpis,.cijfers{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.trechter li{grid-template-columns:120px 1fr 34px}.grid3 .trechter li{grid-template-columns:120px 1fr 34px}.zoek{width:100%}}
 </style>
@@ -94,9 +94,11 @@
 <script>
 (async function () {
   const A = window.Academy, sb = A.sb, esc = A.esc, app = document.getElementById("app");
-  const CURSUS = "ai-slim-gebruiken"; // admin toont nu de eerste cursus
+  const CURSUSSEN = (await fetch("/academy/cursussen.json?v=3").then(r => r.json())).filter(c => c.status === "open" && c.modules);
+  let CURSUS = CURSUSSEN[0].id;
   let M = [], D = null, S = null, Sfout = "", periode = 7, zoek = "";
-  M = await fetch("/academy/modules.json?v=3").then(r => r.json());
+  const laadModules = async () => { M = await fetch("/academy/" + CURSUSSEN.find(c => c.id === CURSUS).modules + "?v=3").then(r => r.json()); };
+  await laadModules();
 
   const uit = document.getElementById("uit");
   uit.addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); });
@@ -237,10 +239,10 @@
       <div class="grid3">
         <div class="paneel"><h2>Waar komen ze vandaan</h2>${balken(s.herkomst, BRON)}</div>
         <div class="paneel"><h2>Kliks op knoppen</h2>${balken(s.kliks, KNOP, true)}</div>
-        <div class="paneel"><h2>Academy: waar haken mensen af?</h2><ul class="trechter">${trechter}</ul>
+        <div class="paneel"><h2>Academy: waar haken mensen af?</h2><p class="muted" style="font-size:12px;margin:-4px 0 8px">${esc(CURSUSSEN.find(c => c.id === CURSUS).titel)}</p><ul class="trechter">${trechter}</ul>
           <p class="hint">${grootsteVal > 0 ? `✦ Grootste uitval bij module ${valIdx + 1}: ${grootsteVal} ${grootsteVal === 1 ? "persoon" : "mensen"}.` : "✦ Nog te weinig gegevens."}</p></div>
       </div>
-      <div class="tussenkop"><p class="kick">✦ Tik-AI Academy</p></div>
+      <div class="tussenkop"><p class="kick">✦ Tik-AI Academy</p>${CURSUSSEN.length > 1 ? `<label class="sr" for="cursuskeuze">Cursus</label><select class="invoer cursuskeuze" id="cursuskeuze">${CURSUSSEN.map(c => `<option value="${esc(c.id)}"${c.id === CURSUS ? " selected" : ""}>${esc(c.titel)}</option>`).join("")}</select>` : ""}</div>
       <div class="kpis">
         <div class="kpi"><span>Nieuwe leden</span><b>${nieuw}</b>${verschil(nieuw, nieuwVorig)}</div>
         <div class="kpi"><span>Gestart met module 1</span><b>${start}</b><em>ook zonder account</em></div>
@@ -262,6 +264,8 @@
         <tbody>${tabel}</tbody></table>${rijen.length ? "" : '<p class="leeg">Geen leden gevonden.</p>'}</div>
       </div>`;
 
+    const ck = document.getElementById("cursuskeuze");
+    if (ck) ck.addEventListener("change", async () => { CURSUS = ck.value; ck.disabled = true; await laadModules(); await laad(); render(); document.getElementById("cursuskeuze")?.focus(); });
     app.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", async () => { periode = Number(b.dataset.p); await laadSite(); render(); }));
     const z = document.getElementById("zoek");
     z.addEventListener("input", () => { zoek = z.value; const pos = z.selectionStart; render(); const n = document.getElementById("zoek"); n.focus(); n.setSelectionRange(pos, pos); });

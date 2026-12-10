@@ -1,0 +1,335 @@
+[
+ {
+  "nr": 1,
+  "titel": "De vier bouwstenen",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: rol, context, taak en vorm vormen samen een goede prompt.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Rol</b><small>wie is de AI?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Context</b><small>wat speelt er?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Taak</b><small>wat moet er komen?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Vorm</b><small>hoe ziet het eruit?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Goede prompt</b><small>bruikbaar antwoord</small></div></div>"
+  },
+  "kern": "Een vaag verzoek geeft een vaag antwoord. Met vier bouwstenen weet AI wat je bedoelt: rol, context, taak en vorm.",
+  "blokken": [
+   {
+    "kop": "De vier bouwstenen",
+    "punten": [
+     "Rol: wie moet de AI zijn?",
+     "Context: voor wie en waarom?",
+     "Taak: wat wil je precies?",
+     "Vorm: lengte, toon en opbouw"
+    ]
+   },
+   {
+    "kop": "Veelgemaakte fouten",
+    "punten": [
+     "Alleen een onderwerp noemen",
+     "Geen doelgroep geven",
+     "Niet zeggen hoe lang het mag zijn"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Schrijf iets over onze nieuwe dienst.",
+   "sterk": "Je bent tekstschrijver voor een fysiopraktijk. Schrijf voor bestaande klanten een bericht over onze nieuwe avondspreekuren. Maximaal 80 woorden, warm en duidelijk, met één zin over hoe je een afspraak maakt."
+  },
+  "let_op": "Je hoeft niet altijd alle vier te gebruiken. Mis je iets in het antwoord, kijk dan welke bouwsteen ontbrak.",
+  "opdracht": "Pak een vraag die je deze week aan AI stelde. Herschrijf hem met alle vier de bouwstenen en vergelijk de twee antwoorden.",
+  "quiz": [
+   {
+    "vraag": "Je krijgt een algemeen, nietszeggend antwoord. Wat ontbrak het vaakst?",
+    "opties": [
+     "Context: voor wie en waarom",
+     "Een beleefde aanhef",
+     "Een langere vraag"
+    ],
+    "goed": 0,
+    "uitleg": "Klopt. Zonder context kan AI alleen een gemiddeld antwoord geven."
+   },
+   {
+    "vraag": "Welke zin hoort bij de bouwsteen vorm?",
+    "opties": [
+     "Je bent een ervaren recruiter.",
+     "Maximaal vijf punten, in gewone taal.",
+     "We zoeken een nieuwe collega voor de planning."
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Vorm gaat over lengte, toon en opbouw."
+   },
+   {
+    "vraag": "Waarom geef je AI een rol?",
+    "opties": [
+     "Dan werkt het sneller",
+     "Dan kiest het de juiste kennis en toon",
+     "Dan maakt het geen fouten meer"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. Een rol stuurt de invalshoek. Fouten kunnen nog steeds, dus blijf checken."
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "titel": "Context en voorbeelden",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: jouw situatie plus een voorbeeld plus de doelgroep geeft een antwoord in jouw stijl.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Jouw situatie</b><small>bedrijf, doel</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Een voorbeeld</b><small>zo klinkt het bij ons</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>De lezer</b><small>voor wie is het?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Jouw stijl</b><small>geen standaardtekst</small></div></div>"
+  },
+  "kern": "AI kent jouw bedrijf niet. Vertel wat er speelt en laat een voorbeeld zien. Dan klinkt het antwoord als jij.",
+  "blokken": [
+   {
+    "kop": "Dit helpt altijd",
+    "punten": [
+     "Wie je bent en wat je doet",
+     "Voor wie het bedoeld is",
+     "Een tekst die je zelf goed vindt",
+     "Wat je juist niet wilt"
+    ]
+   },
+   {
+    "kop": "Zo geef je een voorbeeld",
+    "punten": [
+     "Plak een eerdere mail of post",
+     "Zeg wat je er goed aan vindt",
+     "Vraag om dezelfde stijl, niet dezelfde inhoud"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Schrijf een LinkedIn-post over ons jubileum.",
+   "sterk": "Hieronder staat een post van ons die goed werkte. Schrijf in dezelfde stijl een post over ons 10-jarig jubileum. Wij zijn een administratiekantoor voor zzp'ers. Geen uitroeptekens, geen hashtags. [plak hier je voorbeeld]"
+  },
+  "let_op": "Eén goed voorbeeld werkt beter dan tien regels uitleg over je schrijfstijl.",
+  "opdracht": "Zoek een tekst van jezelf waar je tevreden over bent. Geef hem als voorbeeld en laat AI een nieuwe tekst in dezelfde stijl maken.",
+  "quiz": [
+   {
+    "vraag": "De tekst van AI klinkt niet als jouw bedrijf. Wat doe je eerst?",
+    "opties": [
+     "Je vraagt om het creatiever te maken",
+     "Je geeft een eigen tekst als voorbeeld",
+     "Je begint een nieuwe chat met dezelfde vraag"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Een voorbeeld laat de stijl zien die je bedoelt."
+   },
+   {
+    "vraag": "Wat zet je liever niet in je context?",
+    "opties": [
+     "Voor welke doelgroep je schrijft",
+     "Wat je bedrijf doet",
+     "Namen en gegevens van klanten"
+    ],
+    "goed": 2,
+    "uitleg": "Goed. Persoonsgegevens horen niet in een prompt. Gebruik een verzonnen naam."
+   },
+   {
+    "vraag": "Waarom zeg je ook wat je niet wilt?",
+    "opties": [
+     "Dat voorkomt de standaardzinnen die je steeds weghaalt",
+     "Dan wordt het antwoord korter",
+     "Dat is beleefder"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Grenzen besparen je een ronde verbeteren."
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "titel": "Stuur de vorm",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: lengte, toon en opbouw bepalen samen of je het antwoord direct kunt gebruiken.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Lengte</b><small>woorden of punten</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Toon</b><small>zakelijk, warm, kort</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Opbouw</b><small>lijst, tabel, mail</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Direct bruikbaar</b><small>niet meer knippen</small></div></div>"
+  },
+  "kern": "Zeg hoe het antwoord eruit moet zien. Dan hoef je het niet meer om te bouwen.",
+  "blokken": [
+   {
+    "kop": "Wat je kunt sturen",
+    "punten": [
+     "Lengte: aantal woorden of punten",
+     "Toon: zakelijk, vriendelijk, direct",
+     "Opbouw: lijst, tabel, stappen",
+     "Taalniveau: voor een leek of een vakgenoot"
+    ]
+   },
+   {
+    "kop": "Handige vormen",
+    "punten": [
+     "Tabel om opties te vergelijken",
+     "Stappenplan voor een werkwijze",
+     "Drie varianten om uit te kiezen"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Vergelijk deze twee softwarepakketten.",
+   "sterk": "Vergelijk deze twee boekhoudpakketten voor een zzp'er. Zet het in een tabel met de rijen prijs, gemak, koppelingen en support. Sluit af met één zin advies."
+  },
+  "let_op": "Vraag om drie varianten als je nog niet weet wat je zoekt. Kiezen gaat sneller dan beschrijven.",
+  "opdracht": "Neem een antwoord dat je moest ombouwen. Stel de vraag opnieuw en zeg er nu bij welke lengte, toon en opbouw je wilt.",
+  "quiz": [
+   {
+    "vraag": "Je wilt drie leveranciers naast elkaar zien. Welke vorm vraag je?",
+    "opties": [
+     "Een lopend verhaal",
+     "Een tabel met vaste rijen",
+     "Een gedicht"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Een tabel maakt vergelijken makkelijk."
+   },
+   {
+    "vraag": "Het antwoord is veel te lang. Wat is de beste aanvulling?",
+    "opties": [
+     "Maak het korter",
+     "Maximaal 100 woorden, in drie punten",
+     "Doe beter je best"
+    ],
+    "goed": 1,
+    "uitleg": "Goed. Een getal is duidelijker dan korter."
+   },
+   {
+    "vraag": "Wanneer vraag je om meerdere varianten?",
+    "opties": [
+     "Als je de toon nog zoekt",
+     "Als je een feit wilt controleren",
+     "Als je haast hebt"
+    ],
+    "goed": 0,
+    "uitleg": "Ja. Varianten helpen je kiezen wanneer je het nog niet precies weet."
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "titel": "Verbeter in rondes",
+  "minuten": 6,
+  "beeld": {
+   "alt": "Schema: eerste antwoord, gerichte feedback, nieuwe versie, en herhalen tot het goed is.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Eerste versie</b><small>zelden meteen goed</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Gerichte feedback</b><small>wat moet anders?</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Nieuwe versie</b><small>in dezelfde chat</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Het zit goed</b><small>na twee of drie rondes</small></div></div>"
+  },
+  "kern": "De eerste versie is een begin. Met gerichte feedback in dezelfde chat kom je in twee of drie rondes waar je wilt zijn.",
+  "blokken": [
+   {
+    "kop": "Zo geef je feedback",
+    "punten": [
+     "Zeg wat goed is en moet blijven",
+     "Noem precies wat anders moet",
+     "Verander één ding per ronde"
+    ]
+   },
+   {
+    "kop": "Laat AI meedenken",
+    "punten": [
+     "Vraag: wat moet je nog van mij weten?",
+     "Vraag: wat zou een kritische lezer zeggen?",
+     "Vraag om de zwakste zin te verbeteren"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Dit is niet goed, probeer opnieuw.",
+   "sterk": "De opbouw is goed, houd die. De eerste alinea is te formeel: schrijf hem zoals je het tegen een vaste klant zou zeggen. Laat de rest staan."
+  },
+  "let_op": "Loopt een chat vast na veel rondes? Begin een nieuwe en neem je beste versie mee als startpunt.",
+  "opdracht": "Laat AI een tekst maken en verbeter hem in drie rondes. Geef per ronde één gerichte aanwijzing.",
+  "quiz": [
+   {
+    "vraag": "Welke feedback werkt het best?",
+    "opties": [
+     "Maak het beter",
+     "De toon is te stijf, schrijf het zoals je praat",
+     "Ik vind het niks"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Zeg wat er mis is en hoe het wel moet."
+   },
+   {
+    "vraag": "Je weet niet welke informatie AI nog nodig heeft. Wat doe je?",
+    "opties": [
+     "Je vraagt AI welke vragen het voor je heeft",
+     "Je plakt alles wat je hebt",
+     "Je stopt en doet het zelf"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Laat AI de gaten in je vraag aanwijzen."
+   },
+   {
+    "vraag": "Waarom blijf je in dezelfde chat verbeteren?",
+    "opties": [
+     "Dat is goedkoper",
+     "AI onthoudt daar wat al besproken is",
+     "Nieuwe chats geven altijd fouten"
+    ],
+    "goed": 1,
+    "uitleg": "Ja. De eerdere berichten zijn de context voor de volgende versie."
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "titel": "Controleren en hergebruiken",
+  "minuten": 5,
+  "beeld": {
+   "alt": "Schema: antwoord controleren, de prompt bewaren, en de volgende keer hergebruiken.",
+   "html": "<div class=\"sch\"><div class=\"sch-k\"><b>Controleer</b><small>feiten en cijfers</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Bewaar</b><small>de prompt die werkte</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k\"><b>Vul in</b><small>nieuwe situatie</small></div><span class=\"sch-pijl\" aria-hidden=\"true\"><b>→</b></span><div class=\"sch-k sch-uit\"><b>Hergebruik</b><small>elke week sneller</small></div></div>"
+  },
+  "kern": "AI kan overtuigend iets fouts zeggen. Controleer wat ertoe doet, en bewaar de prompts die werken.",
+  "blokken": [
+   {
+    "kop": "Altijd nakijken",
+    "punten": [
+     "Cijfers, data en bedragen",
+     "Namen, bronnen en citaten",
+     "Alles wat juridisch of medisch is"
+    ]
+   },
+   {
+    "kop": "Bouw je eigen verzameling",
+    "punten": [
+     "Bewaar prompts die goed werkten",
+     "Zet invulplekken tussen haken",
+     "Geef ze een duidelijke naam"
+    ]
+   }
+  ],
+  "voorbeeld": {
+   "zwak": "Wat zijn de regels voor de kleineondernemersregeling?",
+   "sterk": "Leg de kleineondernemersregeling uit voor een startende zzp'er. Geef per punt aan hoe zeker je bent, en noem waar ik het bij de Belastingdienst kan nalezen."
+  },
+  "let_op": "Een bron die AI noemt bestaat niet altijd. Open hem zelf voordat je erop vertrouwt.",
+  "opdracht": "Maak een document met je drie beste prompts. Zet de delen die per keer wisselen tussen haken, zodat je ze zo kunt invullen.",
+  "quiz": [
+   {
+    "vraag": "AI noemt een percentage met een bron. Wat doe je?",
+    "opties": [
+     "Je neemt het over, er staat een bron bij",
+     "Je opent de bron en kijkt of het klopt",
+     "Je vraagt AI of het zeker weten klopt"
+    ],
+    "goed": 1,
+    "uitleg": "Klopt. Alleen zelf kijken geeft zekerheid."
+   },
+   {
+    "vraag": "Wat maakt een bewaarde prompt herbruikbaar?",
+    "opties": [
+     "Invulplekken voor wat per keer verschilt",
+     "Zo veel mogelijk details van één klant",
+     "Een zo kort mogelijke tekst"
+    ],
+    "goed": 0,
+    "uitleg": "Goed. Met invulplekken past hij op elke nieuwe situatie."
+   },
+   {
+    "vraag": "Bij welk antwoord is controleren het belangrijkst?",
+    "opties": [
+     "Een idee voor een teamuitje",
+     "Een opzet voor een nieuwsbrief",
+     "De opzegtermijn in een contract"
+    ],
+    "goed": 2,
+    "uitleg": "Ja. Waar een fout geld of gedoe kost, check je het zelf."
+   }
+  ]
+ }
+]

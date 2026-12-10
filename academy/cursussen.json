@@ -7,9 +7,17 @@
     "modules": "modules.json"
   },
   {
-    "id": "nieuwe-cursus",
-    "titel": "Nieuwe cursus",
-    "kort": "Komt eraan.",
-    "status": "binnenkort"
+    "id": "prompten-als-een-pro",
+    "titel": "Prompten als een pro",
+    "kort": "Vijf korte modules over betere vragen aan AI. Van vaag verzoek naar bruikbaar antwoord.",
+    "status": "open",
+    "modules": "modules-prompten.json"
+  },
+  {
+    "id": "eigen-ai-assistent",
+    "titel": "Je eigen AI-assistent bouwen",
+    "kort": "Vijf korte modules om een assistent te maken die jouw werk al kent.",
+    "status": "open",
+    "modules": "modules-assistent.json"
   }
 ]
