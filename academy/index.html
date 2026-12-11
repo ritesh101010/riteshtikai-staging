@@ -319,7 +319,7 @@
       if (c.status !== "open") return `<div class="kaart d-cursus dicht"><span class="tag">Binnenkort</span><h3>${esc(c.titel)}</h3><p class="muted">${esc(c.kort || "")}</p></div>`;
       const st = staat(c.id), n = aantal(c.id), af = st.af.size;
       const tag = certs[c.id] ? `<span class="tag ok">Behaald</span>` : af === 0 ? `<span class="tag">Nieuw</span>` : af < n ? `<span class="tag nu">Bezig · ${af}/${n}</span>` : `<span class="tag nu">Klaar voor certificaat</span>`;
-      const img = c.beeld ? `<img class="d-img" src="/media/academy/${c.beeld}-klein.jpg?v=2" alt="" width="800" height="450" loading="lazy">` : "";
+      const img = c.beeld ? `<img class="d-img" src="/media/academy/${c.beeld}-klein.jpg?v=3" alt="" width="800" height="450" loading="lazy">` : "";
       return `<a class="kaart d-cursus" href="#/c/${c.id}">${img}${tag}<h3>${esc(c.titel)}</h3><p class="muted">${esc(c.kort || "")}</p>
         <div class="balkje" aria-hidden="true"><i style="width:${af / n * 100}%"></i></div>
         <span class="d-onder"><span class="muted">${n} modules</span><span class="d-open">Open →</span></span></a>`;
@@ -360,7 +360,7 @@
     else knop = `<a class="knop" href="#/c/${id}/m${nu}">${nu === 1 ? "Start met module 1" : "Ga verder met module " + nu} →</a>`;
     app.innerHTML = `<section class="hero">
       <a class="terug" href="#/">← Naar je dashboard</a>
-      <div class="c-kop${c.beeld ? " met-beeld" : ""}">${c.beeld ? `<img src="/media/academy/${c.beeld}.jpg?v=2" alt="Ritesh Tikai, je docent bij deze cursus" width="1600" height="900">` : ""}
+      <div class="c-kop${c.beeld ? " met-beeld" : ""}">${c.beeld ? `<img src="/media/academy/${c.beeld}.jpg?v=3" alt="Ritesh Tikai, je docent bij deze cursus" width="1600" height="900">` : ""}
       <div class="c-tekst"><p class="kick">✦ Tik-AI Academy · cursus</p>
       <h1>${esc(c.titel)} in <em>${n} ${sterWoord(n)}</em></h1>
       <p class="lead">${esc(c.kort || "")}</p></div></div>
