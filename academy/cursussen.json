@@ -4,41 +4,47 @@
     "titel": "AI in het MKB",
     "kort": "Vijf korte modules over AI in je eigen bedrijf. Rond ze af en haal je certificaat.",
     "status": "open",
-    "modules": "modules.json"
+    "modules": "modules.json",
+    "beeld": "mkb"
   },
   {
     "id": "prompten-als-een-pro",
     "titel": "Prompten als een pro",
     "kort": "Vijf korte modules over betere vragen aan AI. Van vaag verzoek naar bruikbaar antwoord.",
     "status": "open",
-    "modules": "modules-prompten.json"
+    "modules": "modules-prompten.json",
+    "beeld": "prompten"
   },
   {
     "id": "eigen-ai-assistent",
     "titel": "Je eigen AI-assistent bouwen",
     "kort": "Vijf korte modules om een assistent te maken die jouw werk al kent.",
     "status": "open",
-    "modules": "modules-assistent.json"
+    "modules": "modules-assistent.json",
+    "beeld": "assistent"
   },
   {
     "id": "ai-strategie",
     "titel": "Een AI-strategie voor je bedrijf",
     "kort": "Vijf korte modules om van losse proeven naar een plan te gaan, met je team erbij.",
     "status": "open",
-    "modules": "modules-strategie.json"
+    "modules": "modules-strategie.json",
+    "beeld": "strategie"
   },
   {
     "id": "ai-in-het-onderwijs",
     "titel": "AI in het onderwijs",
     "kort": "Vijf korte modules voor docenten: lessen voorbereiden, toetsen en goede afspraken.",
     "status": "open",
-    "modules": "modules-onderwijs.json"
+    "modules": "modules-onderwijs.json",
+    "beeld": "onderwijs"
   },
   {
     "id": "ai-en-je-carriere",
     "titel": "AI en je carrière",
     "kort": "Vijf korte modules om met AI je cv, brief, LinkedIn en gesprek sterker te maken.",
     "status": "open",
-    "modules": "modules-carriere.json"
+    "modules": "modules-carriere.json",
+    "beeld": "carriere"
   }
 ]
