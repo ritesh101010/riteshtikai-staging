@@ -40,3 +40,15 @@ html body{background:var(--bg)!important;color:var(--ink)}
 #gl stop:nth-child(2){stop-color:#a8761c}
 #gl stop:nth-child(3){stop-color:#6e4c0e}
 .kick,.kicker,.acad-kick{color:var(--gt)!important}
+/* telefoonmenu op subpagina's: licht */
+nav#hoofdmenu.open{background:rgba(247,251,255,.97)!important}
+nav#hoofdmenu.open a{color:var(--ink)!important}
+nav#hoofdmenu.open a:hover,nav#hoofdmenu.open a:focus-visible{color:var(--gt)!important}
+/* cursuskop in de academy: beeld loopt over in wit in plaats van zwart */
+.c-kop.met-beeld{background:#fff!important;border-color:var(--line)!important}
+.c-kop.met-beeld::after{background:linear-gradient(90deg,rgba(255,255,255,0) 35%,rgba(255,255,255,.88) 60%,#fff 100%)!important}
+@media (max-width:760px){.c-kop.met-beeld::after{background:linear-gradient(180deg,rgba(255,255,255,0) 40%,#fff 64%)!important}}
+/* invoervelden */
+.invoer{background:#fff!important;border-color:var(--line)!important;color:var(--ink)!important}
+.invoer::placeholder{color:var(--muted)}
+.maan{background:#fffdf6!important}
