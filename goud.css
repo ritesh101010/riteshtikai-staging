@@ -52,3 +52,7 @@ nav#hoofdmenu.open a:hover,nav#hoofdmenu.open a:focus-visible{color:var(--gt)!im
 .invoer{background:#fff!important;border-color:var(--line)!important;color:var(--ink)!important}
 .invoer::placeholder{color:var(--muted)}
 .maan{background:#fffdf6!important}
+/* Labels: leesbaar op licht */
+.tag{border-color:#b9cbe0!important;color:var(--muted)!important;background:#fff}
+.tag.ok,.label.gratis{color:#0b5f47!important;border-color:#7cc9ad!important;background:#e6f7f0!important}
+.tag.nu{color:#7a4f0c!important;border-color:#dcb86a!important;background:#fff6dc!important}
