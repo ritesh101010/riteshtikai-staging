@@ -977,6 +977,32 @@
   html.wit .segw .hint.r{background:linear-gradient(90deg,transparent,var(--kv) 60%)!important}
   html.wit .segw .hint.l{background:linear-gradient(270deg,transparent,var(--kv) 60%)!important}
 </style>
+<style id="cert-voorstel">
+  /* Certificaten: verloop in de blokken + op de telefoon een veegrij in plaats van een lange stapel. Oud terug met ?cert=oud */
+  html.cert-n.wit .bn{background:linear-gradient(160deg,#ffffff 0%,#f3f9ff 100%)!important;border-color:#dbe7f3!important}
+  html.cert-n.wit .bn-big{background:radial-gradient(90% 70% at 100% 0%,rgba(255,211,110,.38),transparent 60%),radial-gradient(80% 60% at 0% 100%,rgba(124,200,255,.30),transparent 62%),linear-gradient(160deg,#fffdf6,#ffffff 45%,#f1f8ff)!important;border:1.5px solid transparent!important;background-origin:border-box!important;box-shadow:inset 0 0 0 1.5px rgba(201,154,62,.35),0 24px 44px -30px rgba(22,54,94,.35)!important}
+  html.cert-n.wit .bn-flu{background:radial-gradient(90% 60% at 0% 0%,rgba(124,200,255,.28),transparent 60%),linear-gradient(180deg,#f4faff,#ffffff 70%)!important}
+  html.cert-n.wit .bn-teach{background:radial-gradient(80% 80% at 100% 0%,rgba(255,211,110,.30),transparent 60%),linear-gradient(160deg,#ffffff,#f6fbff)!important}
+  html.cert-n.wit .bn-oai{background:radial-gradient(80% 80% at 100% 100%,rgba(124,200,255,.26),transparent 60%),linear-gradient(160deg,#ffffff,#fffaf0)!important}
+  html.cert-n.wit .bn-stat{background:linear-gradient(100deg,#eaf5ff 0%,#ffffff 50%,#fff6dd 100%)!important}
+  html.cert-n.wit .bn-stat b{background:linear-gradient(100deg,#16365e 20%,#2f7fbf 60%,#b07a1c 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important}
+  html.cert-n.wit .bn-li{background:linear-gradient(120deg,#fff3c4,#ffe39a 45%,#f6d07a)!important;border-color:rgba(176,122,28,.4)!important}
+  html.cert-n.wit .bn-li .bn-kick,html.cert-n.wit .bn-li .bn-pijl{color:#7a5310!important}
+  @media (max-width:700px){
+    html.cert-n .bento.vb{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 2px 14px;margin-right:-20px;padding-right:20px;scroll-padding-left:2px}
+    html.cert-n .bento.vb::-webkit-scrollbar{display:none}
+    html.cert-n .bento.vb .bn{flex:0 0 78%;min-height:250px!important;scroll-snap-align:start;padding:22px!important}
+    html.cert-n .bento.vb .bn-stat{flex-basis:46%;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:6px!important}
+    html.cert-n .bento.vb .bn-li{flex-basis:56%;order:6}
+    html.cert-n .bento.vb .bn-stat{order:5}
+    html.cert-n .bento.vb .bn-big h3{font-size:22px!important;margin:8px 0 6px}
+    html.cert-n .bento.vb .bn-big .bn-zegel{width:56px!important;height:56px!important}
+    html.cert-n .bento.vb .bn-teach h3,html.cert-n .bento.vb .bn-oai h3{font-size:20px!important}
+    html.cert-n .bento.vb .bn-flu h3{font-size:20px}
+    html.cert-n .bento.vb .bn-flu li{padding:8px 0;font-size:15px}
+  }
+</style>
+<script>(()=>{if(new URLSearchParams(location.search).get("cert")!=="oud")document.documentElement.classList.add("cert-n")})();</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
