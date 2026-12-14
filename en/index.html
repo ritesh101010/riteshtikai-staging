@@ -957,6 +957,10 @@
   html.wit-d{--tint:22,54,94}
   html:is(.wit-c,.wit-d) :is(.wv-bron,.badge){background:rgba(var(--tint),.78)!important}
   html:is(.wit-c,.wit-d) .play{background:rgba(var(--tint),.5)!important}
+  html:is(.wit-c,.wit-d) .wv-bron,html:is(.wit-c,.wit-d) .wv-bron *{color:#fff!important}
+  /* vriendenkaarten: zacht verloop, om en om goud en lichtblauw */
+  html.wit-d .vriend{background:radial-gradient(85% 70% at 100% 0%,rgba(255,211,110,.30),transparent 60%),linear-gradient(160deg,#ffffff,#f3f9ff)!important}
+  html.wit-d .vriend:nth-child(even){background:radial-gradient(85% 70% at 100% 0%,rgba(124,200,255,.30),transparent 60%),linear-gradient(160deg,#ffffff,#fffaf0)!important}
   html:is(.wit-c,.wit-d) .phone::after{background:linear-gradient(transparent 45%,rgba(var(--tint),.82))!important}
   html:is(.wit-c,.wit-d) .hk::after{background:var(--surface)!important;color:var(--ink)!important;border:1px solid var(--line)}
   html:is(.wit-c,.wit-d) .tegel:is(.ss,.mono,.ol,.yv,.eb){background:var(--surface)!important;border:1px solid var(--line)}
