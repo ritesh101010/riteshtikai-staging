@@ -12,7 +12,7 @@
 @media (prefers-reduced-motion:reduce){.knop,.audit-knop{animation:none!important}}
 
 /* ===== Hemels: wit met nachtblauw, goud en lichtblauw. Geen zwart. ===== */
-:root:root{--bg:#f7fbff;--surface:#ffffff;--ink:#16365e;--muted:#4f6b8c;--line:#dbe7f3;--yellow:#9a6514;--pink:#2f7fbf;--cyan:#b07a1c;--kt:#16365e;--gt:#9a6514;--tint:22,54,94;color-scheme:light}
+:root:root{--bg:#f7fbff;--surface:#ffffff;--ink:#16365e;--muted:#4f6b8c;--line:#dbe7f3;--yellow:#9a6514;--pink:#24689f;--cyan:#b07a1c;--kt:#16365e;--gt:#9a6514;--tint:22,54,94;color-scheme:light}
 html body{background:var(--bg)!important;color:var(--ink)}
 .knop:not(.licht):not(.li):not(.ig):not(.tt),.audit-knop,.knop:not(.licht) *{color:var(--kt)!important}
 .knop.licht{background:linear-gradient(#fff,#fff) padding-box,var(--gs-rand) border-box!important;color:var(--ink)!important}
