@@ -871,6 +871,107 @@
   html.lb-a .channels .pk,html.lb-b .channels .pk{color:#dff2ff!important}
 </style>
 <script>(()=>{const p=new URLSearchParams(location.search),v=p.get("lichtblauw");if(v==="uit"||p.has("smaragd"))return;document.documentElement.classList.add(v==="b"?"lb-b":"lb-a")})();</script>
+<style id="wit-voorstel">
+  /* Twee witte voorstellen. A = Ivoor (alles licht, warm wit), B = Wit met zwarte blokken (academy, audit en contact blijven zwart-goud). ?wit=a of ?wit=b */
+  html.wit-a{--bg:#faf6ee;--surface:#fffdf8;--ink:#1b160d;--muted:#6b604c;--line:#e7dcc4;--yellow:#a8761c;--kv:#fffdf8;--gt:#8a6212;--lbt:#2f7fbf;color-scheme:light}
+  html.wit-b{--bg:#ffffff;--surface:#f6f5f2;--ink:#0b0b0b;--muted:#5c5a55;--line:#e6e4de;--yellow:#a8761c;--kv:#ffffff;--gt:#8a6212;--lbt:#2f7fbf;color-scheme:light}
+  html.wit-b :is(#academy,#ai-audit,#contact){--ink:#f6f1e6;--muted:#b9b09c;--line:#2a2519;--yellow:#ffd36e;--kv:#0a0907;--gt:#ffd36e;--lbt:#7cc8ff;color:var(--ink)}
+  html:is(.wit-a,.wit-b) body{background:var(--bg)!important;color:var(--ink)}
+  html.wit-a .hero-wrap{background:radial-gradient(60% 55% at 72% 42%,rgba(233,180,76,.18),transparent 70%),radial-gradient(40% 45% at 8% 95%,rgba(124,200,255,.16),transparent 70%),var(--bg)!important}
+  html.wit-b .hero-wrap{background:radial-gradient(55% 50% at 75% 40%,rgba(233,180,76,.12),transparent 70%),var(--bg)!important}
+  /* gouden teksten donkerder zodat ze leesbaar zijn op wit */
+  html:is(.wit-a,.wit-b) :is(.kicker,.acad-kick,.audit-kick,.vcat,.bn-kick){color:var(--gt)!important}
+  html:is(.wit-a,.wit-b) .audit-punten li::before{color:var(--lbt)!important}
+  /* tweede knoppen, ronde knoppen en schakelaars: licht met verlooprand */
+  html:is(.wit-a,.wit-b).kgs :is(.contact-knop,.taal){background:var(--kv)!important;color:var(--ink)!important}
+  html:is(.wit-a,.wit-b).kgs .dm-btn{background:linear-gradient(var(--kv),var(--kv)) padding-box,var(--gs-rand) border-box!important;color:var(--ink)!important}
+  html:is(.wit-a,.wit-b).kgs .dm-btn *{color:inherit!important}
+  html:is(.wit-a,.wit-b).kgs .dm-btn small,html:is(.wit-a,.wit-b).kgs .dm-btn span span{color:var(--muted)!important}
+  html:is(.wit-a,.wit-b).kgs .seg{background:linear-gradient(var(--kv),var(--kv)) padding-box,conic-gradient(from var(--hoek),var(--r1),#ffd36e,var(--r2),#e9b44c,var(--r1)) border-box!important}
+  html:is(.wit-a,.wit-b).kgs :is(.seg button,.taal a){color:var(--ink)!important}
+  html:is(.wit-a,.wit-b).kgs :is(.seg button[aria-pressed="true"],.taal a[aria-current="true"]){color:#14100a!important}
+  html:is(.wit-a,.wit-b).kgs :is(.nav-btn,.hk){background:var(--kv)!important;color:var(--gt)!important;box-shadow:0 6px 18px -8px rgba(60,40,0,.35)!important}
+  html:is(.wit-a,.wit-b).kgs .channels :is(.pk,.wk){background:var(--kv)!important;color:var(--ink)!important}
+  html:is(.wit-a,.wit-b).kgs .channels .pk{border-color:#3c95d6!important}
+  html:is(.wit-a,.wit-b).kgs .channels .wk{border-color:#c99a3e!important}
+  html:is(.wit-a,.wit-b) .cta-s{color:var(--ink)!important}
+  html:is(.wit-a,.wit-b) .cta-p,html:is(.wit-a,.wit-b) .audit-knop{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -3px 0 rgba(90,59,0,.25),0 12px 26px -14px rgba(120,80,0,.55)!important}
+  /* certificaten en tegels */
+  html:is(.wit-a,.wit-b) .bn{background:var(--surface)!important;border-color:var(--line)!important;box-shadow:0 1px 2px rgba(40,30,10,.06)}
+  html:is(.wit-a,.wit-b) .bn :is(h3,b,strong,span,p,small){color:inherit}
+  html:is(.wit-a,.wit-b) .bn{color:var(--ink)!important}
+  html:is(.wit-a,.wit-b) .vriend{background:var(--surface)!important;border-color:var(--line)!important;color:var(--ink)!important}
+  html:is(.wit-a,.wit-b) .ttkeuze,html:is(.wit-a,.wit-b) .ttk-optie{background:var(--surface)!important;color:var(--ink)!important;border-color:var(--line)!important}
+  /* A: academy, audit en contact als lichte kaarten met gouden rand */
+  html.wit-a :is(.acad,.audit){background:radial-gradient(70% 90% at 100% 0%,rgba(233,180,76,.12),transparent 65%),var(--surface)!important;border-color:rgba(168,118,28,.35)!important;box-shadow:0 1px 2px rgba(40,30,10,.05),0 20px 40px -28px rgba(80,55,10,.35)}
+  html.wit-a .contact.dm{background:radial-gradient(45% 70% at 78% 50%,rgba(124,200,255,.16),transparent 70%),radial-gradient(60% 80% at 0% 0%,rgba(233,180,76,.2),transparent 65%),linear-gradient(125deg,#fff6e2,#fffdf8 55%)!important;border:1px solid rgba(168,118,28,.3)!important}
+  html.wit-a.lab-c .audit-labels span{background:linear-gradient(160deg,rgba(233,180,76,.12),rgba(233,180,76,.02) 60%),#fffdf8!important;border-color:rgba(168,118,28,.3)!important}
+  html.wit-a.lab-c .audit-labels b{color:var(--ink)}
+  html.wit-a.lab-c .audit-labels i{color:var(--gt)}
+  html.wit-a.chat-a .chat{background:radial-gradient(120% 60% at 50% 0%,rgba(233,180,76,.14),transparent 60%) padding-box,linear-gradient(#fffdf8,#fffdf8) padding-box,linear-gradient(120deg,#fff3c4,#e9b44c 40%,#8a6a26 65%,#7cc8ff) border-box!important;color:var(--ink)!important;box-shadow:0 30px 50px -24px rgba(80,55,10,.4)!important}
+  html.wit-a .chat :is(strong,b:not(.chat-bar b)){color:var(--ink)}
+  html.wit-a :is(.bel.in,.typen){background:#f1e9d6!important;color:var(--ink)!important}
+  html.wit-a .chat-bar{color:var(--muted)!important}
+  /* B: de drie blokken blijven zwart-goud als juwelen op wit */
+  html.wit-b :is(.acad,.audit){box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+  html.wit-b .contact.dm{box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+  html.wit-b .acad,html.wit-b .audit{background:radial-gradient(70% 90% at 100% 0%,rgba(255,211,110,.14),transparent 65%),#0a0907!important}
+  html:is(.wit-a,.wit-b) footer{color:var(--muted)}
+  /* hero-tekst, logo en pijltjes */
+  html:is(.wit-a,.wit-b) .lead{color:var(--muted)!important}
+  html:is(.wit-a,.wit-b) .bn-li .bn-pijl{color:var(--gt)!important}
+  html:is(.wit-a,.wit-b) #goudLogo stop:nth-child(1){stop-color:#c99a3e}
+  html:is(.wit-a,.wit-b) #goudLogo stop:nth-child(2){stop-color:#a8761c}
+  html:is(.wit-a,.wit-b) #goudLogo stop:nth-child(3){stop-color:#6e4c0e}
+</style>
+<script>(()=>{const v=new URLSearchParams(location.search).get("wit");if(v==="a"||v==="b")document.documentElement.classList.add("wit","wit-"+v);if(v==="c"||v==="d"||v===null)document.documentElement.classList.add("wit","wit-a",v==="c"?"wit-c":"wit-d")})();</script>
+<style id="kleur-voorstel">
+  /* Twee lichte voorstellen zonder zwart. C = Champagne (brons op ivoor), D = Hemels (nachtblauw op wit). ?wit=c of ?wit=d */
+  html.wit-c{--bg:#fbf5e9;--surface:#fffaf0;--ink:#5a3a0e;--muted:#8a6a3c;--line:#eedfc2;--yellow:#b07a1c;--kv:#fffaf0;--gt:#9a6514;--lbt:#3a8cc9;--kt:#5a3a0e}
+  html.wit-d{--bg:#f7fbff;--surface:#ffffff;--ink:#16365e;--muted:#4f6b8c;--line:#dbe7f3;--yellow:#b07a1c;--kv:#ffffff;--gt:#9a6514;--lbt:#2f7fbf;--kt:#16365e}
+  html.wit-d .hero-wrap{background:radial-gradient(60% 55% at 72% 42%,rgba(124,200,255,.22),transparent 70%),radial-gradient(40% 45% at 8% 95%,rgba(233,180,76,.14),transparent 70%),var(--bg)!important}
+  /* geen zwarte letters: alles wat zwart was wordt de tekstkleur */
+  html:is(.wit-c,.wit-d) :is(h1 .rot .hl,.cta-p,.audit-knop,.cta-p *,.audit-knop *){color:var(--kt)!important}
+  html:is(.wit-c,.wit-d).kgs :is(.seg button[aria-pressed="true"],.taal a[aria-current="true"]){color:var(--kt)!important}
+  html:is(.wit-c,.wit-d).kgs :is(.channels .pk:hover,.channels .wk:hover,.contact-knop:hover,.dm-btn:hover,.dm-btn:hover *,.nav-btn:hover){color:var(--kt)!important}
+  html:is(.wit-c,.wit-d).kgs .nav-btn:hover svg *{fill:var(--kt);stroke:var(--kt)}
+  html:is(.wit-c,.wit-d) .chat-bar b{color:var(--kt)!important}
+  html:is(.wit-c,.wit-d) .bn-pijl{color:var(--gt)!important}
+  html:is(.wit-c,.wit-d) ::selection{background:#ffd36e;color:var(--kt)}
+  /* geen zwarte vlakken: videokaders, onderbalken en bijschriften licht of getint */
+  html:is(.wit-c,.wit-d) :is(.wv,.phone){background-color:var(--surface)!important}
+  html:is(.wit-c,.wit-d) .wv-onder{background:var(--surface)!important;color:var(--ink)!important}
+  html:is(.wit-c,.wit-d) .wv-onder *{color:inherit}
+  html.wit-c .ig-cap{background:linear-gradient(transparent,rgba(90,58,14,.82))!important}
+  html.wit-d .ig-cap{background:linear-gradient(transparent,rgba(22,54,94,.82))!important}
+  html:is(.wit-c,.wit-d) :is(.acad,.audit){box-shadow:0 1px 2px rgba(60,40,10,.05),0 20px 40px -28px rgba(60,40,10,.3)!important}
+  html.wit-d :is(.acad,.audit){background:radial-gradient(70% 90% at 100% 0%,rgba(124,200,255,.18),transparent 65%),#ffffff!important;border-color:rgba(47,127,191,.3)!important}
+  html.wit-d .contact.dm{background:radial-gradient(45% 70% at 78% 50%,rgba(233,180,76,.16),transparent 70%),radial-gradient(60% 80% at 0% 0%,rgba(124,200,255,.25),transparent 65%),linear-gradient(125deg,#eaf5ff,#ffffff 55%)!important;border-color:rgba(47,127,191,.3)!important}
+  html.wit-d.lab-c .audit-labels span{background:linear-gradient(160deg,rgba(124,200,255,.14),rgba(124,200,255,.02) 60%),#fff!important;border-color:rgba(47,127,191,.28)!important}
+  html.wit-d.chat-a .chat{background:radial-gradient(120% 60% at 50% 0%,rgba(124,200,255,.16),transparent 60%) padding-box,linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,#c4e8ff,#7cc8ff 35%,#e9b44c 70%,#fff3c4) border-box!important}
+  html.wit-d :is(.bel.in,.typen){background:#e8f2fc!important}
+  html:is(.wit-c,.wit-d) :is(.cta-p,.audit-knop){box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -3px 0 rgba(90,59,0,.2),0 12px 26px -14px rgba(120,80,0,.45)!important}
+  html:is(.wit-c,.wit-d) .bn{box-shadow:0 1px 2px rgba(60,40,10,.05)!important}
+  /* laatste zwart: labels op video's, tooltips, vriendentegels, chatbubbel */
+  html.wit-c{--tint:90,58,14}
+  html.wit-d{--tint:22,54,94}
+  html:is(.wit-c,.wit-d) :is(.wv-bron,.badge){background:rgba(var(--tint),.78)!important}
+  html:is(.wit-c,.wit-d) .play{background:rgba(var(--tint),.5)!important}
+  html:is(.wit-c,.wit-d) .phone::after{background:linear-gradient(transparent 45%,rgba(var(--tint),.82))!important}
+  html:is(.wit-c,.wit-d) .hk::after{background:var(--surface)!important;color:var(--ink)!important;border:1px solid var(--line)}
+  html:is(.wit-c,.wit-d) .tegel:is(.ss,.mono,.ol,.yv,.eb){background:var(--surface)!important;border:1px solid var(--line)}
+  html:is(.wit-c,.wit-d) .ttk-sluit{background:var(--surface)!important;color:var(--ink)!important}
+  html:is(.wit-c,.wit-d) .bel.uit,html:is(.wit-c,.wit-d) .bel.uit *{color:var(--kt)!important}
+  /* menu op de telefoon, Meer-lijst en schuifhints: licht in alle witte varianten */
+  html.wit .menu-knop{background:var(--surface)!important;border-color:var(--line)!important}
+  html.wit .menu-knop span{background:var(--gt)!important}
+  html.wit .meer-lijst{background:var(--surface)!important;border-color:var(--line)!important;box-shadow:0 20px 40px -20px rgba(60,40,10,.3)!important}
+  html.wit header nav#hoofdmenu.open{background:color-mix(in srgb,var(--bg) 97%,transparent)!important}
+  html.wit header nav#hoofdmenu.open a{color:var(--ink)!important}
+  html.wit header nav#hoofdmenu.open a:is(:hover,:focus-visible){color:var(--gt)!important}
+  html.wit .segw .hint.r{background:linear-gradient(90deg,transparent,var(--kv) 60%)!important}
+  html.wit .segw .hint.l{background:linear-gradient(270deg,transparent,var(--kv) 60%)!important}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -1214,14 +1315,14 @@ setInterval(() => {
 }, 2800);
 hero.addEventListener("pointermove", () => { if (!gepauzeerd) portal.style.transform = `rotateY(${mx * 16}deg) rotateX(${-my * 12}deg)`; });
 hero.addEventListener("pointerleave", () => portal.style.transform = "");
-const KLEUR = ["246,241,230", "233,211,160", "255,211,110"];
+const KLEUR = document.documentElement.classList.contains("wit") ? ["138,98,18", "168,118,28", "47,127,191"] : ["246,241,230", "233,211,160", "255,211,110"];
 let deeltjes = [], stof = [], PX = 0, PY = 0, R = 200, vorig = 0;
 function centrum() { const a = hero.getBoundingClientRect(), b = portal.getBoundingClientRect(); PX = b.left - a.left + b.width / 2; PY = b.top - a.top + b.height / 2; R = b.width / 2; }
 function nieuw(overal) { return { a: Math.random() * Math.PI * 2, f: overal ? .7 + Math.random() * 2.3 : 1.8 + Math.random() * 1.3, s: Math.random() * .6 + .4, z: Math.random() * 2.3 + .8, k: KLEUR[Math.random() * 3 | 0] }; }
 function opnieuw() { centrum(); deeltjes = Array.from({ length: W < 700 ? 120 : 230 }, () => nieuw(true)); stof = Array.from({ length: 50 }, () => ({ x: Math.random() * W, y: Math.random() * H, v: Math.random() * .3 + .05 })); }
 function teken(t) {
   t = t || 0; const dt = Math.min((t - vorig) / 16.7 || 1, 3); vorig = t; centrum(); cx.clearRect(0, 0, W, H);
-  cx.fillStyle = "#d6cdb8";
+  cx.fillStyle = document.documentElement.classList.contains("wit") ? "#8a6212" : "#d6cdb8";
   for (const d of stof) { if (t) { d.y -= d.v * dt; if (d.y < 0) { d.y = H; d.x = Math.random() * W; } } cx.globalAlpha = .25; cx.fillRect(d.x, d.y, 1.5, 1.5); }
   const pts = [];
   for (let i = 0; i < deeltjes.length; i++) {

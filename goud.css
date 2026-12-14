@@ -10,3 +10,33 @@
 .filter button[aria-pressed="true"],.opties button[aria-pressed="true"],.chips button[aria-pressed="true"],.chips [aria-current],.taal a[aria-current]{background:var(--gs)!important;color:#14100a!important;border-color:transparent!important}
 .knop:focus-visible,.filter button:focus-visible,.chips button:focus-visible,.opties button:focus-visible{outline:2px solid var(--lb);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.knop,.audit-knop{animation:none!important}}
+
+/* ===== Hemels: wit met nachtblauw, goud en lichtblauw. Geen zwart. ===== */
+:root:root{--bg:#f7fbff;--surface:#ffffff;--ink:#16365e;--muted:#4f6b8c;--line:#dbe7f3;--yellow:#9a6514;--pink:#2f7fbf;--cyan:#b07a1c;--kt:#16365e;--gt:#9a6514;--tint:22,54,94;color-scheme:light}
+html body{background:var(--bg)!important;color:var(--ink)}
+.knop:not(.licht):not(.li):not(.ig):not(.tt),.audit-knop,.knop:not(.licht) *{color:var(--kt)!important}
+.knop.licht{background:linear-gradient(#fff,#fff) padding-box,var(--gs-rand) border-box!important;color:var(--ink)!important}
+.knop.licht:hover{color:var(--kt)!important}
+.filter button[aria-pressed="true"],.opties button[aria-pressed="true"],.chips button[aria-pressed="true"],.taal a[aria-current]{color:var(--kt)!important}
+::selection{background:#ffd36e;color:var(--kt)}
+/* donkere vlakken op subpagina's licht maken */
+.taal{background:#fff!important;box-shadow:0 4px 14px -6px rgba(22,54,94,.25)!important}
+.taal a{color:var(--ink)}
+.kaart,a.kaart,section.kaart{background:radial-gradient(120% 80% at 85% 0%,rgba(124,200,255,.14),transparent 60%),#fff!important;border-color:var(--line)!important;box-shadow:0 1px 2px rgba(22,54,94,.05),0 16px 32px -24px rgba(22,54,94,.3)}
+.kaart.goud{background:radial-gradient(120% 80% at 85% 0%,rgba(233,180,76,.16),transparent 60%),#fff!important;border-color:rgba(176,122,28,.35)!important}
+.wie{background:#fff!important;border-color:var(--line)!important;color:var(--ink)!important}
+.balkje{background:#e3edf7!important}
+.ttv-box{background:#e8f2fc!important;box-shadow:0 0 0 1px rgba(176,122,28,.3),0 20px 40px -20px rgba(22,54,94,.35)!important}
+.play{background:rgba(var(--tint),.5)!important}
+.lead{color:var(--muted)!important}
+.in{background:linear-gradient(180deg,#ffffff,#eef6ff)!important;border-color:rgba(176,122,28,.3)!important}
+.deel{background:#fff!important;color:var(--ink)!important}
+.deel::before{background:conic-gradient(from var(--hoek,0deg),#ffd36e,#c4e8ff,#b8862f,#7cc8ff,#ffd36e)!important}
+:root:root{--c-grappig:#9a6514;--c-nederland:#b8385f;--c-internationaal:#9a6514;--c-ondernemers:#2f7fbf;--c-tools:#0f7a5c}
+.menu-knop{background:#fff!important;border-color:var(--line)!important}
+.menu-knop span{background:var(--gt)!important}
+.a h1{background:linear-gradient(90deg,#16365e,#b07a1c,#16365e,#2f7fbf,#16365e,#b07a1c,#16365e)!important;background-size:300% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+#gl stop:nth-child(1){stop-color:#c99a3e}
+#gl stop:nth-child(2){stop-color:#a8761c}
+#gl stop:nth-child(3){stop-color:#6e4c0e}
+.kick,.kicker,.acad-kick{color:var(--gt)!important}
