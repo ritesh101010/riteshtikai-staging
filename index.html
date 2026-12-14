@@ -1426,8 +1426,10 @@ requestAnimationFrame(lus);
 <script>
 (() => {
   if (!matchMedia("(max-width:820px)").matches) return;
-  document.querySelectorAll(".track, .ig-track").forEach(t => {
-    const stage = t.closest(".stage"); if (!stage) return;
+  const certRij = document.documentElement.classList.contains("cert-n") && matchMedia("(max-width:700px)").matches;
+  document.querySelectorAll(".track, .ig-track" + (certRij ? ", .bento.vb" : "")).forEach(t => {
+    const isCert = t.classList.contains("bento");
+    const stage = isCert ? t : t.closest(".stage"); if (!stage) return;
     const box = document.createElement("div"); box.className = "sterren"; box.setAttribute("aria-hidden", "true"); stage.after(box);
     let n = -1;
     const bouw = k => {
@@ -1436,10 +1438,11 @@ requestAnimationFrame(lus);
       box.innerHTML = `<svg viewBox="0 0 260 34">${pts.slice(1).map((p, i) => `<line x1="${pts[i][0]}" y1="${pts[i][1]}" x2="${p[0]}" y2="${p[1]}"/>`).join("")}${pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="2.6"/>`).join("")}</svg>`;
     };
     const teken = () => {
-      const k = [...t.children].filter(x => !x.hidden && x.offsetParent), max = t.scrollWidth - t.clientWidth;
+      const k = [...t.children].filter(x => !x.hidden && x.offsetParent).sort((p, q) => p.offsetLeft - q.offsetLeft), max = t.scrollWidth - t.clientWidth;
       if (k.length !== n) bouw(k.length);
       const w = k[1] ? k[1].offsetLeft - k[0].offsetLeft : 1;
-      const i = max <= 2 || t.scrollLeft >= max - 4 ? n - 1 : Math.round(t.scrollLeft / w);
+      const dichtst = () => { let b = 0, d = 1e9; k.forEach((x, j) => { const a = Math.abs(x.offsetLeft - k[0].offsetLeft - t.scrollLeft); if (a < d) { d = a; b = j; } }); return b; };
+      const i = max <= 2 || t.scrollLeft >= max - 4 ? n - 1 : isCert ? dichtst() : Math.round(t.scrollLeft / w);
       box.querySelectorAll("circle").forEach((c, j) => { c.classList.toggle("aan", j === i); c.classList.toggle("gezien", j < i); });
       box.querySelectorAll("line").forEach((l, j) => l.classList.toggle("aan", j < i));
     };
