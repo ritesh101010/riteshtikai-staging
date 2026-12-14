@@ -18,10 +18,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
 <style>
   /* Ontwerp B: Nieuwsfeed met filters */
-  :root{--ink:#f3eeff;--muted:#b3a9cc;--line:#2a1f45;--bg:#0b0616;--surface:#160d2a;--yellow:#ffd36e;--pink:#c49bff;--cyan:#5ef2ff;
-        --c-grappig:#ffd36e;--c-nederland:#ff9fbf;--c-internationaal:#5ef2ff;--c-ondernemers:#c49bff;--c-tools:#8dffc0}
+  :root{--ink:#f6f1e6;--muted:#b9b09c;--line:#2a2519;--bg:#050505;--surface:#11100d;--yellow:#ffd36e;--pink:#7cc8ff;--cyan:#ffd36e;
+        --c-grappig:#ffd36e;--c-nederland:#ff9fbf;--c-internationaal:#ffd36e;--c-ondernemers:#7cc8ff;--c-tools:#8dffc0}
   *{box-sizing:border-box;margin:0}
-  body{background:radial-gradient(circle at 75% 10%,rgba(155,92,255,.22),transparent 45%),radial-gradient(circle at 10% 80%,rgba(94,242,255,.08),transparent 40%),var(--bg);color:var(--ink);font:16px/1.5 Sora,system-ui,sans-serif;min-height:100vh}
+  body{background:radial-gradient(circle at 75% 10%,rgba(201,154,62,.22),transparent 45%),radial-gradient(circle at 10% 80%,rgba(255,211,110,.08),transparent 40%),var(--bg);color:var(--ink);font:16px/1.5 Sora,system-ui,sans-serif;min-height:100vh}
   a{color:inherit}
   :focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
   .wrap{max-width:1160px;margin:0 auto;padding:0 24px 70px}
@@ -39,9 +39,9 @@
   .chips{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 26px}
   .chips button{font:700 14px Sora,sans-serif;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
   .chips button i{width:9px;height:9px;border-radius:50%;background:var(--c,#fff)}
-  .chips button[aria-pressed=true]{background:var(--ink);color:#0b0616;border-color:var(--ink)}
+  .chips button[aria-pressed=true]{background:var(--ink);color:#050505;border-color:var(--ink)}
   .feed{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .kaart{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:16px;text-decoration:none;background:linear-gradient(160deg,#1b1032,#120a24);border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;min-height:190px;transition:border-color .25s,transform .25s}
+  .kaart{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:16px;text-decoration:none;background:linear-gradient(160deg,#15130f,#0d0c0a);border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;min-height:190px;transition:border-color .25s,transform .25s}
   .kaart::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:3px;background:var(--c)}
   .kaart:hover{border-color:var(--c);transform:translateY(-3px)}
   .label{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
@@ -55,13 +55,13 @@
   @media (prefers-reduced-motion:reduce){.live i{animation:none}.kaart,.pijl{transition:none}}
   .menu-knop{display:none}
   @media (max-width:900px){
-    .menu-knop{display:flex;flex-direction:column;justify-content:center;gap:6px;width:48px;height:48px;border:1px solid #3a2c5e;border-radius:12px;background:rgba(22,13,42,.9);cursor:pointer;position:relative;z-index:60}
+    .menu-knop{display:flex;flex-direction:column;justify-content:center;gap:6px;width:48px;height:48px;border:1px solid #3d3524;border-radius:12px;background:rgba(14,12,9,.9);cursor:pointer;position:relative;z-index:60}
     .menu-knop span{display:block;width:22px;height:2px;margin:0 auto;background:#ffd36e;border-radius:2px;transition:transform .25s,opacity .2s}
     .menu-knop[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
     .menu-knop[aria-expanded=true] span:nth-child(2){opacity:0}
     .menu-knop[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-    header.top nav#hoofdmenu.open{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;position:fixed;inset:0;z-index:50;background:rgba(11,6,22,.97);backdrop-filter:blur(10px)}
-    header.top nav#hoofdmenu.open a{margin:0;font-size:28px;font-weight:800;color:#f3eeff;padding:10px 16px;text-decoration:none}
+    header.top nav#hoofdmenu.open{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;position:fixed;inset:0;z-index:50;background:rgba(5,5,5,.97);backdrop-filter:blur(10px)}
+    header.top nav#hoofdmenu.open a{margin:0;font-size:28px;font-weight:800;color:#f6f1e6;padding:10px 16px;text-decoration:none}
     header.top nav#hoofdmenu.open a:hover,header.top nav#hoofdmenu.open a:focus-visible{color:#ffd36e}
   }
   @media (prefers-reduced-motion:reduce){.menu-knop span{transition:none}}
@@ -74,13 +74,13 @@
 
   /* Taalknop NL / EN */
   @property --hoek{syntax:"<angle>";inherits:false;initial-value:0deg}
-  .taal{position:relative;display:inline-flex;flex:none;order:1;margin-left:24px;padding:4px;border-radius:999px;background:radial-gradient(circle at 50% 35%,rgba(45,27,85,.92),rgba(14,8,32,.92));box-shadow:0 0 18px rgba(155,92,255,.3);transition:box-shadow .4s}
-  .taal::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--hoek),#5ef2ff,#c49bff,#ffd36e,#5ef2ff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:taalrand 8s linear infinite;pointer-events:none}
-  .taal:hover{box-shadow:0 0 30px rgba(155,92,255,.6)}
+  .taal{position:relative;display:inline-flex;flex:none;order:1;margin-left:24px;padding:4px;border-radius:999px;background:radial-gradient(circle at 50% 35%,rgba(30,26,18,.92),rgba(8,7,6,.92));box-shadow:0 0 18px rgba(201,154,62,.3);transition:box-shadow .4s}
+  .taal::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--hoek),#c4e8ff,#ffd36e,#3c95d6,#e9b44c,#c4e8ff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:taalrand 8s linear infinite;pointer-events:none}
+  .taal:hover{box-shadow:0 0 30px rgba(201,154,62,.6)}
   .taal:hover::before{animation-duration:2s}
-  .taal a{position:relative;min-width:44px;min-height:36px;margin:0;display:grid;place-items:center;padding:0 12px;border-radius:999px;font-family:Cinzel,serif;font-size:13px;font-weight:600;letter-spacing:.1em;color:#b3a9cc;text-decoration:none;transition:color .25s}
-  .taal a[aria-current]{background:linear-gradient(135deg,#fff3c4,#ffd36e 55%,#d9a441);color:#1a1030}
-  .taal a:not([aria-current]):hover{color:#f3eeff}
+  .taal a{position:relative;min-width:44px;min-height:36px;margin:0;display:grid;place-items:center;padding:0 12px;border-radius:999px;font-family:Cinzel,serif;font-size:13px;font-weight:600;letter-spacing:.1em;color:#b9b09c;text-decoration:none;transition:color .25s}
+  .taal a[aria-current]{background:linear-gradient(135deg,#fff3c4,#ffd36e 55%,#d9a441);color:#14120e}
+  .taal a:not([aria-current]):hover{color:#f6f1e6}
   header > nav{margin-left:auto}
   header .menu-knop{order:2}
   @keyframes taalrand{to{--hoek:360deg}}
@@ -91,6 +91,7 @@
 <link rel="alternate" hreflang="en" href="https://riteshtikai.com/en/ai-nieuws/">
 <link rel="alternate" hreflang="x-default" href="https://riteshtikai.com/ai-nieuws/">
 <script src="/meting.js?v=1" defer></script>
+<link rel="stylesheet" href="/goud.css?v=1">
 </head>
 <body>
 <div class="wrap">

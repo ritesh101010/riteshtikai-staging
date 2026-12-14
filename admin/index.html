@@ -15,9 +15,9 @@
   main{max-width:1180px;margin:0 auto;padding:10px 24px 0}
   .kop{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
   .kop h1{font-size:30px;font-weight:800;margin-top:6px}
-  .seg{display:inline-flex;padding:3px;border:1px solid #3a2c5e;border-radius:999px;background:rgba(22,13,42,.9)}
+  .seg{display:inline-flex;padding:3px;border:1px solid #3d3524;border-radius:999px;background:rgba(14,12,9,.9)}
   .seg button{border:0;background:transparent;color:var(--muted);font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;cursor:pointer}
-  .seg button[aria-pressed="true"]{background:var(--yellow);color:#1a1030}
+  .seg button[aria-pressed="true"]{background:var(--yellow);color:#14120e}
   .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
   .kpi{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:16px;display:flex;flex-direction:column;gap:2px}
   .kpi span{font-size:12px;color:var(--muted)}
@@ -27,7 +27,7 @@
   .kpi.goud{border-color:rgba(255,211,110,.5);background:linear-gradient(160deg,rgba(255,211,110,.12),var(--surface))}
   .kpi.goud b{color:var(--yellow)}
   .grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
-  .paneel{border:1px solid var(--line);border-radius:18px;background:rgba(22,13,42,.6);padding:20px}
+  .paneel{border:1px solid var(--line);border-radius:18px;background:rgba(14,12,9,.6);padding:20px}
   .paneel h2{font-size:16px}
   .trechter{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
   .trechter li{display:grid;grid-template-columns:190px 1fr 40px;align-items:center;gap:12px;font-size:13px}
@@ -39,7 +39,7 @@
   .trechter li.let i{background:linear-gradient(90deg,var(--yellow),#ff9b5e)}
   .hint{margin-top:14px;font-size:13px;color:var(--yellow)}
   .staven{display:flex;align-items:flex-end;gap:10px;height:130px;margin-top:26px;border-bottom:1px solid var(--line)}
-  .staven i{flex:1;height:var(--h);min-height:2px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--pink),rgba(155,92,255,.25));position:relative}
+  .staven i{flex:1;height:var(--h);min-height:2px;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--pink),rgba(201,154,62,.25));position:relative}
   .staven b{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:12px;font-weight:600}
   .weken{display:flex;gap:10px;margin-top:6px}.weken span{flex:1;text-align:center;font-size:11px;color:var(--muted)}
   .acties{display:flex;gap:10px;flex-wrap:wrap}
@@ -49,17 +49,17 @@
   table{width:100%;border-collapse:collapse;font-size:13px;min-width:820px}
   th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:10px 12px;border-bottom:1px solid var(--line)}
   td{padding:12px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:middle}
-  tr:hover td{background:rgba(155,92,255,.06)}
+  tr:hover td{background:rgba(201,154,62,.06)}
   .vg{display:inline-block;width:60px;height:6px;border-radius:6px;background:var(--line);margin-right:8px;vertical-align:middle;overflow:hidden}
   .vg i{display:block;height:100%;width:var(--w);background:var(--cyan)}
   .cid{color:var(--yellow);text-decoration:none;font-weight:600}
   .weg{color:var(--rood);font-size:12px}
   details.menu{position:relative}
-  details.menu summary{list-style:none;cursor:pointer;border:1px solid #3a2c5e;border-radius:8px;width:34px;height:30px;display:grid;place-items:center}
+  details.menu summary{list-style:none;cursor:pointer;border:1px solid #3d3524;border-radius:8px;width:34px;height:30px;display:grid;place-items:center}
   details.menu summary::-webkit-details-marker{display:none}
-  details.menu div{position:absolute;right:0;top:36px;z-index:5;min-width:200px;padding:6px;border:1px solid #3a2c5e;border-radius:12px;background:#140b27;display:grid;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+  details.menu div{position:absolute;right:0;top:36px;z-index:5;min-width:200px;padding:6px;border:1px solid #3d3524;border-radius:12px;background:#0e0d0a;display:grid;box-shadow:0 12px 30px rgba(0,0,0,.4)}
   details.menu button,details.menu a{all:unset;cursor:pointer;padding:9px 12px;border-radius:8px;font-size:13px;color:var(--ink)}
-  details.menu button:hover,details.menu a:hover,details.menu button:focus-visible,details.menu a:focus-visible{background:rgba(155,92,255,.15)}
+  details.menu button:hover,details.menu a:hover,details.menu button:focus-visible,details.menu a:focus-visible{background:rgba(201,154,62,.15)}
   details.menu .rood{color:var(--rood)}
   .cijfers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
@@ -78,6 +78,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="/academy/config.js?v=1"></script>
 <script src="/academy/academy.js?v=8"></script>
+<link rel="stylesheet" href="/goud.css?v=1">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>

@@ -20,14 +20,14 @@
   main{max-width:1040px;margin:0 auto;padding:10px 24px 0}
   h1{font-size:clamp(34px,5vw,54px);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:10px 0 8px}
   .filter{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
-  .filter button{font-size:14px;font-weight:700;padding:8px 16px;border-radius:99px;border:1px solid #3a2c5e;background:transparent;color:var(--muted);cursor:pointer}
+  .filter button{font-size:14px;font-weight:700;padding:8px 16px;border-radius:99px;border:1px solid #3d3524;background:transparent;color:var(--muted);cursor:pointer}
   .filter button:hover{color:var(--ink);border-color:var(--yellow)}
-  .filter button[aria-pressed="true"]{background:var(--yellow);color:#1a1030;border-color:var(--yellow)}
+  .filter button[aria-pressed="true"]{background:var(--yellow);color:#14120e;border-color:var(--yellow)}
   .gal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .gal li[hidden]{display:none}
   .gal .k{display:block;height:100%;text-decoration:none;border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:10px 10px 18px;transition:transform .2s,border-color .2s}
   .gal a.k:hover{transform:translateY(-3px);border-color:rgba(255,211,110,.55)}
-  .gal img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:11px;background:#1b1032}
+  .gal img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:11px;background:#15130f}
   .gal .in{padding:14px 8px 0}
   .soort{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink)}
   .gal h2{font-size:19px;font-weight:700;margin:3px 0 4px}
@@ -51,7 +51,7 @@
     .podium .gal li:not(.voor) .k{cursor:pointer}
     .podium .gal .k:focus-visible,.bediening button:focus-visible,.tegels button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
     .bediening{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:6px}
-    .bediening button{width:48px;height:48px;border-radius:50%;border:1px solid #3a2c5e;background:var(--surface);color:var(--yellow);font-size:20px;cursor:pointer}
+    .bediening button{width:48px;height:48px;border-radius:50%;border:1px solid #3d3524;background:var(--surface);color:var(--yellow);font-size:20px;cursor:pointer}
     .bediening button:hover{border-color:var(--yellow)}
     .bediening .auto{display:grid;place-items:center;margin-left:6px}
     .auto .sp,.auto.uit .pz{display:none}
@@ -62,7 +62,7 @@
     .tegels button{display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:7px 7px 12px;transition:border-color .2s,transform .2s}
     .tegels button:hover{border-color:rgba(255,211,110,.55);transform:translateY(-2px)}
     .tegels button[aria-current=true]{border-color:var(--yellow);box-shadow:0 0 26px rgba(255,211,110,.16)}
-    .tegels img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;background:#1b1032}
+    .tegels img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;background:#15130f}
     .tegels .ts{display:block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin:9px 5px 1px}
     .tegels .tn{display:block;font-size:15px;font-weight:700;margin:0 5px}
   }
@@ -73,20 +73,21 @@
     .podium .gal li{flex:none;width:min(78vw,340px);scroll-snap-align:center}
     .podium .gal .k:focus-visible,.bediening button:focus-visible,.tegels button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
     .bediening{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:4px}
-    .bediening button{width:48px;height:48px;border-radius:50%;border:1px solid #3a2c5e;background:var(--surface);color:var(--yellow);font-size:20px;cursor:pointer}
+    .bediening button{width:48px;height:48px;border-radius:50%;border:1px solid #3d3524;background:var(--surface);color:var(--yellow);font-size:20px;cursor:pointer}
     .teller{font-family:Cinzel,serif;color:var(--yellow);letter-spacing:.1em;min-width:70px;text-align:center}
     .bediening .auto{display:none}
     .tegels{display:block}
     .tegels ul{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
     .tegels button{display:block;width:100%;height:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:6px 6px 11px}
     .tegels button[aria-current=true]{border-color:var(--yellow);box-shadow:0 0 22px rgba(255,211,110,.16)}
-    .tegels img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;background:#1b1032}
+    .tegels img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;background:#15130f}
     .tegels .ts{display:block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin:8px 4px 1px}
     .tegels .tn{display:block;font-size:14px;font-weight:700;margin:0 4px;line-height:1.25;overflow-wrap:anywhere}
   }
   @media (prefers-reduced-motion:reduce){.podium .gal li,.tegels button{transition:none}.tegels button:hover{transform:none}}
 </style>
 <script src="/meting.js?v=1" defer></script>
+<link rel="stylesheet" href="/goud.css?v=1">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>

@@ -1,0 +1,12 @@
+/* Huisstijl zwart met goud (lichtblauw accent), gedeeld door de subpagina's */
+:root{--gs:linear-gradient(100deg,#fff3c4 0%,#ffd36e 28%,#e9b44c 55%,#b8862f 78%,#ffe39a 100%);--gs-rand:linear-gradient(120deg,#fff3c4,#ffd36e 30%,#b8862f 60%,#7cc8ff 100%);--lb:#7cc8ff}
+@keyframes gs-glans{from{background-position:0% 50%}to{background-position:100% 50%}}
+/* Hoofdknoppen: goudstaaf */
+.knop:not(.licht):not(.li):not(.ig):not(.tt),.audit-knop{background:var(--gs)!important;background-size:200% 100%!important;color:#14100a!important;border:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 0 rgba(90,59,0,.25),0 10px 24px -12px rgba(0,0,0,.9)!important;animation:gs-glans 5s ease-in-out infinite alternate}
+/* Tweede knoppen: zwart met verlooprand, bij hover goudstaaf */
+.knop.licht{background:linear-gradient(#0a0907,#0a0907) padding-box,var(--gs-rand) border-box!important;border:1.5px solid transparent!important;color:#f6f1e6!important;box-shadow:none!important}
+.knop.licht:hover{background:var(--gs) padding-box,var(--gs) border-box!important;color:#14100a!important}
+/* Filters en schakelaars: actieve keuze goudstaaf */
+.filter button[aria-pressed="true"],.opties button[aria-pressed="true"],.chips button[aria-pressed="true"],.chips [aria-current],.taal a[aria-current]{background:var(--gs)!important;color:#14100a!important;border-color:transparent!important}
+.knop:focus-visible,.filter button:focus-visible,.chips button:focus-visible,.opties button:focus-visible{outline:2px solid var(--lb);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.knop,.audit-knop{animation:none!important}}
