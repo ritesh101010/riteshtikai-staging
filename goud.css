@@ -65,3 +65,20 @@ nav#hoofdmenu.open a:hover,nav#hoofdmenu.open a:focus-visible{color:var(--gt)!im
 .cert .cvoet b{color:#16365e!important}
 .d-cert .mini{background:#fffdf6!important;border:2px solid #a8761c!important;box-shadow:0 4px 14px rgba(22,54,94,.1)}
 .d-cert b{color:#8a6212!important}
+/* Lesmodule en quiz: licht in plaats van zwart */
+.beeld{background:radial-gradient(120% 90% at 90% 0%,rgba(124,200,255,.22),transparent 60%),#f2f8fe!important;border-color:#cfe0f0!important}
+.sch-k{border-color:#cfe0f0!important;background:#fff!important}
+.sch-uit{border-color:#dcb86a!important;background:#fff6dc!important}
+.sch-niet{border-color:#9db4cc!important}
+.sch-balken i{background:#cfe0f0!important}
+.sch-balken div:first-child i{background:linear-gradient(90deg,#e9b44c,#a8761c)!important}
+.zwak{border-color:#9db4cc!important}
+.zwak span,.fb.fout,.melding.fout{color:#b8385f!important}
+.sterk span,.fb.goed,.melding.ok{color:#0b5f47!important}
+.optie{background:#fff!important;border-color:#cfe0f0!important}
+.optie:hover:not(:disabled){border-color:#7cc8ff!important;background:#f2f8fe!important}
+.optie b{border-color:#9db4cc!important}
+.optie.goed{border-color:#7cc9ad!important;background:#e6f7f0!important}
+.optie.goed b{background:#0b5f47!important;border-color:#0b5f47!important;color:#fff!important}
+.optie.fout{border-color:#e3a1b6!important;background:#fdeef3!important}
+.optie.fout b{background:#b8385f!important;border-color:#b8385f!important;color:#fff!important}
