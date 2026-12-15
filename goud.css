@@ -56,3 +56,12 @@ nav#hoofdmenu.open a:hover,nav#hoofdmenu.open a:focus-visible{color:var(--gt)!im
 .tag{border-color:#b9cbe0!important;color:var(--muted)!important;background:#fff}
 .tag.ok,.label.gratis{color:#0b5f47!important;border-color:#7cc9ad!important;background:#e6f7f0!important}
 .tag.nu{color:#7a4f0c!important;border-color:#dcb86a!important;background:#fff6dc!important}
+/* Certificaat in huisstijl (voorstel A: ivoor en goud) */
+.gold{background-image:linear-gradient(180deg,#c99a3e,#a8761c 50%,#6e4c0e)!important}
+.cert{background:radial-gradient(100% 70% at 50% 0%,rgba(233,180,76,.22),transparent 60%),#fffdf6!important;border:3px solid #a8761c!important;outline:1px solid #a8761c;outline-offset:-10px;box-shadow:0 10px 34px rgba(22,54,94,.14)}
+.cert .lijn2{background:linear-gradient(90deg,rgba(168,118,28,.7),transparent)!important}
+.cert .kick{color:#9a6514!important}
+.cert .muted,.cert .cvoet{color:#4f6b8c!important}
+.cert .cvoet b{color:#16365e!important}
+.d-cert .mini{background:#fffdf6!important;border:2px solid #a8761c!important;box-shadow:0 4px 14px rgba(22,54,94,.1)}
+.d-cert b{color:#8a6212!important}

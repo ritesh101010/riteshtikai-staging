@@ -60,19 +60,21 @@
     try { await Promise.all([document.fonts.load('600 60px Cinzel'), document.fonts.load('400 30px Sora'), document.fonts.load('800 30px Sora')]); } catch (e) {}
     const cv = document.createElement("canvas"); cv.width = W * k; cv.height = H * k;
     const x = cv.getContext("2d"); x.scale(k, k);
-    x.fillStyle = "#0e0820"; x.fillRect(0, 0, W, H);
+    /* Huisstijl Hemels, voorstel A: ivoorwit papier, dubbele gouden rand, marineblauwe tekst */
+    x.fillStyle = "#fffdf6"; x.fillRect(0, 0, W, H);
     x.save(); x.translate(W / 2, 0); x.scale(1, (H * 0.7) / W);
     const gl = x.createRadialGradient(0, 0, 0, 0, 0, W);
-    gl.addColorStop(0, "rgba(155,92,255,.2)"); gl.addColorStop(0.6, "rgba(155,92,255,0)");
+    gl.addColorStop(0, "rgba(233,180,76,.22)"); gl.addColorStop(0.6, "rgba(255,255,255,0)");
     x.fillStyle = gl; x.fillRect(-W / 2, 0, W, W); x.restore();
-    x.strokeStyle = "rgba(255,211,110,.45)"; x.lineWidth = 3; x.strokeRect(36, 36, W - 72, H - 72);
-    const goud = (y0, y1) => { const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, "#fff3c4"); g.addColorStop(0.45, "#f0c96a"); g.addColorStop(1, "#b8862f"); return g; };
-    const P = 170, INK = "#f3eeff", MUTED = "#b3a9cc";
+    const goud = (y0, y1) => { const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, "#c99a3e"); g.addColorStop(0.5, "#a8761c"); g.addColorStop(1, "#6e4c0e"); return g; };
+    x.strokeStyle = goud(0, H); x.lineWidth = 6; x.strokeRect(40, 40, W - 80, H - 80);
+    x.lineWidth = 2; x.strokeRect(62, 62, W - 124, H - 124);
+    const P = 170, INK = "#16365e", MUTED = "#4f6b8c";
     const gespatieerd = (t, px, y, sp) => { let cx = px; for (const ch of t) { x.fillText(ch, cx, y); cx += x.measureText(ch).width + sp; } };
     x.textBaseline = "alphabetic";
-    x.font = "600 30px Cinzel, serif"; x.fillStyle = "#ffd36e"; gespatieerd("CERTIFICAAT VAN VOLTOOIING", P, 215, 7);
-    const lijn = x.createLinearGradient(P, 0, W - P, 0); lijn.addColorStop(0, "rgba(255,211,110,.6)"); lijn.addColorStop(1, "rgba(255,211,110,0)");
-    x.fillStyle = lijn; x.fillRect(P, 245, W - 2 * P, 2);
+    x.font = "600 30px Cinzel, serif"; x.fillStyle = "#9a6514"; gespatieerd("CERTIFICAAT VAN VOLTOOIING", P, 215, 7);
+    const lijn = x.createLinearGradient(P, 0, W - P, 0); lijn.addColorStop(0, "rgba(168,118,28,.7)"); lijn.addColorStop(1, "rgba(255,255,255,0)");
+    x.fillStyle = lijn; x.fillRect(P, 245, W - 2 * P, 3);
     x.font = "400 38px Sora, sans-serif"; x.fillStyle = MUTED; x.fillText(A.NAAM, P, 640);
     let fs = 128; const naam = String(c.naam || "").toUpperCase();
     do { x.font = "600 " + fs + "px Cinzel, serif"; fs -= 4; } while (x.measureText(naam).width > W - 2 * P && fs > 40);
@@ -87,8 +89,8 @@
     x.font = "400 28px Sora, sans-serif"; x.fillStyle = MUTED; x.fillText("Certificaatnummer", W - P, vy + 44);
     x.save(); x.translate(W / 2 - 75, vy - 65); x.scale(2.5, 2.5);
     x.strokeStyle = goud(0, 60); x.fillStyle = goud(0, 60); x.lineJoin = "round";
-    x.lineWidth = 0.7; x.stroke(new Path2D("M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z"));
-    x.save(); x.translate(30, 30); x.rotate(Math.PI / 4); x.translate(-30, -30); x.lineWidth = 0.45;
+    x.lineWidth = 0.9; x.stroke(new Path2D("M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z"));
+    x.save(); x.translate(30, 30); x.rotate(Math.PI / 4); x.translate(-30, -30); x.lineWidth = 0.6;
     x.stroke(new Path2D("M30 18 L30.6 29.4 L42 30 L30.6 30.6 L30 42 L29.4 30.6 L18 30 L29.4 29.4 Z")); x.restore();
     x.textAlign = "center"; x.font = "600 17px Cinzel, serif"; x.fillText("R", 19, 36); x.fillText("T", 41, 36);
     x.restore();
@@ -127,27 +129,28 @@
     const cert = await A.certCanvas(c, titel, 1);
     const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     const x = cv.getContext("2d");
-    x.fillStyle = "#0e0820"; x.fillRect(0, 0, W, H);
+    const bg = x.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, "#f7fbff"); bg.addColorStop(1, "#e3f2ff");
+    x.fillStyle = bg; x.fillRect(0, 0, W, H);
     x.save(); x.translate(W / 2, 0); x.scale(1, 0.9);
     const gl = x.createRadialGradient(0, 0, 0, 0, 0, W);
-    gl.addColorStop(0, "rgba(155,92,255,.38)"); gl.addColorStop(0.75, "rgba(155,92,255,0)");
+    gl.addColorStop(0, "rgba(124,200,255,.45)"); gl.addColorStop(0.75, "rgba(255,255,255,0)");
     x.fillStyle = gl; x.fillRect(-W / 2, 0, W, W); x.restore();
-    [[130, 300, 2, "#fff", .5], [850, 170, 2, "#fff", .45], [670, 520, 3, "#ffd36e", .6], [90, 900, 2, "#fff", .35], [980, 1010, 2, "#fff", .4], [270, 1700, 2, "#fff", .4], [930, 1560, 2, "#fff", .45], [440, 1790, 3, "#c49bff", .6], [760, 1840, 2, "#fff", .3]]
+    [[130, 300, 3, "#a8761c", .7], [850, 170, 3, "#2f7fbf", .7], [670, 520, 4, "#a8761c", .8], [90, 900, 3, "#2f7fbf", .6], [980, 1010, 3, "#a8761c", .6], [270, 1700, 3, "#2f7fbf", .6], [930, 1560, 3, "#a8761c", .7], [440, 1790, 4, "#2f7fbf", .8], [760, 1840, 3, "#a8761c", .5]]
       .forEach(([sx, sy, r, kl, a]) => { x.globalAlpha = a; x.fillStyle = kl; x.beginPath(); x.arc(sx, sy, r, 0, 7); x.fill(); });
     x.globalAlpha = 1; x.textBaseline = "alphabetic";
-    x.font = "600 36px Cinzel, serif"; x.fillStyle = "#ffd36e";
+    x.font = "600 36px Cinzel, serif"; x.fillStyle = "#9a6514";
     let cx = P; for (const ch of "✦ " + A.NAAM.toUpperCase()) { x.fillText(ch, cx, 430); cx += x.measureText(ch).width + 8; }
-    x.font = "800 128px Sora, sans-serif"; x.fillStyle = "#f3eeff"; x.fillText("Ik heb mijn", P - 4, 580);
-    const g = x.createLinearGradient(0, 610, 0, 730); g.addColorStop(0, "#fff3c4"); g.addColorStop(0.45, "#f0c96a"); g.addColorStop(1, "#b8862f");
+    x.font = "800 128px Sora, sans-serif"; x.fillStyle = "#16365e"; x.fillText("Ik heb mijn", P - 4, 580);
+    const g = x.createLinearGradient(0, 610, 0, 730); g.addColorStop(0, "#c99a3e"); g.addColorStop(0.5, "#a8761c"); g.addColorStop(1, "#6e4c0e");
     x.fillStyle = g; x.fillText("AI-certificaat.", P - 4, 716);
     const kw = 880, kh = kw * 1414 / 2000;
     x.save(); x.translate(W / 2, 1130); x.rotate(-4 * Math.PI / 180);
-    x.shadowColor = "rgba(255,211,110,.35)"; x.shadowBlur = 110;
-    x.fillStyle = "#0e0820"; x.fillRect(-kw / 2, -kh / 2, kw, kh);
+    x.shadowColor = "rgba(22,54,94,.22)"; x.shadowBlur = 90; x.shadowOffsetY = 20;
+    x.fillStyle = "#fff"; x.fillRect(-kw / 2, -kh / 2, kw, kh);
     x.shadowColor = "transparent"; x.drawImage(cert, -kw / 2, -kh / 2, kw, kh);
-    x.strokeStyle = "rgba(255,211,110,.6)"; x.lineWidth = 2; x.strokeRect(-kw / 2, -kh / 2, kw, kh);
+    x.strokeStyle = "rgba(168,118,28,.6)"; x.lineWidth = 2; x.strokeRect(-kw / 2, -kh / 2, kw, kh);
     x.restore();
-    x.font = "400 36px Sora, sans-serif"; x.fillStyle = "#b3a9cc";
+    x.font = "400 36px Sora, sans-serif"; x.fillStyle = "#4f6b8c";
     x.fillText("Haal die van jou op " + A.SITE.replace("https://", "") + "/academy", P, 1600);
     return cv;
   };
