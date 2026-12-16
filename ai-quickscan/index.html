@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-quickscan | Ritesh Tikai</title>
+<meta name="description" content="Doe de AI-quickscan: negen korte vragen en je ziet waar je staat met AI en wat je eerste stap is. Vrijblijvend, klaar in twee minuten.">
+<link rel="canonical" href="https://riteshtikai.com/ai-quickscan/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ritesh Tikai">
+<meta property="og:title" content="AI-quickscan | Hoe ver ben jij met AI?">
+<meta property="og:description" content="Negen korte vragen. Daarna zie je waar je staat met AI en wat je eerste stap is.">
+<meta property="og:url" content="https://riteshtikai.com/ai-quickscan/">
+<meta property="og:image" content="https://riteshtikai.com/media/og.jpg?v=2">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/media/icon-192.png?v=2">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#f7fbff">
+<script src="/meting.js?v=1" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#f7fbff;--surface:#fff;--ink:#16365e;--muted:#4f6b8c;--line:#dbe7f3;--goud:#9a6514;--goud-d:#74490a;--blauw:#24689f;--lb:#7cc8ff;
+    --gs:linear-gradient(100deg,#fff3c4 0%,#ffd36e 28%,#e9b44c 55%,#b8862f 78%,#ffe39a 100%)}
+  *{box-sizing:border-box;margin:0}
+  html{color-scheme:light}
+  body{background:radial-gradient(60% 50% at 85% 0%,rgba(124,200,255,.22),transparent 70%),var(--bg);color:var(--ink);font:17px/1.55 Sora,system-ui,sans-serif;min-height:100vh}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--blauw);outline-offset:3px;border-radius:10px}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px 80px}
+  header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+  header.top svg{width:52px;height:52px;display:block}
+  header.top nav a{margin-left:24px;color:var(--muted);text-decoration:none;font-weight:600}
+  header.top nav a:hover{color:var(--ink)}
+  @media (max-width:700px){header.top nav a:not(.blijf){display:none}}
+
+  main{max-width:720px;margin:0 auto;padding-top:18px}
+  .kicker{font-family:Cinzel,serif;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--goud);font-size:14px}
+  h1{font-size:clamp(32px,5.2vw,54px);font-weight:800;letter-spacing:-.035em;line-height:1.06;margin:12px 0 12px;text-wrap:balance}
+  h1:focus{outline:none}
+  .uitleg{color:var(--muted);font-size:18px;max-width:52ch}
+
+  /* voortgang */
+  .voortgang{display:flex;justify-content:space-between;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:8px}
+  .balk{height:6px;border-radius:99px;background:#e3edf7;overflow:hidden;margin-bottom:38px}
+  .balk i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#e9b44c,#a8761c);transition:width .35s ease}
+
+  /* antwoorden */
+  .opties{display:grid;gap:10px;margin-top:28px}
+  .optie{display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:14px 18px;min-height:60px;cursor:pointer;transition:border-color .15s,background .15s,transform .15s}
+  .optie:hover{border-color:var(--lb);background:#f2f8fe}
+  .optie:active{transform:scale(.995)}
+  .optie .nr{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:var(--goud-d);border:1.5px solid #dcb86a;background:#fff6dc}
+  .optie b{display:block;font-weight:600;font-size:17px}
+  .optie small{display:block;color:var(--muted);font-size:14.5px;line-height:1.4}
+  .optie[aria-pressed=true],.optie[aria-pressed=true]:hover{border-color:#b8862f;background:#fff6dc}
+  .optie[aria-pressed=true] .nr{background:linear-gradient(135deg,#ffe9a8,#e9b44c);border-color:transparent;color:#3d2804}
+  .optie:disabled{opacity:.5;cursor:not-allowed}
+
+  .onder{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:26px;font-size:14px;color:var(--muted)}
+  .terug{font:600 15px Sora,sans-serif;color:var(--ink);background:none;border:0;padding:10px 4px;cursor:pointer;border-radius:8px}
+  .terug:hover{color:var(--goud-d)}
+  .knop{display:inline-flex;align-items:center;gap:10px;font:800 17px Sora,sans-serif;text-decoration:none;border:0;border-radius:14px;padding:15px 24px;cursor:pointer;color:var(--ink);background:var(--gs);background-size:200% 100%;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 0 rgba(90,59,0,.25),0 12px 24px -14px rgba(22,54,94,.5);transition:transform .2s,background-position .4s}
+  .knop:hover{transform:translateY(-2px);background-position:100% 50%}
+  .knop:disabled{opacity:.45;cursor:not-allowed;transform:none}
+  .knop.licht{background:#fff;box-shadow:inset 0 0 0 1.5px #cfe0f0;font-weight:600}
+  .knop.licht:hover{box-shadow:inset 0 0 0 1.5px #b8862f}
+
+  /* start */
+  .punten{list-style:none;padding:0;margin:26px 0 30px;display:flex;flex-wrap:wrap;gap:10px 28px}
+  .punten li{padding-left:24px;position:relative;font-size:15px;color:var(--muted);line-height:1.35}
+  .punten li::before{content:"✦";position:absolute;left:0;top:0;color:var(--goud)}
+  .punten b{display:block;color:var(--ink);font-size:16px}
+
+  /* uitslag */
+  .niveaus{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:26px 0 8px}
+  .niveaus li{padding-top:12px;border-top:6px solid #e3edf7;font-size:14px;font-weight:600;color:var(--muted)}
+  .niveaus li.bereikt{border-top-color:#e9b44c}
+  .niveaus li.nu{border-top-color:#a8761c;color:var(--ink);font-weight:800}
+  .kaarten{display:grid;gap:14px;margin-top:30px}
+  .kaart{background:radial-gradient(120% 80% at 85% 0%,rgba(124,200,255,.14),transparent 60%),#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:0 1px 2px rgba(22,54,94,.05),0 16px 32px -24px rgba(22,54,94,.3)}
+  .kaart.goud{background:radial-gradient(120% 80% at 85% 0%,rgba(233,180,76,.16),transparent 60%),#fff;border-color:rgba(176,122,28,.35)}
+  .kaart h2{font-size:20px;font-weight:800;letter-spacing:-.01em;margin:6px 0 8px}
+  .kaart p{color:var(--muted)}
+  .kaart ol{margin:0;padding-left:22px;color:var(--muted);display:grid;gap:8px}
+  .kaart ol b{color:var(--ink);font-weight:600}
+  .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+
+  .scherm{animation:in .3s ease-out}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}}
+  @media (max-width:560px){.niveaus{grid-template-columns:1fr 1fr}.onder .tip{display:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  footer{max-width:720px;margin:70px auto 0;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a href="/" aria-label="Ritesh Tikai, naar de homepage"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c99a3e"/><stop offset=".45" stop-color="#a8761c"/><stop offset="1" stop-color="#6e4c0e"/></linearGradient></defs><text x="19" y="36" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="17" fill="url(#gl)">R</text><text x="41" y="36" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="17" fill="url(#gl)">T</text><path d="M30 2 L31.4 28.6 L58 30 L31.4 31.4 L30 58 L28.6 31.4 L2 30 L28.6 28.6 Z" fill="none" stroke="url(#gl)" stroke-width=".7"/></svg></a>
+    <nav aria-label="Hoofdmenu"><a href="/">Home</a><a href="/ai-audit/" class="blijf">AI-audit</a><a href="/ai-nieuws/">AI-nieuws</a><a href="/#contact">Contact</a></nav>
+  </header>
+
+  <main id="scan" aria-live="polite"></main>
+  <footer>© 2026 Ritesh Tikai</footer>
+</div>
+
+<script>
+(() => {
+  // Vragen. "punten" telt mee voor het niveau (0 tot 3). Zonder punten is de vraag alleen voor het advies.
+  const VRAGEN = [
+    { id:"grootte", v:"Hoe groot is je bedrijf?", u:"Een zzp'er pakt AI anders aan dan een team van vijftig.",
+      o:[["Alleen ik","Zzp'er of eenmanszaak"],["2 tot 10 mensen"],["11 tot 50 mensen"],["Meer dan 50 mensen"]] },
+    { id:"rol", v:"Wat is jouw rol?", u:"Dan krijg je stappen die je zelf in gang kunt zetten.",
+      o:[["Eigenaar of directie"],["Leidinggevende"],["Medewerker"],["Iets anders"]] },
+    { id:"taak", v:"Welke taak kost je nu de meeste tijd?", u:"Voor deze taak krijg je straks een concreet idee.",
+      o:[["Mail en klantvragen"],["Offertes en rapporten"],["Planning en administratie"],["Marketing en teksten"],["Zoeken in eigen documenten"],["Dat weet ik nog niet"]] },
+    { id:"gebruik", punten:true, v:"Hoe vaak gebruik je AI nu?", u:"Kies wat het dichtst bij de waarheid ligt.",
+      o:[["Nog nooit"],["Af en toe","Een losse vraag als ik eraan denk"],["Elke week","Voor een paar vaste taken"],["Elke dag","Het hoort bij mijn werk"]] },
+    { id:"tools", punten:true, v:"Met welke AI-tools werk je?", u:"Denk aan ChatGPT, Claude, Copilot of Gemini.",
+      o:[["Met geen enkele"],["Gratis versies","Ieder op een eigen account"],["Een mix","Niemand weet precies wie wat gebruikt"],["Een betaald zakelijk account","Voor mij of voor het hele team"]] },
+    { id:"afspraken", punten:true, v:"Heb je afspraken over wat wel en niet in AI mag?", u:"Bijvoorbeeld welke klantgegevens je er nooit in zet.",
+      o:[["Nee, nog niet"],["Een paar losse afspraken"],["Ja, maar bijna niemand kent ze"],["Ja, en iedereen houdt zich eraan"]] },
+    { id:"leren", punten:true, v:"Hoe leer je met AI werken?", u:"Geldt voor jou en, als je die hebt, voor je team.",
+      o:[["Daar is niets voor geregeld"],["Iedereen zoekt het zelf uit"],["Een deel heeft een training gehad"],["Iedereen weet hoe het werkt in het eigen werk"]] },
+    { id:"houding", punten:true, v:"Hoe kijken jullie naar AI?", u:"AI werkt pas als mensen er zin in hebben.",
+      o:[["Afwachtend of onzeker"],["Een paar voorlopers","De rest kijkt toe"],["Nieuwsgierig","We willen aan de slag en zoeken houvast"],["Enthousiast","We gebruiken het en delen wat werkt"]] },
+    { id:"grip", max:2, v:"Waar wil je als eerste grip op?", u:"Kies er maximaal twee.",
+      o:[["Tijd besparen"],["Mijn team op weg helpen"],["Duidelijke afspraken"],["Veilig werken met klantgegevens"],["De juiste tools kiezen"],["De regels rond AI"]] }
+  ];
+  const IDEE = [
+    "Laat AI een conceptantwoord schrijven op je tien meest gestelde klantvragen. Jij leest na en verstuurt.",
+    "Maak één vaste opzet en laat AI je aantekeningen omzetten naar een eerste versie van je offerte of rapport.",
+    "Laat AI je overleggen samenvatten, met per persoon wat er moet gebeuren en wanneer.",
+    "Leg je toon vast in één voorbeeldtekst en laat AI daar je posts en nieuwsbrieven op baseren.",
+    "Zet je handboeken en oude offertes in één AI-assistent die antwoordt en erbij zegt waar het staat.",
+    "Schrijf een week lang op welke taken je herhaalt. De taak die het vaakst terugkomt is je eerste kans."
+  ];
+  const STAP = [
+    ["Meet één taak","Kies één taak en houd een week bij hoeveel tijd AI je scheelt."],
+    ["Plan een proefuur","Laat iedereen in één uur een eigen taak met AI proberen en deel wat werkt."],
+    ["Zet het op één A4","Schrijf op welke tools mogen en welke gegevens er nooit in gaan."],
+    ["Werk met een zakelijk account","Zet in de instellingen uit dat de tool leert van wat jij invoert."],
+    ["Begin met één tool","Eén tool die iedereen kent werkt beter dan vijf losse."],
+    ["Breng je gebruik in kaart","Noteer waar je AI inzet en zorg dat iedereen de basis kent."]
+  ];
+  const NIVEAU = [
+    ["Starter","Je staat aan het begin. Dat is een prima plek: je kunt meteen goed beginnen."],
+    ["Verkenner","Je probeert al dingen uit. Nu is het moment om er lijn in te brengen."],
+    ["Bouwer","AI helpt je al echt. De winst zit in vaste werkwijzen en afspraken."],
+    ["Voorloper","AI hoort bij je werk. Jouw kansen zitten in maatwerk en automatiseren."]
+  ];
+
+  const el = document.getElementById("scan");
+  const antw = {};            // id -> index, of lijst met indexen bij meerkeuze
+  let stap = -1;              // -1 start, 0..n-1 vragen, n uitslag
+  const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+  function toon() {
+    if (stap < 0) return start();
+    if (stap >= VRAGEN.length) return uitslag();
+    const q = VRAGEN[stap], meer = !!q.max, gekozen = antw[q.id];
+    const over = VRAGEN.length - stap, min = over > 6 ? "Nog 2 min" : over > 3 ? "Nog 1 min" : "Bijna klaar";
+    el.innerHTML = `<div class="scherm">
+      <div class="voortgang"><span>Vraag ${stap + 1} van ${VRAGEN.length}</span><span>${min}</span></div>
+      <div class="balk" role="progressbar" aria-label="Voortgang" aria-valuemin="0" aria-valuemax="${VRAGEN.length}" aria-valuenow="${stap}"><i style="width:${stap / VRAGEN.length * 100}%"></i></div>
+      <h1 id="vraag" tabindex="-1">${esc(q.v)}</h1>
+      <p class="uitleg">${esc(q.u)}</p>
+      <div class="opties" role="group" aria-labelledby="vraag">${q.o.map((o, i) => {
+        const aan = meer ? (gekozen || []).includes(i) : gekozen === i;
+        return `<button class="optie" type="button" data-i="${i}" aria-pressed="${aan}"><span class="nr" aria-hidden="true">${i + 1}</span><span><b>${esc(o[0])}</b>${o[1] ? `<small>${esc(o[1])}</small>` : ""}</span></button>`;
+      }).join("")}</div>
+      <div class="onder"><button class="terug" type="button" id="terug">← Vorige</button>
+        ${meer ? `<span id="teller"></span><button class="knop" type="button" id="verder">Naar je uitslag <span aria-hidden="true">→</span></button>`
+               : `<span class="tip">Kies een antwoord. De cijfertoetsen werken ook.</span>`}</div></div>`;
+    el.querySelectorAll(".optie").forEach(b => b.onclick = () => kies(+b.dataset.i));
+    el.querySelector("#terug").onclick = () => { stap--; toon(); };
+    if (meer) { el.querySelector("#verder").onclick = () => { stap++; toon(); }; meerkeuze(); }
+    el.querySelector("#vraag").focus({ preventScroll: true });
+    window.scrollTo({ top: 0 });
+  }
+
+  function meerkeuze() {
+    const q = VRAGEN[stap], lijst = antw[q.id] || [];
+    el.querySelectorAll(".optie").forEach(b => {
+      const aan = lijst.includes(+b.dataset.i);
+      b.setAttribute("aria-pressed", aan);
+      b.disabled = !aan && lijst.length >= q.max;
+    });
+    el.querySelector("#teller").textContent = `${lijst.length} van ${q.max} gekozen`;
+    el.querySelector("#verder").disabled = lijst.length === 0;
+  }
+
+  function kies(i) {
+    const q = VRAGEN[stap];
+    if (i < 0 || i >= q.o.length) return;
+    if (q.max) {
+      const lijst = antw[q.id] || (antw[q.id] = []), p = lijst.indexOf(i);
+      if (p > -1) lijst.splice(p, 1); else if (lijst.length < q.max) lijst.push(i);
+      return meerkeuze();
+    }
+    antw[q.id] = i;
+    el.querySelectorAll(".optie").forEach(b => b.setAttribute("aria-pressed", +b.dataset.i === i));
+    setTimeout(() => { stap++; toon(); }, 220);
+  }
+
+  function start() {
+    el.innerHTML = `<div class="scherm">
+      <p class="kicker">✦ AI-quickscan</p>
+      <h1 id="vraag" tabindex="-1">Hoe ver ben jij met AI?</h1>
+      <p class="uitleg">Negen korte vragen. Daarna zie je waar je staat en wat je eerste stap is.</p>
+      <ul class="punten"><li><b>2 minuten</b>Negen vragen, geen typwerk</li><li><b>Vrijblijvend</b>Je uitslag zie je direct</li><li><b>Praktisch</b>Een idee dat je deze week toepast</li></ul>
+      <button class="knop" type="button" id="begin">Start de scan <span aria-hidden="true">→</span></button></div>`;
+    el.querySelector("#begin").onclick = () => { stap = 0; toon(); };
+  }
+
+  function uitslag() {
+    const meet = VRAGEN.filter(q => q.punten), score = meet.reduce((s, q) => s + (antw[q.id] || 0), 0), max = meet.length * 3;
+    const n = score <= 4 ? 0 : score <= 8 ? 1 : score <= 12 ? 2 : 3;
+    const stappen = (antw.grip || []).slice().sort().map(i => STAP[i]);
+    el.innerHTML = `<div class="scherm">
+      <div class="voortgang"><span>Klaar</span><span>Je uitslag</span></div>
+      <div class="balk" role="progressbar" aria-label="Voortgang" aria-valuemin="0" aria-valuemax="${VRAGEN.length}" aria-valuenow="${VRAGEN.length}"><i style="width:100%"></i></div>
+      <p class="kicker">✦ Jouw niveau</p>
+      <h1 id="vraag" tabindex="-1">Je bent een ${NIVEAU[n][0]}</h1>
+      <p class="uitleg">${NIVEAU[n][1]}</p>
+      <ol class="niveaus" aria-label="Niveau ${n + 1} van 4, score ${score} van ${max}">${NIVEAU.map((x, i) => `<li class="${i === n ? "nu" : i < n ? "bereikt" : ""}"${i === n ? ' aria-current="true"' : ""}>${x[0]}</li>`).join("")}</ol>
+      <div class="kaarten">
+        <section class="kaart goud"><p class="kicker">✦ Je eerste kans</p><h2>${esc(VRAGEN[2].o[antw.taak ?? 5][0])}</h2><p>${IDEE[antw.taak ?? 5]}</p></section>
+        <section class="kaart"><p class="kicker">✦ Je volgende stappen</p><h2>Hier begin je mee</h2><ol>${stappen.map(s => `<li><b>${s[0]}.</b> ${s[1]}</li>`).join("")}</ol></section>
+      </div>
+      <div class="ctas"><a class="knop" href="/#contact">Bespreek je uitslag met mij <span aria-hidden="true">→</span></a><button class="knop licht" type="button" id="opnieuw">Doe de scan opnieuw</button></div></div>`;
+    el.querySelector("#opnieuw").onclick = () => { Object.keys(antw).forEach(k => delete antw[k]); stap = -1; toon(); el.querySelector("#vraag").focus(); };
+    el.querySelector("#vraag").focus({ preventScroll: true });
+    window.scrollTo({ top: 0 });
+  }
+
+  document.addEventListener("keydown", e => {
+    if (stap < 0 || stap >= VRAGEN.length || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (/^[1-9]$/.test(e.key)) { e.preventDefault(); kies(+e.key - 1); }
+  });
+  toon();
+})();
+</script>
+</body>
+</html>
