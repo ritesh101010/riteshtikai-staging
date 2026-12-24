@@ -79,6 +79,39 @@
 <script src="/academy/config.js?v=1"></script>
 <script src="/academy/academy.js?v=9"></script>
 <link rel="stylesheet" href="/goud.css?v=8">
+<style id="admin-nachtblauw">
+/* Admin: nachtblauwe blokken met witte tekst, zodat alles leesbaar is op de lichte site */
+.paneel{background:linear-gradient(160deg,#1b426f 0%,#122d50 100%)!important;border-color:#122d50!important;box-shadow:0 14px 28px -22px rgba(0,0,0,.45);color:#fff}
+.paneel h2{color:#fff!important}
+.paneel .muted,.paneel .leeg,.lijst li span,.trechter li span,.weken span{color:#dbe7f5!important}
+.paneel p.muted[style*="11px"]{font-size:12px!important}
+.lijst li b,.trechter li b,.staven b{color:#fff!important}
+.lijst li i{background:rgba(255,255,255,.18)!important}
+.lijst li i::after{background:#8fd0ff!important}
+.lijst.geel li i::after{background:#ffd36e!important}
+.trechter li i{background:linear-gradient(90deg,#8fd0ff,#ffd36e)!important}
+.trechter li.let span,.trechter li.let b{color:#ffd36e!important}
+.staven{border-color:rgba(255,255,255,.3)!important}
+.staven i{background:linear-gradient(180deg,#8fd0ff,rgba(143,208,255,.35))!important}
+.staven.dag i:last-child{background:linear-gradient(180deg,#ffe39a,rgba(255,211,110,.45))!important}
+.hint{color:#ffd36e!important}
+.seg{background:#fff!important;border-color:#dbe7f3!important}
+.seg button{color:#3f587a}
+.seg button[aria-pressed="true"]{background:#16365e!important;color:#fff!important}
+.kpi em.neer{color:#b3261e!important}
+.paneel th{color:#dbe7f5!important;border-color:rgba(255,255,255,.22)!important}
+.paneel td{color:#fff;border-color:rgba(255,255,255,.14)!important}
+.paneel tr:hover td{background:rgba(255,255,255,.06)!important}
+.paneel .vg{background:rgba(255,255,255,.2)!important}
+.paneel .vg i{background:#8fd0ff!important}
+.paneel .cid{color:#ffd36e!important}
+.paneel .weg{color:#ffb4ab!important}
+.paneel td .muted{color:#dbe7f5!important}
+.paneel details.menu summary{border-color:rgba(255,255,255,.4)!important;color:#fff}
+details.menu div{background:#fff!important;border-color:#dbe7f3!important;box-shadow:0 12px 30px rgba(0,0,0,.25)!important}
+details.menu button,details.menu a{color:#16365e!important}
+details.menu .rood{color:#b3261e!important}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#f0c96a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
