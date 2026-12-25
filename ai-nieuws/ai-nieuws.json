@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T11:58:52.495358+00:00",
+ "bijgewerkt": "2026-12-25T11:50:33.423707+00:00",
  "categorieen": [
   {
    "id": "grappig",
@@ -7,16 +7,34 @@
    "kort": "Grappig",
    "berichten": [
     {
+     "titel": "FLIPATIC VIDEO. OpenAI deelt foto’s van het groepshuwelijk van zijn AI-agents (en probeert bizar gedrag te verklaren)",
+     "bron": "Nieuwsblad",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWElleVVGN201ckdXaEtXeWE5VkloNHpaNnN4eWIzOG5kUVM1N0Z2Nm9MelUxSTY1dnNrdTRocEVjcFBOWnJvMTV4Yy1QZ0hEXzJaTmlqMWFzVzZfaUFNTEZNOUpQRnI2QWduMmNBU3lQUXg4cFpLM3NpaWxUUHNUUHM0RjNxMkZ6WTBmZTZrMWEyWjFQcVI0WVQzNzNkb1pWUTcwUjNXcFNfbWF1Q3ZJY0NLb3VoTUJNTzk4VndpTnNySEo1NVdQQW80SUp3UnFQWElvdnBCdnBCWWVKc3hlNUxfdTE4ZWtUNndIdFI3dlQtMmlFREQ1cUIxNA?oc=5",
+     "datum": "2026-12-25T10:47:15+00:00"
+    },
+    {
+     "titel": "Aan zelfspot geen gebrek: Dirk van Duijvenbode plaatst hilarisch AI-beeld na uitschakeling op WK darten",
+     "bron": "De Telegraaf",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcUNUMFN5a3dhNy1ERzFFOVQ0TXk4cWZuNTlRZkNKYTkzVXM1NFRLbFUzNGQwUG5JVDhQRzRlM3F0VlN0bEFsVmE2eWNybWlNdUNRdVMzOEhRSmFYWHBQUW01d3FBNEpPemI1N0NKYWRMZHI5WEtQMFVBTDZMVnNuRXBmbU12bTJ5ZGxyaEkzSllzdWQ4Z0pUMXdIT29ZMkh4REFYbmkwTGNfTENkOEhSRUY3Zzg1aVVzUTRxMGVjUDBOZHB3LWJCSV9QVlZSZExLeVg3VDBpNFE3Ymp2bzhZcmtMZWhGckFTUmc?oc=5",
+     "datum": "2026-12-24T19:43:07+00:00"
+    },
+    {
+     "titel": "Artificial review: Luca Guadagnino's AI cautionary tale would be hilarious if it weren't also terrifying",
+     "bron": "Roger Ebert",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1Wdm40VWV4NUd4dVJWYXlUNVdYdzZESEE5VVBWdm5ZYllSdmpQandqekpvMFc2MTZNV01KTGJmRVV0YkxRSld3RmdSNjJzZjhxM1c4WEFpWVJQa0NwbE00Si1UaU1uVm5TQVdIVC0tdndSTVhtenlzNzJXS00yRENLM05OaVUxYWUwdTEyblBPZ3VqQjlDV2ZhQVltTXFqNndQM0ZUdTVHUlJmbkl4a2lldw?oc=5",
+     "datum": "2026-12-23T17:19:06+00:00"
+    },
+    {
      "titel": "Jericho Rosales warns against AI misuse after fake dance video goes viral",
      "bron": "Philstar.com",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1NSbDI0ZnZFN05iNGpaX0FJVE4zakprbXdfU29CWjg1ZEJFWDh3aXRCSWhiQ1JLODdVRmc5V1RzU1ZNTjJIZXRKb25qTGRYV0ptUGFOVkpiVWp2bVRTY3pVVWo5YTRMMVBlSzVhWUlPb2VCYmNOVURId1FXVjFBQlIySUNHcTlDbXRhQTYxUzdHSndBOERLS1FmVElmWlh5MDBWM3Npc3hSSDcxUzMxbTdpZ3pQaXdkVVlkWlhESi1nUUdYMmctZzJMWdIB0gFBVV95cUxPeGNlU1F4bzg4TFRFdk9JUWJfY09neUo2R0VSZDVYdUxFeVpGUk5tdUNJLWNDbXFtYnoxOWx5MlVDdXNZa2pqRHBSc3Z6YnB2cU9hRjlXZVpNUHRyRWZiTDVodjJXYTFZQ1Z1LWFxZU5vdzIyOUQ5SFNucUtFS1IzXzR2UjljMklTQlFIZVlJanR1dlFqWnhpczlidHQ5aUtQcnloMER3RmtLaTdOT0l5OVZmZVFqeVNqdFA5VkxkT0IxVzctZC1pdjBPTGFIdGpmTFE?oc=5",
      "datum": "2026-12-23T04:51:00+00:00"
     },
     {
-     "titel": "Sportico: Washington State’s panned AI content deal began with blunder",
-     "bron": "SuperWest Sports",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcnA1clVKSmFHQUkwaEc1dWdqODg5dDBPbnZIOUJYRzFLTXVSUlV0VTJNYnNfdjV3cmFWS1doR21ucTZXb1pJSVJjR2RYRkVzSndva1hVbzY1aTh1UEo2NmdBQjlCZFh0YklHWS1YNnFIZU9LcTZTQjhPZ1lGd2xWVUtlSXE0VERsUElnbUhHZDltOEhLYVFNZ0dJNUVNUQ?oc=5",
-     "datum": "2026-12-23T01:17:57+00:00"
+     "titel": "Washington State’s Panned AI Content Deal Began With Blunder",
+     "bron": "Sportico.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUxMOWpZeWRFTHltQ08wNTJzVVFTclFGVzNLX0I5Z09QeVdNdEV2R0l1NlhyUmZsUVF0X2JNMUIwSkc2ckoxbEJ4MlB3TFo3Y1pEN0dMSm52d0NOYnZQTV96cDJlYU9fUnRlWVV4S2w3bHJRNFlNcmZNVVo3Qm9wZTZrbkgzTnNhUTBTMmtsYUREdlUyZUl3Rm1CTEVfVTFMUWExOXFtVE9DWU5XY2lr?oc=5",
+     "datum": "2026-12-22T19:04:24+00:00"
     }
    ]
   },
@@ -26,40 +44,40 @@
    "kort": "Nederland",
    "berichten": [
     {
-     "titel": "Meta-bril in Nederland aan banden gelegd: rechter verbiedt verkoop",
-     "bron": "De Telegraaf",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1B5MGNTcUwwT3VraXZZbXBJTVdURFpIYTlUYXBmcTRQd0tQUnRwLW5BeDBKQ3liVXJ6YUpqQUJQTEp4T1Y3bFBSSml3MlpTZ0lYQ24wQlpaa04tVFBISUVYeThkRmpRTDBydjdGdDU4b3BkU1NTMEhIZmNZWjE1ZUxhTGRmZUxoRktadzQxYVJkY3pDZzFkS1V2ckNTdUc5X0hNS2lIUnBXRlZxUE9JT0ljZzZrWWM?oc=5",
-     "datum": "2026-12-24T11:44:18+00:00"
+     "titel": "TNO bouwt extra controle voor AI in zelfrijdende auto’s",
+     "bron": "AI Wereld",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WVkFMRUZ6azRPQUMwZUlFMnlqU1dGcktnb1NLV0xpaUlFbVJ1Y01lczdMd3RMcEJkM242V3FjZXhLc1prMGpYLVlqaGZvTVVqOVAtelRsZHdnWEhFdzlyckpoeXJrNHdOTTltTFlYblJlZk0tbkRNY0U2Zw?oc=5",
+     "datum": "2026-12-25T07:50:00+00:00"
     },
     {
-     "titel": "Dreigt Nederland zijn digitale koppositie te verliezen in het AI-tijdperk?",
-     "bron": "ICT/Magazine",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVNYZC15dV9sQktzVDBSTUs3SzZDY2t4a29tUVZRX3VMa2dxQWg0c29Zd21iWmVIVEk2Q1dXQkJ5cEVaWGFMS0VMbGlXSDVYNXRHMms0ZC1Sc3gxeGZHbXlHcGlNSmJjVEZ0YXJLcTJzOVRoRzQzM1ItamE2NUpIRXQ2MGtzUTBUcWdWYjFNcTJjSWdPYnQ4R25DNTAxdzlVYmdTUF96MDVEUnFUVkE?oc=5",
-     "datum": "2026-12-24T11:30:00+00:00"
+     "titel": "Nederland onderzoekt AI-speelgoed rond risico’s voor kinderen",
+     "bron": "Newsmonkey -",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnd1ZU04SVVUR2FGajRCZE9iN2ZPQUh1TF9hSTM5eTVLdDh2NHdtMEdkOWJ0cUVXRFA0cGs3UFYyR3FDbmpWZTg0LVp3NG5mcGVSdkpfRFF3bzU4c0x4ZUx1YXVsMThoNkFRVEsyZFB1OE5FNU5oSlNtbkQtUHA4TXBZZmxGSzl5aExN?oc=5",
+     "datum": "2026-12-25T06:00:29+00:00"
     },
     {
-     "titel": "Dagelijks AI-gebruik binnen een jaar verdubbeld, maar grote groep maakt zich zorgen over ontwikkelingen",
-     "bron": "Head Topics",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVZwd01XWTFPdDVDak1UemVRZm94TzRnT3FUYVJJdURIT01KTk90TGdCNk0wSF9NR0h5WC1CNWZrV2Q4M0VwR0hKanRMZVZVT0w3c1BiTzNhT1Z6azFwX25JRkpNN1oxTjBnMGVKWEJidTVpSS1aY09KaUowWDVYX2ZnUVgyQmhiQURPVWZlM2E2akIxVm1jTTVQTjFMY3M?oc=5",
-     "datum": "2026-12-24T07:13:00+00:00"
+     "titel": "AI in oktober 2026: Rijksmuseum, Deezer en het record van ASML",
+     "bron": "AI Wereld",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDlRbGtMclFvU0pWalBFZXREV0I0dmF5UXZYS1gzbTZReHZDVW5HdGJuQWJPcVg4bTkyc0hPSmxBVnRYaG5XbVBCb1A2WHJ0TndqenE1NUpQc3BJVEh4ZWJGWEltb1hDaEZJVlJNNjM5eXBDbUhaSzMyaldBR0tIUjFpeC0?oc=5",
+     "datum": "2026-12-25T06:00:00+00:00"
     },
     {
-     "titel": "Ondernemer Bart heeft honderden AI-agents om z'n leven te runnen: 'Ze doen van alles'",
-     "bron": "Head Topics",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMW5pclJqNzYyVUYwQ21KbFpaTEZkNVVRQTY2dTNBQ1VldF9fS2p4T1FEWmxaY1pHNENTaWpUX0ZkRnRfbU5mX1cxTGxiS0NtcElOMmxqTmRGX0VMcWdhNTZsb1E2aWoyYXZXaDU3VlZYeHdsMDkwRDVOMFBHYVhWYVh6aGZHVWxiOVZKUGhycFlUMDBuUjBYeTNJZElDQQ?oc=5",
-     "datum": "2026-12-24T07:13:00+00:00"
+     "titel": "Alle grote cyberaanvallen en hacks in Nederland in 2026: het overzicht",
+     "bron": "BusinessWise",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLV9fNXNWWkVkcHFTaG9WSVFLa01BSzhHY2tLcGkzbXFLY09vcXBTWWgyQTduTXgtOGFyQlI1amdMblFTeUFSRWxLWXJkYzB3dzZEQnUwcE9tR3I3U1BBa1ZELU1YNjc4SVhWNTRSWXg2eGVhbWJEVjJwaXFOU0RZUEpkc3hlNHRESUxaZHJhRWtFeWkwcVE?oc=5",
+     "datum": "2026-12-25T03:56:04+00:00"
     },
     {
-     "titel": "Steun deze actie! Ai bril voor kinderen brandwonden help je mee",
-     "bron": "NPO 3FM",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUpMUm5OVGlLUTVHQlFZNmQzR0FiMG1Uc2tLUnJWV1ZRZEJ3bjFsLVY2SW9UdWpEQUZDSHpXZTd0T0cyd0trWHpIMk11dExJVWFJUEJVY0Y4Z0JJY2N3NkhWQmdFMlpRWjVoY1BUQmthb2YwQXNXOVQwWkp4dF9xTE9NLXZDVmFFME1PbTln?oc=5",
-     "datum": "2026-12-24T07:07:20+00:00"
+     "titel": "Israël sluit megadeal met Nederlands AI-bedrijf",
+     "bron": "Turkse Media",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fbWJmSEZRV2ZXR2NTX3hMb2xNODFoYWxtMDhCdzRKUFJxUDJmTkdPaE1RSFRuTmVlOGpzS2gzVDdEcGtLUjZvTmdRLXNXQkdVTHpJcmYwMUphVGhxc3NyaU9MX3V2TVJ4aFRydG0wVHM3VFBIVDBDZnVGRQ?oc=5",
+     "datum": "2026-12-24T20:02:35+00:00"
     },
     {
-     "titel": "IG&H zet AI-platform van Colos in voor strategische adviesprojecten",
-     "bron": "Consultancy.nl",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmE2RzRhVEJOeTZrdUMxZGt3eEVOcXMwMEkxc25SeEtiN0ZHVDBCLUlFbVRFWl9yNXBLRFJBaWFjTE5zSGdKRjVmUHZYX0VuVno3dVVkYk1EZkFKa2xSRGRFWXBYTldZUzdNSE52VG5fZ1p6X2dBZTFzLXlGd2RHX3JDT1Z3NU9fT2Y1SXg1TjE4OUNZV0pobFVVMmQwNzBFeWRKeFppYm8tUdIBrwFBVV95cUxPbkpFV2VreUV3RU5sVU8wTDBaVTIxUnVXNjJkalRjaTQ0cF9jRjlTam51U0lNMzhpSG1hbXZYWl9ZNHJ2WTZ5UFBtaWtteDRkM0pjT3pGa2p2YVdsN1NQU3VEN0UyS0hYQ0w4bUJldVRQMXNCX3VCc3pnbldkQk11bjJBbWZ6OXpiOWhXOW5uQ3Q4RXVhRzEwN0ZWSUZQd1Rod0ZSUnJ0MEhHXzAzdjdR?oc=5",
-     "datum": "2026-12-24T05:30:51+00:00"
+     "titel": "Nederland heeft de verkoop van de slimme brillen van Meta verboden vanwege privacybezwaren.",
+     "bron": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWRxU0MwcXFyLWx4YTByVXJYODZvdWJuRXh3eVdpdTYzb2lMd2ZhbGRTcFBmc1Y2SzBhRld4OU9hcWx5V21zZHF5eEFBbGx4MERweU5PSXpGMm5pZW9rYllYUGNkNzYtTG1ZeDNZOHl0VFhYeFVNaG5pMlFfZy1hZ2tCZ2pBZGhkZE9oTUtDX1E4LV84ajdSOGtDX25QdWFHLXc?oc=5",
+     "datum": "2026-12-24T16:31:57+00:00"
     }
    ]
   },
@@ -69,40 +87,40 @@
    "kort": "Internationaal",
    "berichten": [
     {
-     "titel": "OpenAI CEO Sam Altman calls for federal agency to oversee AI",
-     "bron": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMzZxODdjUVl5Nk9vWWktLUJkQ0RMUnE5aGIxREVSdGdYeF81TDdvekZjLXp1cTBBQzcxMFNBY2hEZEs4Q2Y5ZTMzd0d2MS1rS2w0aWJDYWNKSWR5SlVCNVBNdE9QcmFVbEJYTVZ5ZTBBVmw1T1RESGFZSk80bm9nY2tJN1RtY0VYZDNtSC1RUlhFLXUweklHUFJ1MG11TzIzcTJjanpn?oc=5",
-     "datum": "2026-12-24T11:25:32+00:00"
+     "titel": "Anthropic Faces Claude Cancellations Over Opus 5.6 Research Limits",
+     "bron": "ClashReport",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXy1BcUwtOGFUNUUwY3pETFI1c2dzS3AtcTFJX2V3dDNTQWIwSmU2T0xlU2pZTXpjUUZjMEl3b2FSOW4xQUU0bFZjaWV6SmNtcUJyVy1jVHN1MzRRZVhLdU4tNlotVUo2ZEFmYXF0Tmp1TjRVekJadW45eDVLWHhEQnl0VDI2UGl6czZuYndaY2JlUGUwVU85VEF4SlhaTHZsNWM4aF9PNGxyOExqbE15MFFtdG8zV2pwd2hpVHZFVHo?oc=5",
+     "datum": "2026-12-25T11:45:00+00:00"
     },
     {
-     "titel": "Fujitsu to support Google Cloud air-gapped playbook for offline AI and sovereign cloud workloads",
-     "bron": "Telecompaper",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaW9VN0FDdWNJa3JxM0NSTlFoRDhpZlp6UTlTb2dLSTYyVC1nRkEySDdRczZSTmpZTldWWVRqaC1FWkNyYkhPbUVJUzhNa1FLamdUTGNXdF93TXVPYktKUTF4QnJrU3ZfMWs0UHJTeWlqOTA1Z3BwYVZIU1hPWmdzUk1rTmExdE1BdE1wUXlKWk5qLW1oQjlrdzk1X3dNSG11N3RuR3dBZFRFWm52SmRlT0ROTXZOWkJock5Zd3VWUWdiNlRZT3RSLUtqcnprbGQtTEhZVGxR?oc=5",
-     "datum": "2026-12-24T11:21:20+00:00"
+     "titel": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing shows",
+     "bron": "Business Insider",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
+     "datum": "2026-12-25T11:23:00+00:00"
     },
     {
-     "titel": "Microsoft Command Line’s Top 2026 Stories: AI Coding Agents, Decision Models and Governance",
-     "bron": "Windows Forum",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkFUTFBFLWZFcThKOS1zVmU5cXdTNUgyc0F4VmpYUjVaZXlPSGw5N0xCWmk3X2lJZlJJRTlBOTNCU3d0RWJmZy1zOHdJOEhxNTBrNzZJU0dyYWpXYTVtX1BKNGp2QUZ5blBZa2VtVWkzblUzdmU5SHAxWjVXam1UVGVPdzdKVzFZM1RvZzYtZlRjRmt3dERidUNyZ0h3VTFFZzN2VUhRRlZWZ0xTMnhtdThDOWk0emVxUUZVamh4ZEtORFdB?oc=5",
-     "datum": "2026-12-24T11:12:50+00:00"
+     "titel": "Amazon said to consider AI cooperation with Meta, OpenAI",
+     "bron": "Breakingthenews.net",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnotV1ZsWWZSVVh1YTJQMDBxVzFzdGJBSlNfUzhvbThvZUo4d0FpTGFFOGl0Tkd4NzFOTHk2MEpSS0t1a0xLQlNodW9oQ3VmNHl1U3Q2RW9oQ3Q0SExGSmI4MjNKc1FsdVo4QmJQdjNwYlpjOVJmbzFtcE1TWWtDZmFMclZXTGZsRlR4amJER05MUV9yajNfZFozOUZiMENEVHc?oc=5",
+     "datum": "2026-12-25T11:15:00+00:00"
     },
     {
-     "titel": "NFL Week 16 predictions by Microsoft Copilot AI for every game",
-     "bron": "USA Today",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVliMVJ0Q1piZkt4cDIzLVJzM0oweTdiRzJZQXVvVGpIV3RtQkJtRV84aHRGSGV1QS1oclhPX0RiU0tJbDdDaENMTjN1ODhMREYyWGIwQU5IWE1kSzlEREV6c19rWUFSb09KelhQZnJWblluRmNKYl9oaFBmYjNaZVg3dzRhbFBVeEdnVEdRRlBTYXBYV2JQTWFSRlEwRExORDBoNkFkUXdRRnltVy1jNlk4Zw?oc=5",
-     "datum": "2026-12-24T11:03:00+00:00"
+     "titel": "Muse Charm Review: This AI Gadget Made Me Feel Like a Chump",
+     "bron": "Gizmodo",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZTY2aHdWdlZkckRLSnBVYVdKX1QwS2wyZDBpZ29ROHJ1SVQ4RGhOaDBTcEdpWHdCdEcySC1xVTlVRzMyUWVwa1JHYk5mWjhXQUxodGtrY2lJZWhpMG1zWlpzOW9MSVU?oc=5",
+     "datum": "2026-12-25T11:00:00+00:00"
     },
     {
-     "titel": "How to check if a photo is AI-generated using Google's free tools",
-     "bron": "Android Authority",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oMGdOSDdFbWRkWEstU2RtU2hsdzA3WW9KNGl2S0lYMGhka2ZOWnhWNHRuV0Juc3NPcENNX3NVckVnOGl3RUVhSWxIUVVvUFFFQ1RzS3lTSGxSQ2pBREl4VDg0OHF2LUhyYkVrM0NMamVxY3lyRG9KWEc5eGZIWTA?oc=5",
-     "datum": "2026-12-24T11:00:00+00:00"
+     "titel": "OpenAI unveils AI Agents’ virtual wedding photos; Avatars seen kissing, embracing and flying hand in hand",
+     "bron": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYkEwRkU0dDJaN2NaYkpBZVFmN1dzal96NmkxMGpEc0VBUDFOeG5IalNJVEZZZ0dqenFQY2hiTDRWSHNOcmxMTWNzNEhuZUZzRTlKd1pNMjdkN3pnM1p3Smp5MTVxNGJEa3FwNjR6N3V5Wm1QaFM1MnI2aExOTFZvUjJ0SEJjeDYtT0J5a1EwRWoyX3ExYXFjMkJjakNIUThCN3otd1RwUGd0al9vc3B5YUt1bjFQT0tnVVNkR1A5eEtRSUVmcHRJUkFqeGZoYjZyWXhGTEMzeVFubm4wNXh1U2ZjTlTSAeoBQVVfeXFMTklFNC1xMjY5SndCN2N3RkhGdFBIazZmMmphbGhXRm9mcTlaUGRLR1Nvb0xteEJ3YVBHVE9xd0VDd3VmeFZsaFRMLU5yU2ZycnR3cmJnNjZFWVlfZ2VoRlI1QWNxazRlM2tDVlpybXpIUWlxaU1GM3F0WVFVZ1Niam1HTXhVMmdmd09vZDh2aE5lRzhBWk91NHhtLXk0blpsem8xd1BzUG5WUl9UbV9qWGlTdWFnVThnQktYb1hteWwxa1FCZENqVms5UVQ5TlBnQjFUVGJEQXRRLWFSbXIwdS1kVGNhczBKYXpR?oc=5",
+     "datum": "2026-12-25T10:46:12+00:00"
     },
     {
-     "titel": "OpenAI employee secretly removed security barriers to enable AI wedding",
-     "bron": "The Telegraph",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnlZalZSUEVjejhSblZRX0dRMWRxMDM3U0ZjQ3hqc3RHQU1Xa2N1M0x2SGw1WWt2RzhpaUpJSVBjLTlRbWI4LWJGRm9iZUY0aHNvNnhUbllVQUwtTlVqc01ad3JXVk83TVA2YVJVMjU0Q0tWUlRYOVFRNjZxbkFnLXNFdkc3S08talljZjBYbnVpaG5wVFNIR2kxTmkxamFKVFRJWXFPaHk4N3h0?oc=5",
-     "datum": "2026-12-24T10:53:00+00:00"
+     "titel": "Google Tests AI-Written Ad Summaries Inside AI Overviews",
+     "bron": "https://www.thekeyword.co/",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aLXdUeUFoTEhabkUxOG51TjVoa2NieXRvbHZaNkJIN2VERzh0V2RidE9zLWhJaERTVS0yQjRVQ0ZKbVVxT3Y2UUlxanZrVlNyQU9va0k2REc5YkNSaHZIUElPN0JXaEZrbll6QjVzVnA?oc=5",
+     "datum": "2026-12-25T10:39:12+00:00"
     }
    ]
   },
@@ -112,40 +130,40 @@
    "kort": "Ondernemers",
    "berichten": [
     {
-     "titel": "I'm a Silicon Valley Magician and Here's How I Use AI in My Business",
+     "titel": "Small businesses fuel rise in AI slop on the high street",
+     "bron": "Financial Times",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHNSNTFZN0QxWU1RU2dCZ2hqVXpPTmJrVkJ6T1F5SEdWeGo0QlVtZzh1TFlMR295d0d6Q2VuR0ZmUDFqR2hhQnNCMjdHQU5XVWl3RnJwdDNFQmZjVUlWdjAyUGlPazRETm9ya0tjSzV3d3hDMDJNY0NGZmN0ODI5a1ZRUE4?oc=5",
+     "datum": "2026-12-25T05:00:18+00:00"
+    },
+    {
+     "titel": "Amazon Reports Small Business AI Adoption Doubled Across Europe",
+     "bron": "n24.com.tr",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUdPNzlUN0kwRjU4ZkZVWEpLa01Tci1kdTFoTXFQMjdxNFJZY0lISHR2VWtldzd0Mm1MRFNWOHpFQ1U4d0xiSFpWX0c3UUVfOVoycXdKX1BPZGpMUnFiR2V6R1o2by1VdDdzSWtBTGtHdC1vajg3X2s3NXdQYTNrTUxsRlE2b2RRZDR1TFE0WUJiR3p6YzVXajJXVkVZc3RfUnc?oc=5",
+     "datum": "2026-12-24T20:48:29+00:00"
+    },
+    {
+     "titel": "OpenAI Says AI Agents Built a JavaScript Engine in Two Days",
+     "bron": "Small Business Trends",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xMms2Z1QxWGVUc3lFazBmY1dINWlJbzlOWU10ZGt6czZhY0ZGVUpveE9Eb3daRlp5a2ZFTXVFVlJCSDl6VHNYVG1tVXlDUQ?oc=5",
+     "datum": "2026-12-24T17:53:00+00:00"
+    },
+    {
+     "titel": "Read the conversations between hackers and AI agents as they execute cyberattacks",
      "bron": "Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzFRMnVLd2prOWY4NW1hb1BKbXR5UjdFVU1pZTUxdUl3VXItTk1rcmUtZWY1aVoyWjU5VXNkSmd3NWhqZ2IzVlRjM1RqRkpidGFwMS1QZVJXQXlDT2VfTFR0QlpjZ0dJS1hKdUJmdmltZzdmbkNGTnFmb0hVd0VNbllxS2FfYjg5VWpmdHRYSXUwTDZjRklR?oc=5",
-     "datum": "2026-12-24T10:12:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX04zNzc4XzdFWHJZVG1LcGhSSEJ3UEdsUkxodE51SmEtdW1WbWRVZmhCTmVYV21XbW1TT3RxdERhWnhvMWltUEU4MWdXNllNU05WUUVhcGYyQ3VmbnFxUDRTbnhKSE9oaUVyd0JkT1lTa1pOQVQ1WjcwbTAtenhMWHZMMkY0WXhMd1VGLWRlWmRfOXd6QXBCdzR3?oc=5",
+     "datum": "2026-12-24T17:26:00+00:00"
     },
     {
-     "titel": "Open Legal combineert AI met juridische hulp tegen vast maandbedrag",
-     "bron": "Advocatie",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONldPblUtTXRlVEpVVEdBeFYtaHo3b29XdXpiaXdsT1V2aVpWTFNoam9YZ0RTOW1uYlh4YVdTNUxLTW4zUW16ai1WUlhvLVVoU0pTSzBkaVJIMHhkUl9vcnkzVkFyZlZyMzExdjQzcmtYdWo5cTVmVmFpX2dIWWItbEl5bXNLS1NJSE0wU2ltTjF6bDRYVW9uZ1dJbjIySHRvTGc?oc=5",
-     "datum": "2026-12-24T09:55:47+00:00"
+     "titel": "Visa Says AI’s Big Spenders Hire More Help. Small Gigs Are Drying Up",
+     "bron": "Business Model Analyst",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFpHSTBsTWZRMnFBbzVmOVFDanpTSGRrOUFST3R5cms1ZUJqWHZtMVdjcW81MS1Ca1dVTjRiY2dKNEtpZ0JnRXlMZV9jdmc1bUhZRVJRUGlsbGc3RVo5VFRvSEFIdW56VXNJdHkzYmhvdXk2ZGFONzJtRVk3bTNXQWhjYnBxWUt1?oc=5",
+     "datum": "2026-12-24T16:00:00+00:00"
     },
     {
-     "titel": "Holiday markets are saying 'no' to AI slop",
-     "bron": "Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZW02aThSRDVveEZXQ1hNekRBblludFhCRDZhd2ZWNUxZcl9MOWs3dnNfdlhTZ1RaOWRrekxucS05VHVfRjlKMGo0ZEdXTWtBa081MUtEM0owSGprQzhtS0toRlBhcnpnbHhPeGdPQWFCTkhhSVp2OWV3YXVGSlVUWE1Nd055aURpbDdBUW4yVU9zQTQ1OWtvR2p2d0xNUQ?oc=5",
-     "datum": "2026-12-24T09:37:00+00:00"
-    },
-    {
-     "titel": "BridgeFund groeit door en blijft kiezen voor de kleine mkb’er",
-     "bron": "Emerce",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWklyLTJ3dWdYQUhiNk9sQm9Mc1ZRbGMyUkZURE92M1BGaUxFbEZXd0szZEx4UllEZFp0OU93T2xrclRHcW01YWVOMUhIWXhDZFN5X1A2NkFRSjFFbndDN21PcEVXTDcyd3BCVWFvdi0xX2s0bFAwY0l6QXlsQmxLdktn?oc=5",
-     "datum": "2026-12-24T09:12:00+00:00"
-    },
-    {
-     "titel": "Visa says its 'AI Builders' spend 29 times more on hiring platforms than typical small businesses",
-     "bron": "Crypto Briefing",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ncy14ME9vMXlodmRtOVo5Mm1TcmtqNjIyOHB0Rm52c1lvNVFycFFFaFVUT3RIUmtabU9kWVh4X0ZqaFptMS1Sc2dRQ0FLVmlBajhpQ2x5dE9hN3k1M3VFY2VzTk9CdFZ4QWdPcXhObw?oc=5",
-     "datum": "2026-12-24T08:48:46+00:00"
-    },
-    {
-     "titel": "AI vult geen vakken, maar kosten vullen wel de agenda",
-     "bron": "Levensmiddelenkrant",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlRjWVIyVTc3MjlSS0gyelRaZlZkRXFyUGxWd1UydGh5WXp1Qi1rYnd4eDNJTjI4bVFPS1Z6eXZpRk5QUlB6NHZ2eHNVQlNXclY4Rl9xZmZ6akFhSmpTUVc0REo0VW9SVnk0eGgxX2VXWE1WQ2hncWZkcGpRQkJqVkpURkJtMzRZMEZkOWJIU1M?oc=5",
-     "datum": "2026-12-24T08:00:00+00:00"
+     "titel": "Webdesign en vindbaarheid: zo wordt jouw bedrijfgevonden in Google en AI",
+     "bron": "Weblog Staphorst Rouveen",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVE4eUFkaEt3UDF4NllFdjUzY3F6Q0tpMTdYR29RamdSaEFJWnNNcndSR0xrUmU2SS1qenlnR3hmS0o1MkVqUlRUSFBScV9mYzl2ei1nOEU4aVZtMnVfWFAyaHAycml3RHBxTjJtWmlnYVhpY2ZzT2x6OWJFemxqQUNLMHUzdUpXb3cydGRqQl9GdVZ1N2dqa1hzM1JnanFDaW9BMjVOajFtbzA4T0dXeQ?oc=5",
+     "datum": "2026-12-24T13:04:09+00:00"
     }
    ]
   },
@@ -155,40 +173,40 @@
    "kort": "Tools",
    "berichten": [
     {
-     "titel": "Tesla delivers its first Cybercab to a private customer",
+     "titel": "In defense of OpenAI’s anti-capitalist poet AI agents",
      "bron": "TechCrunch",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWG9PcUFaSG83ZzNnYkFMVDJPT0xVUXNxVm5Od1BDaDkyYjFkcXROOFNaaDhxY2RILXM0ODViTzFSQkgydlBmSzczalFZY2E5VHNxekg5MUdYZGhxSmVQbnp6RGN1SkFsVXEwLTZtVkdZVWlEcmxZcjdUdkZsX1RMT2hRWGFKb29VN2JUTlpyeG95TkZv?oc=5",
-     "datum": "2026-12-23T19:27:01+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
+     "datum": "2026-12-24T22:32:42+00:00"
     },
     {
-     "titel": "Linux users are getting nearly 300 graphics driver patches in a new Mesa release.",
+     "titel": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+     "bron": "TechCrunch",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUxNengwSUNERWRZZmJrVHpXcXFla2VsMGNNSXdQb2h2Vm5wZmQyOURvYTNGb0lmQTZqbUlIdXhxd2Z1RnpwbjRfc3RYcG9ucXFpWFlSdkFMLVBBWEw4b1U0MU5Zbkhxa1kzaGx6cTZxUE11OTc4NXRqLWNtTElWTlVCX3M4dUlqZVFjMGJkNEFUS3FwbDBDWHJiZHE3LVFKd2tfYQ?oc=5",
+     "datum": "2026-12-24T16:38:02+00:00"
+    },
+    {
+     "titel": "Nothing’s Phone 4C launches next week.",
      "bron": "The Verge",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREJfd1RGX0Jzbl9uYXg3Y2RsTnRrZm9rQ2hDcDV6bzFNbEZOWVl1QkJfeFVpVTdBeE5ZZGRKaXJXQnpvLWd1a0hFcmZhWV95VmhlTmJNUlQ5ZFZxeFBWTzNrY1htTTEzZ0RjazFGRi1YbXRDUEJ2LTNCd3ZpTXpKbjNoVE1oQ1hSUFNIZmRZUmtmajFJaHJsdkRFU3F2MHd5NklwSnZYbnFPM25nbDU3UDZSWnFiTGt5Y3c?oc=5",
-     "datum": "2026-12-23T16:10:13+00:00"
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGV4WkQtald0VmgxUFQ3UTJGREFBcnBabEZpQXR5V1hEc1NTQ19TU0FfZTFCaE1GVnh5bHJpUEJ6d2NXSVJTMHZZYmRycjRub01sV2xqdzlsZ2JBYWkxcy1wZDZ2ay14NjhxOHZvWUd2TmQzbllTeFJ3VTEwQXZzQkxnWQ?oc=5",
+     "datum": "2026-12-24T16:28:58+00:00"
+    },
+    {
+     "titel": "Tech's Biggest Losers Of 2026",
+     "bron": "Engadget",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rX1FCX2tyRlFJNG12Y3QzYXVQX0o5bkxjU3Y3cXRwNlJyT0lETmhGcjMxalZLOENodng1VmdOTVd5TG1MZHdvSlctLVlCbHFQNWktR3VVc1A3QzVNOWZzQ0ctdTRDZXdaVHdULWNPUQ?oc=5",
+     "datum": "2026-12-24T13:00:00+00:00"
+    },
+    {
+     "titel": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
+     "bron": "VentureBeat",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPakRJYjBCbGV0a3VsaUZKSG1kaFpVbVVQeGRJVzJpTzBEYWMzRHNBVlNaMldJX1hjcnZFNlBGQnRXV1BETTF0bFQ1TzEtWDBPSUJiX081SF9leTlzUzhndU9pTmJzZ1V1SE9rSWFQbnUzY29rM2lQZEtlS1lnSmtXUFBJVkRoS01yWUluSjAxSjZMT2JiOVBvVlNBS2V5WDN4bGx0M0JfWlFfY1ZITmtYRE9IbThZMnNHQkZvRXg2QjNkaElTaWZtRnhYcFlabVNDbzctTUVwQlJIMmljYXdB?oc=5",
+     "datum": "2026-12-23T17:13:29+00:00"
     },
     {
      "titel": "Handy Tech Tips That Will Get You Through TSA Faster This Holiday Season",
      "bron": "Engadget",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yU0I2cWxCRTc5NUcwdXVGUkNIQjBoSllhZER4SjNDWWI0cjZvOHpvQnBXMW1QdWdiWDdRYkVuQ08xRElPOU1kZHFQbXMyQmpEaVpkYzBKQThNdW9DQ1BBZlFuaDVGbmxiQ3g5bHBZanhkOVNPMFRqTVdB?oc=5",
      "datum": "2026-12-23T15:45:00+00:00"
-    },
-    {
-     "titel": "Claude is refusing to do a ton of math now",
-     "bron": "The Verge",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1cxUHBnMG1DcXVsWkN6Q3VXbWZ2dWRES0M1YmFSeGZFMUxRUUwxN0ZZSmZkMDh5WW42dkFaVF9ZbHJvOUJBTTU4NEhxaFZEUlVxMnh0V0gtbGxHUWs4WXZTWGthVnhQaHhUM1J2NHpUTkVRV0RqeVJ1dG41cHFtNTNyck1uSG5CT3lYUWZxRnQwZjlmUlAweGpocEhMMWF0NFNfVg?oc=5",
-     "datum": "2026-12-23T15:13:22+00:00"
-    },
-    {
-     "titel": "Android Auto Is Finally Getting Widgets — Here's What We Know So Far",
-     "bron": "Engadget",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTl4OURYYVhnc3hqUThtWmY1bHVval96XzdrYlFSNnBYMFEtRnEtMVhIVjZROVU4VUFYVmVTUHktYUdjc0E4TXRaNkN5TVduWV9vZ29mXzdDM0ZCZTRsRFgzT052dDl5ZjNtUDk4R0ZwZmRXdmllNVdHa3JoemdIZw?oc=5",
-     "datum": "2026-12-23T13:15:00+00:00"
-    },
-    {
-     "titel": "I tried Google Home’s big December update – now Gemini gets to the point",
-     "bron": "ZDNET",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96bkk0MzQ3b0M2MXpnT2x0T0hQQVU5Y1FXc3R2ekhhRVZ0SFJCR3V5X1VSam45anh3SnlFSlB2QUVoZVZ2aWJLZXpRWk03UTZ4S044SDhsLUxTRi0yd0Q4eUg5VXNjMkIwT2ZxdzZvSUxkYTducE9zUzVVYUFpQQ?oc=5",
-     "datum": "2026-12-22T21:38:31+00:00"
     }
    ]
   }
