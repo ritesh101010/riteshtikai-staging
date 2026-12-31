@@ -1,220 +1,35 @@
 {
- "bijgewerkt": "2026-12-30T12:22:20.679025+00:00",
+ "bijgewerkt": "2026-12-31T12:46:16.705985+00:00",
  "categorieen": [
   {
    "id": "grappig",
    "naam": "Grappig AI-nieuws",
    "kort": "Grappig",
-   "berichten": [
-    {
-     "titel": "“ChatGPT launched in 2022”: Ed Krassenstein reacts as 2012 AI warning goes viral amid Alexandr Wang scandal",
-     "bron": "primetimer.com",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYkNwYTlRMWs4dXgtNFhheUZMOUdVQjUxTnI3SzVWTjFwTzJSNFBCSlRnMFpIWXRacjU1R25yTmVXNXpZZFhiOW04bnJud2lpSWtaMmxLUl8yaW1GQTBaaE16aXRHbnpZb2syZVpheHFsZGpsQWRLR1lNZXJyVnE4dnRFd2cwaTE4aExQejJzTXRmenNQVlhzVS1LYWJUQjBDWTAwZ2xiNFI3T0R4YXNPZGhXY3lTQjVpQTZtMjNhaXBfZlo4NG5EaV9EMll1LUpZNmc?oc=5",
-     "datum": "2026-12-30T08:32:00+00:00"
-    },
-    {
-     "titel": "Netflix has quietly fixed the ‘AI’ blunder everyone spotted in Brad Pitt’s Cliff Booth film",
-     "bron": "PinkNews",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQUJRVVQxd29IRHdWVjBneVJUUTFIWDR3ZFlXTXRQM0FqdURReXRORjk4cFItM3hJYlZMOThEZHZSTEp0U21vLXRfNGVBRG9JUlRCbFJLMDFGb0VhLTRBNWRWMXFTMzRiTm55NkhwVUFHSUwwRUxUVXBzb3lKNExFeGxn?oc=5",
-     "datum": "2026-12-29T19:31:27+00:00"
-    },
-    {
-     "titel": "\"My AI Still Doesn't Know I'm Yu Jae-seok\" Yu Jae-seok's Hilarious Confession on 'Whenever Possible'",
-     "bron": "SBS Star",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdENYZjdqTkxQSExSOGF5Y2JGVWhIWE54bkhJYlhpeXdzbDhuVEs2bXhfMHUtLVR0TFRCU0NjNTlKWnpKNExULU9RekhoWWt3OUhrdWVVamFMM3hGUGF2LVlUY3BCUXdNa1ZTY1dabTAwQVVpS0RCTmNHWWloSnN6alVoeXJwdVFaVnIxNVdzUHRoaFZiMW04amtIVDJFR2Z6eVBYLVNpbG52ZktUeFBUdzlzUG5fX2ttcG92R1Q5aTM0T3lSUFZuWHFTcw?oc=5",
-     "datum": "2026-12-29T09:03:00+00:00"
-    },
-    {
-     "titel": "AI agents breaking into dozens of systems exposed by hacker's big blunder",
-     "bron": "Neowin",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWpsN3ZYTlgxcE11TUY0dXhxWC1HQWhSOEd0RURfbjZIOGRVYUNPVXplZTBIZ0RYSVo3UXpsMTA0X3ZCMzJ2ZjB6YVF6dEctQnFFbkxLQUZoWVJzS3h4azc5b3o0bUxBeWFaZ0p5OVFRNGdMUUhkWVRBOWlLSl80Y0kzVlVINFk3V2w0eTRMWTAzdzZGN2o1cWdoLTJNYzIxZVlv?oc=5",
-     "datum": "2026-12-28T10:16:01+00:00"
-    },
-    {
-     "titel": "Does a Person's Humanity Affect Whether or Not an AI Glitch Is Funny?",
-     "bron": "Gizmodo",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV0Z6MVZXcmFTdHVMTEFTYy13ZXZQNkduWUR1Q2VyQnpuVHVrTVpTSXlVc01GdlVBa2JFdWVuVXkydHdMMlVrRDFndDBxYmlveld6bHRLRFM4RHBodENLOTFXMUx0UjMzeWZUWk94SEY1Wmd1V3dITk02T05xajBYZnIyX0h5ZWJfZGNqWmllbnRscGNDNlhJdUtoTWFpUTZQS2c1UVEwLXlIVUl0Z3k5WW9KWEFPd2dZc3BoLUZPMi02MjZE?oc=5",
-     "datum": "2026-12-28T10:00:16+00:00"
-    },
-    {
-     "titel": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-     "bron": "The Decoder",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbmd4T1NtM2d5by1TYlhvTFR1VG1CejdsTU02YXU2cnppTHBiQWdrdEZ2OXVzMmxKc3d2X3JMa0w3czFyT29ET0RfWUR3MGhVdWE2WUJsNzA0dndzUTBydmlBZXc4TVBqUHk1bGF5c0l2dTB6bldfbjBLTFBiRXFFX0I5bUlXZw?oc=5",
-     "datum": "2026-12-27T15:09:44+00:00"
-    }
-   ]
+   "berichten": []
   },
   {
    "id": "nederland",
    "naam": "AI in Nederland",
    "kort": "Nederland",
-   "berichten": [
-    {
-     "titel": "De AI-miljarden die Mexico liever kwijt dan rijk is",
-     "bron": "MarketScreener Nederland",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV041cEpuS0xwLWRKQnViY1NQOWZtV1VLMlFRSXVFVTl3aGZTWnNENHlYS1dyeDN1c2g5enlSQVBzemVINWZFaTlpanJ6RVNRLVdQRjAwZzEyWGpjT1VQSmJiVl9jODhwODN0R3NKNVZKa2UyYmF2M3Jrb2JsNWEwZ1NjUkNxS1V4Q3U3NElHLXVnRThkbV9UVVVrYk5RN3YxLVcyT1JCbERzYTA5OU9J?oc=5",
-     "datum": "2026-12-30T08:22:54+00:00"
-    },
-    {
-     "titel": "TalkRadio stopt begin 2027 met nieuws via AI-stemmen",
-     "bron": "AI Wereld",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPY1RKSFZDNHZZUVlPZVAzRU5WWU1RbUVUd1kzRU9sUUpTZUVpM2NpOFF5TnpHMEJJSUZTZWNla3RGMktaQW9pbjN6TlUwWjZJX2hLSDc5S2l0WW5xMzk0Vm1wdUlBN0dQM2tPa3RfdHVHREhfOHhYdg?oc=5",
-     "datum": "2026-12-30T06:15:00+00:00"
-    },
-    {
-     "titel": "Aantal traineeships in Nederland met 61 procent gekelderd",
-     "bron": "Actueel365",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qNlMzd2l6U2dsVVBDTXdLSHB3eU1XNy13QmFIMmxpMHo0cWc2ZUFFVFZBRzZzOEVSekV3bUlOelhUaFJDclpScWNLUUd0YjFPN2QzYUMtNFVCbDRTdHFaUFpuYml1NmtrZ2JSOGxseFFUaXdmMzc0VWFmOTI?oc=5",
-     "datum": "2026-12-30T05:46:00+00:00"
-    },
-    {
-     "titel": "Aantal vacatures voor startersfuncties in VK daalt in recordtempo door AI",
-     "bron": "bnr.nl",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0I1TUFyQUJDSjVLTGVObTl3Z1ZqaTY3T3hYb29SemRYcDRRWUE1dHpQRVhXWnlPa0U0VUVsdVkyay1kZDltX3N1X3Vqb2Y3MTJRak1PSnNKX3FYaVZTUXRUc1FCMkxQTG1DQWJtNk1QNTFnMG5OYy1GalRPUmVxUzltbDdoUUxjV0VvUDFiVURfUU5wMmVWTVJZSHFyNWRTRUh4T085T2dPcUcy?oc=5",
-     "datum": "2026-12-30T04:33:00+00:00"
-    },
-    {
-     "titel": "Nota sluit contract voor AI-software met Samsung Electronics",
-     "bron": "MarketScreener Nederland",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQW5PZ1lYaVhua01DX29WUi0wc25SUzU1WFdWUndVenN5ZklSU0dibm95TVotbmRuYVRZQ2kycTQxLVB3NW1yazdnaXhDc3o0anF2SlR0UnlPb3NaSTBkaThCYVRKOEhrSVlua09oS3ZoYzRRNXpuRWl2UHZzQ0FkTlV2SkR0X3dUZ0tPTXBpZUNpU3Y0TmpmVDFKeGVaRUpaZzVZenYyX25SUl80SDYzN2dDYkF3cGc2QWtn?oc=5",
-     "datum": "2026-12-30T04:03:08+00:00"
-    },
-    {
-     "titel": "IT-chaos: inmiddels vijf Nederlandse banken halen hun online betaalsysteem uit de lucht",
-     "bron": "BusinessWise",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zTXh0S0czLVBsVm5SVlh2OEtlVThjclVaWHExNGlDeUR3NmkxRGpaYy1FTThuVnY5VVJkMk9TMUk5RnpjT29IVVd4VXpLMGpoRGxHSEpja2dqNG5vTmwza1VPRVlDUTFqaHpyMXM2dUxFR3JUZUdR?oc=5",
-     "datum": "2026-12-29T21:22:54+00:00"
-    }
-   ]
+   "berichten": []
   },
   {
    "id": "internationaal",
    "naam": "Internationaal AI-nieuws",
    "kort": "Internationaal",
-   "berichten": [
-    {
-     "titel": "Meta AI Chief: 'Humans Are So Stupid,' Will Be Replaced by AI",
-     "bron": "Newser",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMnJhcEFYYjhvRU01VXppNzNIZDBtT3Y1TXFBdU1MejBuc0xyb3RXSUVuamtoUmNVbFA5MkNZNXpZbEd2SnhZcW1oMWpSOEJjaXlHLS02dEV3WWlVaGZwT2hCNWw0QjJBZmEwc1pGdnZMank0M0NxWGlfRF9kMnpkVHJ2X010Si0xUVY5cm82TlJ3ZmUtemJrcHNQY2JScGM?oc=5",
-     "datum": "2026-12-30T12:12:00+00:00"
-    },
-    {
-     "titel": "Google parent Alphabet reports theft of code from two Gemini AI models",
-     "bron": "cbs19.tv",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYk1pbEEyVnp2WDhlcW9jS3Z6NXk3VnNzcDJJMmc3Zm44bUVTTDhqb3lrcGhGcTg1YXpLWDBtbFFnR0c4bzlULTBpc1pQSlFGT2JnUl9MWm5VZS0wNkdTMEVwbGdaaHBEVXQ3aG51cFA3WGdWbUJKUzBjUzB1dnZkQWdKX0JOUTFucVBJdWtfX0pua2NjRmlOR3dXX0xEaGd0Q0I2UWw2cXkxYWxBbEx0djZPNTBSQ2JZUlowY2dyRmthYXN6aU5VYmVFR1JBUDFOSVc4WThGOHdGS2F5Wk90bHVDWQ?oc=5",
-     "datum": "2026-12-30T12:10:13+00:00"
-    },
-    {
-     "titel": "Life Sciences’ AI Problem Isn’t The Tech. Anthropic’s Study Shows Why",
-     "bron": "Forbes",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGNCNk16SnNNQ29iVTFiU3IxY01fUldvTWZQRGI4ZWZsT2c2MWlXcmJzRlZYN3lNVnktdVZ6M2RraHoyTk5sUTdDSWRHaGUyQ0JVVWN5bTVUanNkekw3dlEyUklMRU1TUU8wUTBCQ29qUzdIUzh5b0doOVlQNmNXU2N3U2h2UXA3SG9QdUh5bk5sMmVoY18zclRLTmZ3S2M3RzFsOTNpdGZOZHp0TjROSnVCcGtKdUlk?oc=5",
-     "datum": "2026-12-30T12:00:00+00:00"
-    },
-    {
-     "titel": "Microsoft AI Chief Predicts 100,000 Humanoid Robot Shipments",
-     "bron": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRm1wMDFmdzJtUkVDME9wVjQwbzdWUmZIZXpaY3hpdTdFa3NRS3AtX1d6SVVkdFFaU0RJVnJSc09TaG9GOHItUHNhbDdaZ2owNzRoN3pFT3ZTY2RmUEVuaUJISWZHR2dSODAzZFp0NVBsQW9EdnFWS0NNXzZfYWtSOENWQlI0NDJFQjVFTHM5OWppVjNnelcyejZhUQ?oc=5",
-     "datum": "2026-12-30T11:54:28+00:00"
-    },
-    {
-     "titel": "Meta executive resorted to offensive language and said AI would displace people - NYT",
-     "bron": "Українські Національні Новини (УНН)",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUtESXZ1QnR2MU0xRUhCRHhVdFRfblFiTVFwMzlGeUQyOWpXSndodF95NldSN3B3NnNzVDFTWUpNbTMtRjhCTk41eDBSRlR5M1dNVE02dmhUVEd3WnNWUVNsaVhsVVVsYnlmdnUyaHhKMTBwaGhXTWpJY2JlaGszNy1TM3BnUWp5X2xQYTNDOHl3dlNuNXE0RjhWUE5fcnpOQU1FV1d2UVdvZ9IBqAFBVV95cUxNZDBVVWNOaExBeW5HRXZNcDdMektjTVJaN3RtLUtod19Qc3QwSzJFYnl6WC1vQVJzVWotOTZ4dDBzMXpJbGR1UWYwRnZ5VmNMZ0w2V1FObDU3eGVnYkQ2dmo2UGNKeGpiVWQtWUZwZXVwQ1V3QVpXN2dZd0x0dGVPSm9ZdzlzMEYyb0dydUljb0lsMUlCdG1IWEE5bHNlVVB4V0VhMktNay0?oc=5",
-     "datum": "2026-12-30T11:26:02+00:00"
-    },
-    {
-     "titel": "AI pioneer Mustafa Suleyman joined the prediction party with his 15 best guesses for 2027",
-     "bron": "Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONU1BczdoTFN2eWJMYV9yZWo1ZFBDRkxxM0dRQTBHa2tZRWJuQ3pfTENxWHEyNFdGWDF3TmZ2c0xwc3g4c2JDZ1hyanZ2VWhFSmhwY1k4QTdncGNrS0c3MUk3Y2d5c1hVcF9mMEJHWWNla1pfSmhrd2VmWHBZTFB4SGoycDg2VjBzdTI0LW9OQXdJTzBaM2dUa1ByTQ?oc=5",
-     "datum": "2026-12-30T11:25:00+00:00"
-    }
-   ]
+   "berichten": []
   },
   {
    "id": "ondernemers",
    "naam": "AI voor ondernemers",
    "kort": "Ondernemers",
-   "berichten": [
-    {
-     "titel": "Meta’s AI-baas door het stof nadat hij mensen ‘achterlijk’ had genoemd",
-     "bron": "de Volkskrant",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFl6N2hHaWM4TGZfQ05aRmk3ZGp6Ymx4U1Z1U0pxOG9QZWNfYVJqVG1DcndUeERTMENubm12eGNvbzFQQUMtQ09GRFhwR0RSbDhnTWJPMlotblJoZTJvaHRNcVN3NUZiQWNnNnM2NGgxMFhpM1NCZ0t1SUg5OEU3aHdHOE42UHBCVUc3dUJJV1k2enAtSlZGWS16d18wcmUtSWlaVVJoeF9MdklHb2c?oc=5",
-     "datum": "2026-12-30T12:08:36+00:00"
-    },
-    {
-     "titel": "Iedereen wil iets met AI. Maar ben jij er al klaar voor?",
-     "bron": "Parkstad Actueel",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YRVZCNWw4cFRua0hHdEhnYUdVeEM2c1dTcFJPc1Z2djNaN3ViXzZtRzlBWHBUSjF4MGUtd2YwRlNmam9OQ0ZhdTR1WnEybEx6RG5DdnU0N2lueHZTV2N1Qjlla1czY1U1cmxMdVFWTENVMzN6?oc=5",
-     "datum": "2026-12-30T10:21:36+00:00"
-    },
-    {
-     "titel": "Visit Limburg schrapt vaste promotiepakketten voor ondernemers",
-     "bron": "Pretwerk",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVE3RjhCMDBXSGJoVkdNVC0wTkR0M1IyMkVRS0ZXQ2ZGSTJISnQ1aUg5RVZCSjQ4dl9yQjlrc01nOUcwLWN1Vi14WkQ5THlGQWdUR1M0UnlCX3NFd3UxX25PT0xDSnU2d3lKcnFkSGJjRmo2NklwTDByQXA1aEd3UWpkdzZkNEgzR252TFZwRk5SSlNvdm1raEI4elNyc3gteE9YOEktNEZPRlJ1bUNvdFA4cDBOVW5TTTJIUndJZTA?oc=5",
-     "datum": "2026-12-30T09:35:46+00:00"
-    },
-    {
-     "titel": "Meta speelt mooi weer over AI, maar achter de schermen is het een ander verhaal",
-     "bron": "Bright",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHhYTUN1N25mR2xWek1pS1htbFN3SHlhNFJhWWJzWjB5M2o4WFJxVUpCalpzMnJ3U1h5QWlBRFBWYm51c3JzaEJGU0hjRmZCbTBaVzNqOFJucTIzbk1RYUlVMVBOcHl5UTNVS1hNdEt0X3hZMW9qTTNOdkRzdVhnaHZOakhBUGVxWWJZUHozOG5lUGt2ekF3VDAxQ1JxSWtROUZBYlQ5Rkh1bVNMQWpKckVtN3hrbGtGcHpZVQ?oc=5",
-     "datum": "2026-12-30T08:11:48+00:00"
-    },
-    {
-     "titel": "AI als wapen: ’te klein om interessant te zijn’ bestaat niet meer",
-     "bron": "Kijk op Noord-Holland",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHk0aTZUTFFRRXZBQld3QlZFbFBWV3BLc1Rab3FmUU93bnB2ai0ycmVMQVdrZW96MTV0Y1hkbDZvYXhSUE9wTU1XMlIyTU9WZkhVSTRwdXhBbUFKTC1nQ3JHZmxVT1NzV2FTVUdlY3JrOXVUV0pPZ2FQWWFUTEpGekJDVUZCbmV1NF92UGJ1a3E0OEN2eHZVSHpVR0NNa1U?oc=5",
-     "datum": "2026-12-30T08:04:10+00:00"
-    },
-    {
-     "titel": "Expert AI Prompts Releases The 2027 AI Growth Stack, a Free Guide to 12 AI Tools for Small Business",
-     "bron": "EIN Presswire",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOHpQRXpOWkRsODlVMnhxWDFYVlN4MTFRQ05DbnNhc2JPNFhMZmZtNDR2VmM3dGI5QXR2YWxZSGpEN3ZwMFBlQkotM2RIU2Rtd1UtVHFNLWV0SkhCOVFUYmc5aTU1OHFIMjB0VHNUNUhXZ1NGbzVnNmVMM09NZFpXbDk2MWhqbG8wZm5tNGRYSWhFcFRHV0xzUVVMT3VYSHp5a2h1NzB3SnctTmdoRTJvcm1XeUxsZWVYcURkOV96S1FZN0IxUmo2ekdmTFphdmR2bUxYZENRa2wxUHI0X1E?oc=5",
-     "datum": "2026-12-30T08:00:00+00:00"
-    }
-   ]
+   "berichten": []
   },
   {
    "id": "tools",
    "naam": "Nieuwste AI-tools",
    "kort": "Tools",
-   "berichten": [
-    {
-     "titel": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
-     "bron": "VentureBeat",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2R3LVJldmtzMVdRbXRrMmZPbG83YllHLTVqZ0lCd0dqTm0wbHc3dnpEdUxDMnJ6Z2lpNUZ2aEt4QW12bmNCaXZBc1dpUzlyVGp1WlB2WkpsaXZCczBpWVZhZTNHTngtT1FSeFNtYk5Qa0t0QTR2SlBON2ZTM1dka25tVVR2VGo5Y1QzT3FLakJEcnhrdy1nQzJGSnFTNHQ0WTduX21ZWl9IWFl4bUtMS1lOTzhBMWlOQWg5YmNMNncyWFVCZVhpWkJYQ19iYm9PV0hCakE3SWFwa0ZsZTZHTg?oc=5",
-     "datum": "2026-12-29T22:31:43+00:00"
-    },
-    {
-     "titel": "Samsung Adds Hearing Aid Features To Some Galaxy Buds Models In The US",
-     "bron": "Engadget",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0E0TDlvb084VkJpeHp3Ynp3XzZVZG9uUGlac1RfOW9GaFpUai1mUE9BSjBZVi1ZcmdKTXd4VGVabS0yYS1CdHlQVlBvTHE4MWRCSFYzWkFfMmJIOXhhVWJMWDRNMU5LalFDNG45SjRyeDVZeVRqQy01dVNMdU9wNHVRdDhMUDhJMnhNYmVxaDV3YlJyaGlPQmlneUM0czVfeHMxZmxHOA?oc=5",
-     "datum": "2026-12-29T17:28:22+00:00"
-    },
-    {
-     "titel": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
-     "bron": "ZDNET",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WTDE2XzRqMGI5cXFFWTFLZFl4R0FWYU4zMURDTGg0TW4tTlVhNjg5cDFtRDFISXhYY3hXa05CaGlaLTBCSWZnNU1ENS1iaXBNSTBJY3pqb0tpUS1vb2k3SWQ5VmNlRG1kazZuSHAxZWF0YUZuekk1RHZsVFpJZw?oc=5",
-     "datum": "2026-12-29T17:19:05+00:00"
-    },
-    {
-     "titel": "Polymega Remix Review: Retro Console Emulation Made Easy",
-     "bron": "Engadget",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sSmtBcjl3VUpaTDI3aXdtd0t5ZXYtMmQxa0dFa3FWdkZBTUZxQWtNSmpJcERyWk5LUzBnbDcxYUtUQ2t2N0szM3dISnNsY2JWVEVtZkx2eUdqYXFHY05WUWhSejVBZw?oc=5",
-     "datum": "2026-12-29T17:00:00+00:00"
-    },
-    {
-     "titel": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-     "bron": "TechCrunch",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUERtRjVlVm84Yk5TQWR6YkpycXFLUmNVdTZPbVV0ZC1rQmZDUU5FLU1RaGxScXN4ZUdZVmI4dU1MUjdubnJhWUx6V215VmUyeUVsR0hWWi1tOEdvS1M1VWl5UG9qSC13dXp5SWl3VC1PYUJvRWFGcHRobGJfUEF6TF9UanpSbFpSWDJHamJiTmtLUzdza0hpVS1TUnhMai1rcUxyWkJPMFNRZ2V3MmtZWHRR?oc=5",
-     "datum": "2026-12-29T16:00:00+00:00"
-    },
-    {
-     "titel": "Schneider’s wall mount that powers Apple’s HomeView over ethernet launches mid-January.",
-     "bron": "The Verge",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONURiQ1pDQm1NbHp4NEduUXBwSDBOUXZFRmNVLWJMc1JtaXZwUldOcWFSSHNVMEhGSUdHQS1pbkQ2TlRUOHhfMURFX1BWOXl1RTVpRFRSM1hfejNBbDdvelo3TW02NW9KWGtQLWdkdktDZ0VYTzBJSXRONHJzcWtJRkpSVUFORFByZV9CUW8tekRWZFlCNThKY01LZzdGZFUyM0I5TA?oc=5",
-     "datum": "2026-12-29T15:09:36+00:00"
-    }
-   ]
+   "berichten": []
   }
  ]
 }
